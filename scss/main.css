@@ -18439,6 +18439,13 @@ body,
   overflow-y: visible !important;
   height: auto !important; }
 
+/* The names in the generated config and protocol tables are links inside a heading (<h4><a id="...">),
+   so Docsy's offset for headings with an id does not apply. Keep them below the fixed navbar. */
+.td-content h4 > a[id], .td-content .h4 > a[id],
+.td-content h5 > a[name],
+.td-content .h5 > a[name] {
+  scroll-margin-top: 5rem; }
+
 .td-border-top {
   border: none;
   border-top: 1px solid #eee; }
@@ -21411,5 +21418,12 @@ body,
   max-height: none !important;
   overflow-y: visible !important;
   height: auto !important; }
+
+/* The names in the generated config and protocol tables are links inside a heading (<h4><a id="...">),
+   so Docsy's offset for headings with an id does not apply. Keep them below the fixed navbar. */
+.td-content h4 > a[id], .td-content .h4 > a[id],
+.td-content h5 > a[name],
+.td-content .h5 > a[name] {
+  scroll-margin-top: 5rem; }
 
 /*# sourceMappingURL=main.css.map */
