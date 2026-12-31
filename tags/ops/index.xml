@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Ops on Apache Kafka</title>
+    <link>https://kouki-tw.github.io/ytaoCrow.github.io/tags/ops/</link>
+    <description>Recent content in Ops on Apache Kafka</description>
+    <generator>Hugo -- gohugo.io</generator>
+    <language>en</language>
+    <atom:link href="https://kouki-tw.github.io/ytaoCrow.github.io/tags/ops/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Operations</title>
+      <link>https://kouki-tw.github.io/ytaoCrow.github.io/44/operations/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://kouki-tw.github.io/ytaoCrow.github.io/44/operations/</guid>
+      <description>&#xD;</description>
+    </item>
+    <item>
+      <title>Operations</title>
+      <link>https://kouki-tw.github.io/ytaoCrow.github.io/45/operations/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://kouki-tw.github.io/ytaoCrow.github.io/45/operations/</guid>
+      <description>&#xD;</description>
+    </item>
+  </channel>
+</rss>

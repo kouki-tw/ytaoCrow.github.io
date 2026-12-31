@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Developer-Guide on Apache Kafka</title>
+    <link>https://kouki-tw.github.io/ytaoCrow.github.io/tags/developer-guide/</link>
+    <description>Recent content in Developer-Guide on Apache Kafka</description>
+    <generator>Hugo -- gohugo.io</generator>
+    <language>en</language>
+    <atom:link href="https://kouki-tw.github.io/ytaoCrow.github.io/tags/developer-guide/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Streams Developer Guide</title>
+      <link>https://kouki-tw.github.io/ytaoCrow.github.io/44/streams/developer-guide/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://kouki-tw.github.io/ytaoCrow.github.io/44/streams/developer-guide/</guid>
+      <description>&#xD;</description>
+    </item>
+    <item>
+      <title>Streams Developer Guide</title>
+      <link>https://kouki-tw.github.io/ytaoCrow.github.io/45/streams/developer-guide/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://kouki-tw.github.io/ytaoCrow.github.io/45/streams/developer-guide/</guid>
+      <description>&#xD;</description>
+    </item>
+  </channel>
+</rss>

@@ -1,0 +1,1740 @@
+<!doctype html>
+<html itemscope itemtype="http://schema.org/WebPage" lang="en" class="no-js">
+
+<head>
+  <meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+<meta name="robots" content="noindex, nofollow">
+
+<link rel="icon" type="image/png" sizes="32x32" href="https://kouki-tw.github.io/ytaoCrow.github.io/images/apache.png">
+<link rel="icon" type="image/png" sizes="16x16" href="https://kouki-tw.github.io/ytaoCrow.github.io/images/apache.png">
+<link rel="shortcut icon" href="https://kouki-tw.github.io/ytaoCrow.github.io/images/apache.png">
+<link rel="apple-touch-icon" sizes="180x180" href="https://kouki-tw.github.io/ytaoCrow.github.io/images/apache.png">
+
+
+
+<title>Processor API | Apache Kafka</title>
+<meta name="description" content="Kafka Streams Processor API for low-level stream processing.">
+<meta property="og:title" content="Processor API" />
+<meta property="og:description" content="Kafka Streams Processor API for low-level stream processing." />
+<meta property="og:type" content="article" />
+<meta property="og:url" content="https://kouki-tw.github.io/ytaoCrow.github.io/45/streams/developer-guide/processor-api/" /><meta property="article:section" content="45" />
+
+
+
+<meta itemprop="name" content="Processor API">
+<meta itemprop="description" content="Kafka Streams Processor API for low-level stream processing.">
+
+<meta itemprop="wordCount" content="4178">
+<meta itemprop="keywords" content="kafka,docs," /><meta name="twitter:card" content="summary"/><meta name="twitter:title" content="Processor API"/>
+<meta name="twitter:description" content="Kafka Streams Processor API for low-level stream processing."/>
+<link href="https://kouki-tw.github.io/ytaoCrow.github.io/scss/main.css" rel="stylesheet">
+<script
+  src="https://code.jquery.com/jquery-3.7.1.min.js"
+  integrity="sha512-v2CJ7UaYy4JwqLDIrZUI/4hqeoQieOmAZNXBeQyjo21dadnwR+8ZaIJVT8EE2iyI61OV8e6M8PP2/4hpQINQ/g=="
+  crossorigin="anonymous"></script>
+<script defer
+  src="https://unpkg.com/lunr@2.3.9/lunr.min.js"
+  integrity="sha384-203J0SNzyqHby3iU6hzvzltrWi/M41wOP5Gu+BiJMz5nwKykbkUx8Kp7iti0Lpli"
+  crossorigin="anonymous"></script>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black">
+
+
+</head>
+
+<body class="td-page">
+  <header>
+    
+<nav class="navbar td-navbar js-navbar-scroll " data-bs-theme="light">
+  <div class="container-fluid">
+    
+    <button class="navbar-toggler order-0 d-lg-none" type="button" aria-controls="main_navbar" aria-expanded="false"
+      aria-label="Toggle navigation">
+      <div class="hamburger-icon">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </button>
+
+    
+    <a class="navbar-brand order-1 order-lg-0 mx-auto mx-lg-0" href="https://kouki-tw.github.io/ytaoCrow.github.io/">
+      <img src="https://kouki-tw.github.io/ytaoCrow.github.io/logos/kafka_logo--simple.png" alt="Apache Kafka" class="navbar-logo-img" />
+    </a>
+
+    
+    <div class="order-2 d-lg-none" style="width: 48px;"></div>
+
+    
+    <div class="collapse navbar-collapse order-3 order-lg-1" id="main_navbar">
+      <ul class="navbar-nav ms-auto">
+        
+        
+
+        
+        
+        
+        
+        
+        
+        <li class="nav-item dropdown">
+          
+          <a class="nav-link dropdown-toggle" href="https://kouki-tw.github.io/ytaoCrow.github.io/45/getting-started/"  aria-haspopup="true" aria-expanded="false">Get Started</a>
+          <ul class="dropdown-menu">
+            
+            
+            
+            
+            <li><a class="dropdown-item" href="https://kouki-tw.github.io/ytaoCrow.github.io/intro" >Introduction</a></li>
+            
+            
+            
+            
+            <li><a class="dropdown-item" href="https://kouki-tw.github.io/ytaoCrow.github.io/quickstart" >Quickstart</a></li>
+            
+            
+            
+            
+            <li><a class="dropdown-item" href="https://kouki-tw.github.io/ytaoCrow.github.io/uses" >Use Cases</a></li>
+            
+            
+            
+            
+            <li><a class="dropdown-item" href="https://kouki-tw.github.io/ytaoCrow.github.io/books-and-papers" >Books and Papers</a></li>
+            
+            
+            
+            
+            <li><a class="dropdown-item" href="https://kouki-tw.github.io/ytaoCrow.github.io/videos" >Videos</a></li>
+            
+            
+            
+            
+            <li><a class="dropdown-item" href="https://kouki-tw.github.io/ytaoCrow.github.io/podcasts" >Podcasts</a></li>
+            
+          </ul>
+          
+        </li>
+        
+        
+        
+        
+        
+        
+        <li class="nav-item dropdown">
+          
+          <a class="nav-link dropdown-toggle" href="https://kouki-tw.github.io/ytaoCrow.github.io/documentation"  aria-haspopup="true" aria-expanded="false">Docs</a>
+          <ul class="dropdown-menu">
+            
+            
+            
+            
+            <li><a class="dropdown-item" href="https://kouki-tw.github.io/ytaoCrow.github.io/documentation#gettingstarted" >Key Concepts</a></li>
+            
+            
+            
+            
+            <li><a class="dropdown-item" href="https://kouki-tw.github.io/ytaoCrow.github.io/documentation#api" >APIs</a></li>
+            
+            
+            
+            
+            <li><a class="dropdown-item" href="https://kouki-tw.github.io/ytaoCrow.github.io/documentation#configuration" >Configuration</a></li>
+            
+            
+            
+            
+            <li><a class="dropdown-item" href="https://kouki-tw.github.io/ytaoCrow.github.io/documentation#design" >Design</a></li>
+            
+            
+            
+            
+            <li><a class="dropdown-item" href="https://kouki-tw.github.io/ytaoCrow.github.io/documentation#implementation" >Implementation</a></li>
+            
+            
+            
+            
+            <li><a class="dropdown-item" href="https://kouki-tw.github.io/ytaoCrow.github.io/documentation#operations" >Operations</a></li>
+            
+            
+            
+            
+            <li><a class="dropdown-item" href="https://kouki-tw.github.io/ytaoCrow.github.io/documentation#security" >Security</a></li>
+            
+            
+            
+            
+            <li><a class="dropdown-item" href="https://cwiki.apache.org/confluence/display/KAFKA/Clients"  target="_blank" rel="noopener"
+                >Clients</a></li>
+            
+            
+            
+            
+            <li><a class="dropdown-item" href="https://kouki-tw.github.io/ytaoCrow.github.io/documentation#connect" >Kafka Connect</a></li>
+            
+            
+            
+            
+            <li><a class="dropdown-item" href="https://kouki-tw.github.io/ytaoCrow.github.io/documentation/streams" >Kafka Streams</a></li>
+            
+          </ul>
+          
+        </li>
+        
+        
+        
+        
+        
+        
+        <li class="nav-item">
+          
+          <a class="nav-link" href="https://kouki-tw.github.io/ytaoCrow.github.io/powered-by/" ><span>Powered By</span></a>
+          
+        </li>
+        
+        
+        
+        
+        
+        
+        <li class="nav-item dropdown">
+          
+          <a class="nav-link dropdown-toggle" href="https://kouki-tw.github.io/ytaoCrow.github.io/community/"  aria-haspopup="true" aria-expanded="false">Community</a>
+          <ul class="dropdown-menu">
+            
+            
+            
+            
+            <li><a class="dropdown-item" href="https://kouki-tw.github.io/ytaoCrow.github.io/blog/" >Blog</a></li>
+            
+            
+            
+            
+            <li><a class="dropdown-item" href="https://kafka-summit.org"  target="_blank" rel="noopener"
+                >Kafka Summit</a></li>
+            
+            
+            
+            
+            <li><a class="dropdown-item" href="https://kouki-tw.github.io/ytaoCrow.github.io/project/" >Project Info</a></li>
+            
+            
+            
+            
+            <li><a class="dropdown-item" href="https://kouki-tw.github.io/ytaoCrow.github.io/community/trademark/" >Trademark</a></li>
+            
+            
+            
+            
+            <li><a class="dropdown-item" href="https://cwiki.apache.org/confluence/display/KAFKA/Ecosystem"  target="_blank" rel="noopener"
+                >Ecosystem</a></li>
+            
+            
+            
+            
+            <li><a class="dropdown-item" href="https://kouki-tw.github.io/ytaoCrow.github.io/community/events/" >Events</a></li>
+            
+            
+            
+            
+            <li><a class="dropdown-item" href="https://kouki-tw.github.io/ytaoCrow.github.io/community/contact/" >Contact Us</a></li>
+            
+          </ul>
+          
+        </li>
+        
+        
+        
+        
+        
+        
+        <li class="nav-item dropdown">
+          
+          <a class="nav-link dropdown-toggle" href="https://www.apache.org/"  target="_blank" rel="noopener"  aria-haspopup="true" aria-expanded="false">Apache</a>
+          <ul class="dropdown-menu">
+            
+            
+            
+            
+            <li><a class="dropdown-item" href="https://www.apache.org/"  target="_blank" rel="noopener"
+                >Apache.org</a></li>
+            
+            
+            
+            
+            <li><a class="dropdown-item" href="https://www.apache.org/licenses/"  target="_blank" rel="noopener"
+                >License</a></li>
+            
+            
+            
+            
+            <li><a class="dropdown-item" href="https://www.apache.org/foundation/contributing.html"  target="_blank" rel="noopener"
+                >Donate</a></li>
+            
+            
+            
+            
+            <li><a class="dropdown-item" href="https://www.apache.org/foundation/thanks.html"  target="_blank" rel="noopener"
+                >Sponsors</a></li>
+            
+            
+            
+            
+            <li><a class="dropdown-item" href="https://www.apache.org/security/"  target="_blank" rel="noopener"
+                >Security</a></li>
+            
+            
+            
+            
+            <li><a class="dropdown-item" href="https://privacy.apache.org/policies/privacy-policy-public.html"  target="_blank" rel="noopener"
+                >Privacy</a></li>
+            
+          </ul>
+          
+        </li>
+        
+        
+        
+        
+
+        
+        
+        <li class="nav-item dropdown d-none d-lg-block">
+          <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-haspopup="true"
+            aria-expanded="false">Releases</a>
+          <ul class="dropdown-menu">
+            
+            
+            <li><a class="dropdown-item" href="https://kouki-tw.github.io/ytaoCrow.github.io/45/">4.5</a></li>
+            
+            <li><a class="dropdown-item" href="https://kouki-tw.github.io/ytaoCrow.github.io/44/">4.4</a></li>
+            
+            <li><a class="dropdown-item" href="https://kafka.apache.org/43/">4.3</a></li>
+            
+            <li><a class="dropdown-item" href="https://kafka.apache.org/42/">4.2</a></li>
+            
+            <li><a class="dropdown-item" href="https://kafka.apache.org/41/">4.1</a></li>
+            
+            <li><a class="dropdown-item" href="https://kafka.apache.org/40/">4.0</a></li>
+            
+            <li><a class="dropdown-item" href="https://kafka.apache.org/39/">3.9</a></li>
+            
+            <li><a class="dropdown-item" href="https://kafka.apache.org/38/">3.8</a></li>
+            
+            <li><a class="dropdown-item" href="https://kafka.apache.org/37/">3.7</a></li>
+            
+            <li><a class="dropdown-item" href="https://kafka.apache.org/36/">3.6</a></li>
+            
+            <li><a class="dropdown-item" href="https://kafka.apache.org/35/">3.5</a></li>
+            
+            <li><a class="dropdown-item" href="https://kafka.apache.org/34/">3.4</a></li>
+            
+            <li><a class="dropdown-item" href="https://kafka.apache.org/33/">3.3</a></li>
+            
+            <li><a class="dropdown-item" href="https://kafka.apache.org/32/">3.2</a></li>
+            
+            <li><a class="dropdown-item" href="https://kafka.apache.org/31/">3.1</a></li>
+            
+            <li><a class="dropdown-item" href="https://kafka.apache.org/30/">3.0</a></li>
+            
+            <li><a class="dropdown-item" href="https://kafka.apache.org/28/">2.8</a></li>
+            
+            <li><a class="dropdown-item" href="https://kafka.apache.org/27/">2.7</a></li>
+            
+            <li><a class="dropdown-item" href="https://kafka.apache.org/26/">2.6</a></li>
+            
+            <li><a class="dropdown-item" href="https://kafka.apache.org/25/">2.5</a></li>
+            
+            <li><a class="dropdown-item" href="https://kafka.apache.org/24/">2.4</a></li>
+            
+            <li><a class="dropdown-item" href="https://kafka.apache.org/23/">2.3</a></li>
+            
+            <li><a class="dropdown-item" href="https://kafka.apache.org/22/">2.2</a></li>
+            
+            <li><a class="dropdown-item" href="https://kafka.apache.org/21/">2.1</a></li>
+            
+            <li><a class="dropdown-item" href="https://kafka.apache.org/20/">2.0</a></li>
+            
+            <li><a class="dropdown-item" href="https://kafka.apache.org/11/">1.1</a></li>
+            
+            <li><a class="dropdown-item" href="https://kafka.apache.org/10/">1.0</a></li>
+            
+            <li><a class="dropdown-item" href="https://kafka.apache.org/0110/">0.11.0</a></li>
+            
+            <li><a class="dropdown-item" href="https://kafka.apache.org/0102/">0.10.2</a></li>
+            
+            <li><a class="dropdown-item" href="https://kafka.apache.org/0101/">0.10.1</a></li>
+            
+            <li><a class="dropdown-item" href="https://kafka.apache.org/0100/">0.10.0</a></li>
+            
+            <li><a class="dropdown-item" href="https://kafka.apache.org/090/">0.9.0</a></li>
+            
+            <li><a class="dropdown-item" href="https://kafka.apache.org/082/">0.8.2</a></li>
+            
+            <li><a class="dropdown-item" href="https://kafka.apache.org/081/">0.8.1</a></li>
+            
+            <li><a class="dropdown-item" href="https://kafka.apache.org/08/">0.8.0</a></li>
+            
+            <li><a class="dropdown-item" href="https://kafka.apache.org/07/">0.7</a></li>
+            
+          </ul>
+        </li>
+        
+
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        <li class="nav-item download-btn-item">
+          <a class="nav-link btn-gradient-download" href="https://kouki-tw.github.io/ytaoCrow.github.io/community/downloads/"><span>DOWNLOAD KAFKA</span></a>
+        </li>
+        
+        
+      </ul>
+    </div>
+
+    
+    <div class="d-none d-lg-flex order-2 navbar-search">
+      <button class="search-toggle-btn" id="searchToggle" type="button" aria-label="Toggle search">
+        <i class="fas fa-search"></i>
+      </button>
+      <div class="search-input-wrapper" id="searchInputWrapper">
+        <div class="td-search td-search--offline">
+  <div class="td-search__icon"></div>
+  <input
+    type="search"
+    class="td-search__input form-control"
+    placeholder="Search this site…"
+    aria-label="Search this site…"
+    autocomplete="off"
+    
+    data-offline-search-index-json-src="https://kouki-tw.github.io/ytaoCrow.github.io/offline-search-index.json"
+    data-offline-search-base-href="https://kouki-tw.github.io/ytaoCrow.github.io/"
+    data-offline-search-max-results="10"
+  >
+</div>
+      </div>
+    </div>
+  </div>
+</nav>
+
+<script>
+  
+  document.addEventListener('DOMContentLoaded', function () {
+    const searchToggle = document.getElementById('searchToggle');
+    const searchInputWrapper = document.getElementById('searchInputWrapper');
+
+    function showSearch() {
+      if (searchInputWrapper) {
+        searchInputWrapper.classList.add('show');
+        
+        const input = searchInputWrapper.querySelector('input');
+        if (input) {
+          setTimeout(() => input.focus(), 200);
+        }
+      }
+    }
+
+    function hideSearch() {
+      if (searchInputWrapper) {
+        searchInputWrapper.classList.remove('show');
+        
+        const input = searchInputWrapper.querySelector('input');
+        if (input) {
+          input.value = '';
+          input.blur();
+        }
+        
+        hideSearchResults();
+      }
+    }
+
+    function hideSearchResults() {
+      
+      const searchResults = document.querySelector('.td-search__results');
+      if (searchResults) {
+        searchResults.classList.remove('is-active');
+        searchResults.style.display = 'none';
+        searchResults.style.visibility = 'hidden';
+      }
+
+      
+      const docSearchModal = document.querySelector('.DocSearch-Modal');
+      if (docSearchModal) {
+        docSearchModal.style.display = 'none';
+        const backdrop = document.querySelector('.DocSearch-Backdrop');
+        if (backdrop) {
+          backdrop.style.display = 'none';
+        }
+      }
+
+      
+      const searchOverlay = document.querySelector('.td-search-overlay');
+      if (searchOverlay) {
+        searchOverlay.style.display = 'none';
+      }
+
+      
+      const algoliaAutocomplete = document.querySelector('.algolia-autocomplete .aa-dropdown-menu');
+      if (algoliaAutocomplete) {
+        algoliaAutocomplete.style.display = 'none';
+      }
+
+      
+      const lunrResults = document.querySelector('#td-search__results-container');
+      if (lunrResults) {
+        lunrResults.style.display = 'none';
+      }
+
+      
+      const overlays = document.querySelectorAll('.modal-backdrop, [class*="search"][class*="overlay"], [class*="search"][class*="backdrop"]');
+      overlays.forEach(function (overlay) {
+        overlay.style.display = 'none';
+        overlay.style.visibility = 'hidden';
+        if (overlay.classList.contains('show')) {
+          overlay.classList.remove('show');
+        }
+      });
+
+      
+      document.body.classList.remove('modal-open', 'search-open');
+      document.body.style.overflow = '';
+
+      
+      const closeButtons = document.querySelectorAll('.td-search__close, [class*="search"][class*="close"], .modal-close');
+      closeButtons.forEach(function (btn) {
+        if (btn.offsetParent !== null) {
+          btn.click();
+        }
+      });
+
+      
+      const searchCloseEvent = new CustomEvent('td.search.close');
+      document.dispatchEvent(searchCloseEvent);
+    }
+
+    if (searchToggle && searchInputWrapper) {
+      
+      searchToggle.addEventListener('click', function (e) {
+        e.stopPropagation();
+        if (searchInputWrapper.classList.contains('show')) {
+          hideSearch();
+        } else {
+          showSearch();
+        }
+      });
+
+      
+      searchInputWrapper.addEventListener('click', function (e) {
+        e.stopPropagation();
+      });
+
+      
+      document.addEventListener('click', function (e) {
+        if (!e.target.closest('.navbar-search') &&
+          !e.target.closest('.td-search__results') &&
+          !e.target.closest('.DocSearch-Modal') &&
+          !e.target.closest('.algolia-autocomplete')) {
+          if (searchInputWrapper.classList.contains('show')) {
+            hideSearch();
+          } else {
+            hideSearchResults();
+          }
+        }
+      });
+
+      
+      document.addEventListener('keydown', function (e) {
+        if (e.key === 'Escape' || e.key === 'Esc') {
+          hideSearch();
+        }
+      });
+    }
+
+    
+    const dropdownToggles = document.querySelectorAll('.navbar-nav .dropdown > .dropdown-toggle');
+
+    dropdownToggles.forEach(function (toggle) {
+      toggle.addEventListener('click', function (e) {
+        if (window.innerWidth < 992) {
+          e.preventDefault();
+          e.stopPropagation(); 
+          const parentLi = this.parentElement;
+
+          
+          document.querySelectorAll('.navbar-nav .dropdown.show').forEach(function (li) {
+            if (li !== parentLi) {
+              li.classList.remove('show');
+              const menu = li.querySelector('.dropdown-menu');
+              if (menu) menu.classList.remove('show');
+            }
+          });
+
+          
+          parentLi.classList.toggle('show');
+          const dropdownMenu = parentLi.querySelector('.dropdown-menu');
+          if (dropdownMenu) dropdownMenu.classList.toggle('show');
+        }
+      });
+    });
+
+    
+    document.addEventListener('click', function (e) {
+      if (!e.target.closest('.navbar-nav .dropdown')) {
+        document.querySelectorAll('.navbar-nav .dropdown-menu.show').forEach(function (menu) {
+          menu.classList.remove('show');
+        });
+      }
+    });
+
+    
+    const mainNavbar = document.getElementById('main_navbar');
+    const navbarToggler = document.querySelector('.navbar-toggler');
+
+    if (mainNavbar && navbarToggler) {
+      
+      const closeMenu = () => {
+        if (typeof bootstrap !== 'undefined' && bootstrap.Collapse) {
+          const bsCollapse = bootstrap.Collapse.getInstance(mainNavbar) || new bootstrap.Collapse(mainNavbar, { toggle: false });
+          bsCollapse.hide();
+        } else {
+          mainNavbar.classList.remove('show');
+        }
+        
+        navbarToggler.setAttribute('aria-expanded', 'false');
+        navbarToggler.classList.add('collapsed');
+      };
+
+      
+      const openMenu = () => {
+        if (typeof bootstrap !== 'undefined' && bootstrap.Collapse) {
+          const bsCollapse = bootstrap.Collapse.getInstance(mainNavbar) || new bootstrap.Collapse(mainNavbar, { toggle: false });
+          bsCollapse.show();
+        } else {
+          mainNavbar.classList.add('show');
+        }
+        
+        navbarToggler.setAttribute('aria-expanded', 'true');
+        navbarToggler.classList.remove('collapsed');
+      };
+
+      document.addEventListener('click', function (e) {
+        const isMenuOpen = mainNavbar.classList.contains('show');
+        const isCollapsing = mainNavbar.classList.contains('collapsing');
+
+        if (isMenuOpen && !isCollapsing) {
+          
+          if (!mainNavbar.contains(e.target) && !navbarToggler.contains(e.target)) {
+            closeMenu();
+          }
+        }
+      });
+
+      
+      navbarToggler.addEventListener('click', function (e) {
+        e.preventDefault();
+        e.stopPropagation();
+
+        if (mainNavbar.classList.contains('show')) {
+          closeMenu();
+        } else {
+          openMenu();
+        }
+      });
+    }
+  });
+</script>
+  </header>
+  <div class="container-fluid td-outer">
+    <div class="td-main">
+      <div class="row flex-xl-nowrap">
+        <aside class="col-12 col-md-3 col-xl-2 td-sidebar d-print-none">
+          <div class="td-sticky-container">
+            <div class="td-sticky-content">
+              <div id="td-sidebar-menu" class="td-sidebar__inner">
+  <div id="content-mobile">
+  <form class="td-sidebar__search d-flex align-items-center">
+    <div class="td-search td-search--offline">
+  <div class="td-search__icon"></div>
+  <input
+    type="search"
+    class="td-search__input form-control"
+    placeholder="Search this site…"
+    aria-label="Search this site…"
+    autocomplete="off"
+    
+    data-offline-search-index-json-src="https://kouki-tw.github.io/ytaoCrow.github.io/offline-search-index.json"
+    data-offline-search-base-href="https://kouki-tw.github.io/ytaoCrow.github.io/"
+    data-offline-search-max-results="10"
+  >
+</div>
+    <button class="btn btn-link td-sidebar__toggle d-md-none p-0 ms-3 fas fa-bars" type="button" data-bs-toggle="collapse" data-bs-target="#td-section-nav" aria-controls="td-section-nav" aria-expanded="false" aria-label="Toggle section navigation">
+    </button>
+  </form>
+  </div>
+  <div id="content-desktop"></div>
+  <nav class="td-sidebar-nav collapse td-sidebar-nav--search-disabled foldable-nav" id="td-section-nav">
+    <ul class="td-sidebar-nav__section pe-md-3 ul-0">
+      <li class="td-sidebar-nav__section-title td-sidebar-nav__section with-child active-path" id="m-45-li">
+  <a href="https://kouki-tw.github.io/ytaoCrow.github.io/45/" class="align-left ps-0 td-sidebar-link td-sidebar-link__section tree-root" id="m-45"><span class="">AK 4.4.X</span></a>
+  <ul class="ul-1">
+    <li class="td-sidebar-nav__section-title td-sidebar-nav__section with-child" id="m-45getting-started-li">
+  <input type="checkbox" id="m-45getting-started-check"/>
+  <label for="m-45getting-started-check"><a href="https://kouki-tw.github.io/ytaoCrow.github.io/45/getting-started/" class="align-left ps-0  td-sidebar-link td-sidebar-link__section" id="m-45getting-started"><span class="">Getting Started</span></a></label>
+  
+  <ul class="ul-2 foldable">
+    <li class="td-sidebar-nav__section-title td-sidebar-nav__section without-child" id="m-45getting-startedintroduction-li">
+  <input type="checkbox" id="m-45getting-startedintroduction-check"/>
+  <label for="m-45getting-startedintroduction-check"><a href="https://kouki-tw.github.io/ytaoCrow.github.io/45/getting-started/introduction/" class="align-left ps-0  td-sidebar-link td-sidebar-link__page" id="m-45getting-startedintroduction"><span class="">Introduction</span></a></label>
+  
+</li><li class="td-sidebar-nav__section-title td-sidebar-nav__section without-child" id="m-45getting-starteduses-li">
+  <input type="checkbox" id="m-45getting-starteduses-check"/>
+  <label for="m-45getting-starteduses-check"><a href="https://kouki-tw.github.io/ytaoCrow.github.io/45/getting-started/uses/" class="align-left ps-0  td-sidebar-link td-sidebar-link__page" id="m-45getting-starteduses"><span class="">Use Cases</span></a></label>
+  
+</li><li class="td-sidebar-nav__section-title td-sidebar-nav__section without-child" id="m-45getting-startedquickstart-li">
+  <input type="checkbox" id="m-45getting-startedquickstart-check"/>
+  <label for="m-45getting-startedquickstart-check"><a href="https://kouki-tw.github.io/ytaoCrow.github.io/45/getting-started/quickstart/" class="align-left ps-0  td-sidebar-link td-sidebar-link__page" id="m-45getting-startedquickstart"><span class="">Quick Start</span></a></label>
+  
+</li><li class="td-sidebar-nav__section-title td-sidebar-nav__section without-child" id="m-45getting-startedecosystem-li">
+  <input type="checkbox" id="m-45getting-startedecosystem-check"/>
+  <label for="m-45getting-startedecosystem-check"><a href="https://kouki-tw.github.io/ytaoCrow.github.io/45/getting-started/ecosystem/" class="align-left ps-0  td-sidebar-link td-sidebar-link__page" id="m-45getting-startedecosystem"><span class="">Ecosystem</span></a></label>
+  
+</li><li class="td-sidebar-nav__section-title td-sidebar-nav__section without-child" id="m-45getting-startedupgrade-li">
+  <input type="checkbox" id="m-45getting-startedupgrade-check"/>
+  <label for="m-45getting-startedupgrade-check"><a href="https://kouki-tw.github.io/ytaoCrow.github.io/45/getting-started/upgrade/" class="align-left ps-0  td-sidebar-link td-sidebar-link__page" id="m-45getting-startedupgrade"><span class="">Upgrading</span></a></label>
+  
+</li><li class="td-sidebar-nav__section-title td-sidebar-nav__section without-child" id="m-45getting-startedzk2kraft-li">
+  <input type="checkbox" id="m-45getting-startedzk2kraft-check"/>
+  <label for="m-45getting-startedzk2kraft-check"><a href="https://kouki-tw.github.io/ytaoCrow.github.io/45/getting-started/zk2kraft/" class="align-left ps-0  td-sidebar-link td-sidebar-link__page" id="m-45getting-startedzk2kraft"><span class="">KRaft vs ZooKeeper</span></a></label>
+  
+</li><li class="td-sidebar-nav__section-title td-sidebar-nav__section without-child" id="m-45getting-startedcompatibility-li">
+  <input type="checkbox" id="m-45getting-startedcompatibility-check"/>
+  <label for="m-45getting-startedcompatibility-check"><a href="https://kouki-tw.github.io/ytaoCrow.github.io/45/getting-started/compatibility/" class="align-left ps-0  td-sidebar-link td-sidebar-link__page" id="m-45getting-startedcompatibility"><span class="">Compatibility</span></a></label>
+  
+</li><li class="td-sidebar-nav__section-title td-sidebar-nav__section without-child" id="m-45getting-starteddocker-li">
+  <input type="checkbox" id="m-45getting-starteddocker-check"/>
+  <label for="m-45getting-starteddocker-check"><a href="https://kouki-tw.github.io/ytaoCrow.github.io/45/getting-started/docker/" class="align-left ps-0  td-sidebar-link td-sidebar-link__page" id="m-45getting-starteddocker"><span class="">Docker</span></a></label>
+  
+</li>
+  </ul>
+</li><li class="td-sidebar-nav__section-title td-sidebar-nav__section with-child" id="m-45apis-li">
+  <input type="checkbox" id="m-45apis-check"/>
+  <label for="m-45apis-check"><a href="https://kouki-tw.github.io/ytaoCrow.github.io/45/apis/" class="align-left ps-0  td-sidebar-link td-sidebar-link__section" id="m-45apis"><span class="">API</span></a></label>
+  
+  <ul class="ul-2 foldable">
+    <li class="td-sidebar-nav__section-title td-sidebar-nav__section without-child" id="m-45apisinternal-api-checker-li">
+  <input type="checkbox" id="m-45apisinternal-api-checker-check"/>
+  <label for="m-45apisinternal-api-checker-check"><a href="https://kouki-tw.github.io/ytaoCrow.github.io/45/apis/internal-api-checker/" class="align-left ps-0  td-sidebar-link td-sidebar-link__page" id="m-45apisinternal-api-checker"><span class="">Internal API Checker</span></a></label>
+  
+</li>
+  </ul>
+</li><li class="td-sidebar-nav__section-title td-sidebar-nav__section with-child" id="m-45configuration-li">
+  <input type="checkbox" id="m-45configuration-check"/>
+  <label for="m-45configuration-check"><a href="https://kouki-tw.github.io/ytaoCrow.github.io/45/configuration/" class="align-left ps-0  td-sidebar-link td-sidebar-link__section" id="m-45configuration"><span class="">Configuration</span></a></label>
+  
+  <ul class="ul-2 foldable">
+    <li class="td-sidebar-nav__section-title td-sidebar-nav__section without-child" id="m-45configurationbroker-configs-li">
+  <input type="checkbox" id="m-45configurationbroker-configs-check"/>
+  <label for="m-45configurationbroker-configs-check"><a href="https://kouki-tw.github.io/ytaoCrow.github.io/45/configuration/broker-configs/" class="align-left ps-0  td-sidebar-link td-sidebar-link__page" id="m-45configurationbroker-configs"><span class="">Broker Configs</span></a></label>
+  
+</li><li class="td-sidebar-nav__section-title td-sidebar-nav__section without-child" id="m-45configurationtopic-configs-li">
+  <input type="checkbox" id="m-45configurationtopic-configs-check"/>
+  <label for="m-45configurationtopic-configs-check"><a href="https://kouki-tw.github.io/ytaoCrow.github.io/45/configuration/topic-configs/" class="align-left ps-0  td-sidebar-link td-sidebar-link__page" id="m-45configurationtopic-configs"><span class="">Topic Configs</span></a></label>
+  
+</li><li class="td-sidebar-nav__section-title td-sidebar-nav__section without-child" id="m-45configurationgroup-configs-li">
+  <input type="checkbox" id="m-45configurationgroup-configs-check"/>
+  <label for="m-45configurationgroup-configs-check"><a href="https://kouki-tw.github.io/ytaoCrow.github.io/45/configuration/group-configs/" class="align-left ps-0  td-sidebar-link td-sidebar-link__page" id="m-45configurationgroup-configs"><span class="">Group Configs</span></a></label>
+  
+</li><li class="td-sidebar-nav__section-title td-sidebar-nav__section without-child" id="m-45configurationproducer-configs-li">
+  <input type="checkbox" id="m-45configurationproducer-configs-check"/>
+  <label for="m-45configurationproducer-configs-check"><a href="https://kouki-tw.github.io/ytaoCrow.github.io/45/configuration/producer-configs/" class="align-left ps-0  td-sidebar-link td-sidebar-link__page" id="m-45configurationproducer-configs"><span class="">Producer Configs</span></a></label>
+  
+</li><li class="td-sidebar-nav__section-title td-sidebar-nav__section without-child" id="m-45configurationconsumer-configs-li">
+  <input type="checkbox" id="m-45configurationconsumer-configs-check"/>
+  <label for="m-45configurationconsumer-configs-check"><a href="https://kouki-tw.github.io/ytaoCrow.github.io/45/configuration/consumer-configs/" class="align-left ps-0  td-sidebar-link td-sidebar-link__page" id="m-45configurationconsumer-configs"><span class="">Consumer and Share Consumer Configs</span></a></label>
+  
+</li><li class="td-sidebar-nav__section-title td-sidebar-nav__section without-child" id="m-45configurationkafka-connect-configs-li">
+  <input type="checkbox" id="m-45configurationkafka-connect-configs-check"/>
+  <label for="m-45configurationkafka-connect-configs-check"><a href="https://kouki-tw.github.io/ytaoCrow.github.io/45/configuration/kafka-connect-configs/" class="align-left ps-0  td-sidebar-link td-sidebar-link__page" id="m-45configurationkafka-connect-configs"><span class="">Kafka Connect Configs</span></a></label>
+  
+</li><li class="td-sidebar-nav__section-title td-sidebar-nav__section without-child" id="m-45configurationkafka-streams-configs-li">
+  <input type="checkbox" id="m-45configurationkafka-streams-configs-check"/>
+  <label for="m-45configurationkafka-streams-configs-check"><a href="https://kouki-tw.github.io/ytaoCrow.github.io/45/configuration/kafka-streams-configs/" class="align-left ps-0  td-sidebar-link td-sidebar-link__page" id="m-45configurationkafka-streams-configs"><span class="">Kafka Streams Configs</span></a></label>
+  
+</li><li class="td-sidebar-nav__section-title td-sidebar-nav__section without-child" id="m-45configurationadmin-configs-li">
+  <input type="checkbox" id="m-45configurationadmin-configs-check"/>
+  <label for="m-45configurationadmin-configs-check"><a href="https://kouki-tw.github.io/ytaoCrow.github.io/45/configuration/admin-configs/" class="align-left ps-0  td-sidebar-link td-sidebar-link__page" id="m-45configurationadmin-configs"><span class="">Admin Configs</span></a></label>
+  
+</li><li class="td-sidebar-nav__section-title td-sidebar-nav__section without-child" id="m-45configurationmirrormaker-configs-li">
+  <input type="checkbox" id="m-45configurationmirrormaker-configs-check"/>
+  <label for="m-45configurationmirrormaker-configs-check"><a href="https://kouki-tw.github.io/ytaoCrow.github.io/45/configuration/mirrormaker-configs/" class="align-left ps-0  td-sidebar-link td-sidebar-link__page" id="m-45configurationmirrormaker-configs"><span class="">MirrorMaker Configs</span></a></label>
+  
+</li><li class="td-sidebar-nav__section-title td-sidebar-nav__section without-child" id="m-45configurationsystem-properties-li">
+  <input type="checkbox" id="m-45configurationsystem-properties-check"/>
+  <label for="m-45configurationsystem-properties-check"><a href="https://kouki-tw.github.io/ytaoCrow.github.io/45/configuration/system-properties/" class="align-left ps-0  td-sidebar-link td-sidebar-link__page" id="m-45configurationsystem-properties"><span class="">System Properties</span></a></label>
+  
+</li><li class="td-sidebar-nav__section-title td-sidebar-nav__section without-child" id="m-45configurationtiered-storage-configs-li">
+  <input type="checkbox" id="m-45configurationtiered-storage-configs-check"/>
+  <label for="m-45configurationtiered-storage-configs-check"><a href="https://kouki-tw.github.io/ytaoCrow.github.io/45/configuration/tiered-storage-configs/" class="align-left ps-0  td-sidebar-link td-sidebar-link__page" id="m-45configurationtiered-storage-configs"><span class="">Tiered Storage Configs</span></a></label>
+  
+</li><li class="td-sidebar-nav__section-title td-sidebar-nav__section without-child" id="m-45configurationconfiguration-providers-li">
+  <input type="checkbox" id="m-45configurationconfiguration-providers-check"/>
+  <label for="m-45configurationconfiguration-providers-check"><a href="https://kouki-tw.github.io/ytaoCrow.github.io/45/configuration/configuration-providers/" class="align-left ps-0  td-sidebar-link td-sidebar-link__page" id="m-45configurationconfiguration-providers"><span class="">Configuration Providers</span></a></label>
+  
+</li>
+  </ul>
+</li><li class="td-sidebar-nav__section-title td-sidebar-nav__section with-child" id="m-45design-li">
+  <input type="checkbox" id="m-45design-check"/>
+  <label for="m-45design-check"><a href="https://kouki-tw.github.io/ytaoCrow.github.io/45/design/" class="align-left ps-0  td-sidebar-link td-sidebar-link__section" id="m-45design"><span class="">Design</span></a></label>
+  
+  <ul class="ul-2 foldable">
+    <li class="td-sidebar-nav__section-title td-sidebar-nav__section without-child" id="m-45designdesign-li">
+  <input type="checkbox" id="m-45designdesign-check"/>
+  <label for="m-45designdesign-check"><a href="https://kouki-tw.github.io/ytaoCrow.github.io/45/design/design/" class="align-left ps-0  td-sidebar-link td-sidebar-link__page" id="m-45designdesign"><span class="">Design</span></a></label>
+  
+</li><li class="td-sidebar-nav__section-title td-sidebar-nav__section without-child" id="m-45designprotocol-li">
+  <input type="checkbox" id="m-45designprotocol-check"/>
+  <label for="m-45designprotocol-check"><a href="https://kouki-tw.github.io/ytaoCrow.github.io/45/design/protocol/" class="align-left ps-0  td-sidebar-link td-sidebar-link__page" id="m-45designprotocol"><span class="">Protocol</span></a></label>
+  
+</li>
+  </ul>
+</li><li class="td-sidebar-nav__section-title td-sidebar-nav__section with-child" id="m-45implementation-li">
+  <input type="checkbox" id="m-45implementation-check"/>
+  <label for="m-45implementation-check"><a href="https://kouki-tw.github.io/ytaoCrow.github.io/45/implementation/" class="align-left ps-0  td-sidebar-link td-sidebar-link__section" id="m-45implementation"><span class="">Implementation</span></a></label>
+  
+  <ul class="ul-2 foldable">
+    <li class="td-sidebar-nav__section-title td-sidebar-nav__section without-child" id="m-45implementationnetwork-layer-li">
+  <input type="checkbox" id="m-45implementationnetwork-layer-check"/>
+  <label for="m-45implementationnetwork-layer-check"><a href="https://kouki-tw.github.io/ytaoCrow.github.io/45/implementation/network-layer/" class="align-left ps-0  td-sidebar-link td-sidebar-link__page" id="m-45implementationnetwork-layer"><span class="">Network Layer</span></a></label>
+  
+</li><li class="td-sidebar-nav__section-title td-sidebar-nav__section without-child" id="m-45implementationmessages-li">
+  <input type="checkbox" id="m-45implementationmessages-check"/>
+  <label for="m-45implementationmessages-check"><a href="https://kouki-tw.github.io/ytaoCrow.github.io/45/implementation/messages/" class="align-left ps-0  td-sidebar-link td-sidebar-link__page" id="m-45implementationmessages"><span class="">Messages</span></a></label>
+  
+</li><li class="td-sidebar-nav__section-title td-sidebar-nav__section without-child" id="m-45implementationmessage-format-li">
+  <input type="checkbox" id="m-45implementationmessage-format-check"/>
+  <label for="m-45implementationmessage-format-check"><a href="https://kouki-tw.github.io/ytaoCrow.github.io/45/implementation/message-format/" class="align-left ps-0  td-sidebar-link td-sidebar-link__page" id="m-45implementationmessage-format"><span class="">Message Format</span></a></label>
+  
+</li><li class="td-sidebar-nav__section-title td-sidebar-nav__section without-child" id="m-45implementationlog-li">
+  <input type="checkbox" id="m-45implementationlog-check"/>
+  <label for="m-45implementationlog-check"><a href="https://kouki-tw.github.io/ytaoCrow.github.io/45/implementation/log/" class="align-left ps-0  td-sidebar-link td-sidebar-link__page" id="m-45implementationlog"><span class="">Log</span></a></label>
+  
+</li><li class="td-sidebar-nav__section-title td-sidebar-nav__section without-child" id="m-45implementationdistribution-li">
+  <input type="checkbox" id="m-45implementationdistribution-check"/>
+  <label for="m-45implementationdistribution-check"><a href="https://kouki-tw.github.io/ytaoCrow.github.io/45/implementation/distribution/" class="align-left ps-0  td-sidebar-link td-sidebar-link__page" id="m-45implementationdistribution"><span class="">Distribution</span></a></label>
+  
+</li>
+  </ul>
+</li><li class="td-sidebar-nav__section-title td-sidebar-nav__section with-child" id="m-45operations-li">
+  <input type="checkbox" id="m-45operations-check"/>
+  <label for="m-45operations-check"><a href="https://kouki-tw.github.io/ytaoCrow.github.io/45/operations/" class="align-left ps-0  td-sidebar-link td-sidebar-link__section" id="m-45operations"><span class="">Operations</span></a></label>
+  
+  <ul class="ul-2 foldable">
+    <li class="td-sidebar-nav__section-title td-sidebar-nav__section without-child" id="m-45operationsbasic-kafka-operations-li">
+  <input type="checkbox" id="m-45operationsbasic-kafka-operations-check"/>
+  <label for="m-45operationsbasic-kafka-operations-check"><a href="https://kouki-tw.github.io/ytaoCrow.github.io/45/operations/basic-kafka-operations/" class="align-left ps-0  td-sidebar-link td-sidebar-link__page" id="m-45operationsbasic-kafka-operations"><span class="">Basic Kafka Operations</span></a></label>
+  
+</li><li class="td-sidebar-nav__section-title td-sidebar-nav__section without-child" id="m-45operationsdatacenters-li">
+  <input type="checkbox" id="m-45operationsdatacenters-check"/>
+  <label for="m-45operationsdatacenters-check"><a href="https://kouki-tw.github.io/ytaoCrow.github.io/45/operations/datacenters/" class="align-left ps-0  td-sidebar-link td-sidebar-link__page" id="m-45operationsdatacenters"><span class="">Datacenters</span></a></label>
+  
+</li><li class="td-sidebar-nav__section-title td-sidebar-nav__section without-child" id="m-45operationsgeo-replication-cross-cluster-data-mirroring-li">
+  <input type="checkbox" id="m-45operationsgeo-replication-cross-cluster-data-mirroring-check"/>
+  <label for="m-45operationsgeo-replication-cross-cluster-data-mirroring-check"><a href="https://kouki-tw.github.io/ytaoCrow.github.io/45/operations/geo-replication-cross-cluster-data-mirroring/" class="align-left ps-0  td-sidebar-link td-sidebar-link__page" id="m-45operationsgeo-replication-cross-cluster-data-mirroring"><span class="">Geo-Replication (Cross-Cluster Data Mirroring)</span></a></label>
+  
+</li><li class="td-sidebar-nav__section-title td-sidebar-nav__section without-child" id="m-45operationsmulti-tenancy-li">
+  <input type="checkbox" id="m-45operationsmulti-tenancy-check"/>
+  <label for="m-45operationsmulti-tenancy-check"><a href="https://kouki-tw.github.io/ytaoCrow.github.io/45/operations/multi-tenancy/" class="align-left ps-0  td-sidebar-link td-sidebar-link__page" id="m-45operationsmulti-tenancy"><span class="">Multi-Tenancy</span></a></label>
+  
+</li><li class="td-sidebar-nav__section-title td-sidebar-nav__section without-child" id="m-45operationsjava-version-li">
+  <input type="checkbox" id="m-45operationsjava-version-check"/>
+  <label for="m-45operationsjava-version-check"><a href="https://kouki-tw.github.io/ytaoCrow.github.io/45/operations/java-version/" class="align-left ps-0  td-sidebar-link td-sidebar-link__page" id="m-45operationsjava-version"><span class="">Java Version</span></a></label>
+  
+</li><li class="td-sidebar-nav__section-title td-sidebar-nav__section without-child" id="m-45operationshardware-and-os-li">
+  <input type="checkbox" id="m-45operationshardware-and-os-check"/>
+  <label for="m-45operationshardware-and-os-check"><a href="https://kouki-tw.github.io/ytaoCrow.github.io/45/operations/hardware-and-os/" class="align-left ps-0  td-sidebar-link td-sidebar-link__page" id="m-45operationshardware-and-os"><span class="">Hardware and OS</span></a></label>
+  
+</li><li class="td-sidebar-nav__section-title td-sidebar-nav__section without-child" id="m-45operationsmonitoring-li">
+  <input type="checkbox" id="m-45operationsmonitoring-check"/>
+  <label for="m-45operationsmonitoring-check"><a href="https://kouki-tw.github.io/ytaoCrow.github.io/45/operations/monitoring/" class="align-left ps-0  td-sidebar-link td-sidebar-link__page" id="m-45operationsmonitoring"><span class="">Monitoring</span></a></label>
+  
+</li><li class="td-sidebar-nav__section-title td-sidebar-nav__section without-child" id="m-45operationskraft-li">
+  <input type="checkbox" id="m-45operationskraft-check"/>
+  <label for="m-45operationskraft-check"><a href="https://kouki-tw.github.io/ytaoCrow.github.io/45/operations/kraft/" class="align-left ps-0  td-sidebar-link td-sidebar-link__page" id="m-45operationskraft"><span class="">KRaft</span></a></label>
+  
+</li><li class="td-sidebar-nav__section-title td-sidebar-nav__section without-child" id="m-45operationstiered-storage-li">
+  <input type="checkbox" id="m-45operationstiered-storage-check"/>
+  <label for="m-45operationstiered-storage-check"><a href="https://kouki-tw.github.io/ytaoCrow.github.io/45/operations/tiered-storage/" class="align-left ps-0  td-sidebar-link td-sidebar-link__page" id="m-45operationstiered-storage"><span class="">Tiered Storage</span></a></label>
+  
+</li><li class="td-sidebar-nav__section-title td-sidebar-nav__section without-child" id="m-45operationsconsumer-rebalance-protocol-li">
+  <input type="checkbox" id="m-45operationsconsumer-rebalance-protocol-check"/>
+  <label for="m-45operationsconsumer-rebalance-protocol-check"><a href="https://kouki-tw.github.io/ytaoCrow.github.io/45/operations/consumer-rebalance-protocol/" class="align-left ps-0  td-sidebar-link td-sidebar-link__page" id="m-45operationsconsumer-rebalance-protocol"><span class="">Consumer Rebalance Protocol</span></a></label>
+  
+</li><li class="td-sidebar-nav__section-title td-sidebar-nav__section without-child" id="m-45operationstransaction-protocol-li">
+  <input type="checkbox" id="m-45operationstransaction-protocol-check"/>
+  <label for="m-45operationstransaction-protocol-check"><a href="https://kouki-tw.github.io/ytaoCrow.github.io/45/operations/transaction-protocol/" class="align-left ps-0  td-sidebar-link td-sidebar-link__page" id="m-45operationstransaction-protocol"><span class="">Transaction Protocol</span></a></label>
+  
+</li><li class="td-sidebar-nav__section-title td-sidebar-nav__section without-child" id="m-45operationseligible-leader-replicas-li">
+  <input type="checkbox" id="m-45operationseligible-leader-replicas-check"/>
+  <label for="m-45operationseligible-leader-replicas-check"><a href="https://kouki-tw.github.io/ytaoCrow.github.io/45/operations/eligible-leader-replicas/" class="align-left ps-0  td-sidebar-link td-sidebar-link__page" id="m-45operationseligible-leader-replicas"><span class="">Eligible Leader Replicas</span></a></label>
+  
+</li>
+  </ul>
+</li><li class="td-sidebar-nav__section-title td-sidebar-nav__section with-child" id="m-45security-li">
+  <input type="checkbox" id="m-45security-check"/>
+  <label for="m-45security-check"><a href="https://kouki-tw.github.io/ytaoCrow.github.io/45/security/" class="align-left ps-0  td-sidebar-link td-sidebar-link__section" id="m-45security"><span class="">Security</span></a></label>
+  
+  <ul class="ul-2 foldable">
+    <li class="td-sidebar-nav__section-title td-sidebar-nav__section without-child" id="m-45securitysecurity-overview-li">
+  <input type="checkbox" id="m-45securitysecurity-overview-check"/>
+  <label for="m-45securitysecurity-overview-check"><a href="https://kouki-tw.github.io/ytaoCrow.github.io/45/security/security-overview/" class="align-left ps-0  td-sidebar-link td-sidebar-link__page" id="m-45securitysecurity-overview"><span class="">Security Overview</span></a></label>
+  
+</li><li class="td-sidebar-nav__section-title td-sidebar-nav__section without-child" id="m-45securitylistener-configuration-li">
+  <input type="checkbox" id="m-45securitylistener-configuration-check"/>
+  <label for="m-45securitylistener-configuration-check"><a href="https://kouki-tw.github.io/ytaoCrow.github.io/45/security/listener-configuration/" class="align-left ps-0  td-sidebar-link td-sidebar-link__page" id="m-45securitylistener-configuration"><span class="">Listener Configuration</span></a></label>
+  
+</li><li class="td-sidebar-nav__section-title td-sidebar-nav__section without-child" id="m-45securityencryption-and-authentication-using-ssl-li">
+  <input type="checkbox" id="m-45securityencryption-and-authentication-using-ssl-check"/>
+  <label for="m-45securityencryption-and-authentication-using-ssl-check"><a href="https://kouki-tw.github.io/ytaoCrow.github.io/45/security/encryption-and-authentication-using-ssl/" class="align-left ps-0  td-sidebar-link td-sidebar-link__page" id="m-45securityencryption-and-authentication-using-ssl"><span class="">Encryption and Authentication using SSL</span></a></label>
+  
+</li><li class="td-sidebar-nav__section-title td-sidebar-nav__section without-child" id="m-45securityauthentication-using-sasl-li">
+  <input type="checkbox" id="m-45securityauthentication-using-sasl-check"/>
+  <label for="m-45securityauthentication-using-sasl-check"><a href="https://kouki-tw.github.io/ytaoCrow.github.io/45/security/authentication-using-sasl/" class="align-left ps-0  td-sidebar-link td-sidebar-link__page" id="m-45securityauthentication-using-sasl"><span class="">Authentication using SASL</span></a></label>
+  
+</li><li class="td-sidebar-nav__section-title td-sidebar-nav__section without-child" id="m-45securityauthorization-and-acls-li">
+  <input type="checkbox" id="m-45securityauthorization-and-acls-check"/>
+  <label for="m-45securityauthorization-and-acls-check"><a href="https://kouki-tw.github.io/ytaoCrow.github.io/45/security/authorization-and-acls/" class="align-left ps-0  td-sidebar-link td-sidebar-link__page" id="m-45securityauthorization-and-acls"><span class="">Authorization and ACLs</span></a></label>
+  
+</li><li class="td-sidebar-nav__section-title td-sidebar-nav__section without-child" id="m-45securityincorporating-security-features-in-a-running-cluster-li">
+  <input type="checkbox" id="m-45securityincorporating-security-features-in-a-running-cluster-check"/>
+  <label for="m-45securityincorporating-security-features-in-a-running-cluster-check"><a href="https://kouki-tw.github.io/ytaoCrow.github.io/45/security/incorporating-security-features-in-a-running-cluster/" class="align-left ps-0  td-sidebar-link td-sidebar-link__page" id="m-45securityincorporating-security-features-in-a-running-cluster"><span class="">Incorporating Security Features in a Running Cluster</span></a></label>
+  
+</li><li class="td-sidebar-nav__section-title td-sidebar-nav__section without-child" id="m-45securitysecurity-model-li">
+  <input type="checkbox" id="m-45securitysecurity-model-check"/>
+  <label for="m-45securitysecurity-model-check"><a href="https://kouki-tw.github.io/ytaoCrow.github.io/45/security/security-model/" class="align-left ps-0  td-sidebar-link td-sidebar-link__page" id="m-45securitysecurity-model"><span class="">Security Model</span></a></label>
+  
+</li><li class="td-sidebar-nav__section-title td-sidebar-nav__section without-child" id="m-45securitysecurity-model-connect-li">
+  <input type="checkbox" id="m-45securitysecurity-model-connect-check"/>
+  <label for="m-45securitysecurity-model-connect-check"><a href="https://kouki-tw.github.io/ytaoCrow.github.io/45/security/security-model-connect/" class="align-left ps-0  td-sidebar-link td-sidebar-link__page" id="m-45securitysecurity-model-connect"><span class="">Kafka Connect Security Model</span></a></label>
+  
+</li><li class="td-sidebar-nav__section-title td-sidebar-nav__section without-child" id="m-45securitysecurity-model-streams-li">
+  <input type="checkbox" id="m-45securitysecurity-model-streams-check"/>
+  <label for="m-45securitysecurity-model-streams-check"><a href="https://kouki-tw.github.io/ytaoCrow.github.io/45/security/security-model-streams/" class="align-left ps-0  td-sidebar-link td-sidebar-link__page" id="m-45securitysecurity-model-streams"><span class="">Kafka Streams Security Model</span></a></label>
+  
+</li>
+  </ul>
+</li><li class="td-sidebar-nav__section-title td-sidebar-nav__section with-child" id="m-45kafka-connect-li">
+  <input type="checkbox" id="m-45kafka-connect-check"/>
+  <label for="m-45kafka-connect-check"><a href="https://kouki-tw.github.io/ytaoCrow.github.io/45/kafka-connect/" class="align-left ps-0  td-sidebar-link td-sidebar-link__section" id="m-45kafka-connect"><span class="">Kafka Connect</span></a></label>
+  
+  <ul class="ul-2 foldable">
+    <li class="td-sidebar-nav__section-title td-sidebar-nav__section without-child" id="m-45kafka-connectoverview-li">
+  <input type="checkbox" id="m-45kafka-connectoverview-check"/>
+  <label for="m-45kafka-connectoverview-check"><a href="https://kouki-tw.github.io/ytaoCrow.github.io/45/kafka-connect/overview/" class="align-left ps-0  td-sidebar-link td-sidebar-link__page" id="m-45kafka-connectoverview"><span class="">Overview</span></a></label>
+  
+</li><li class="td-sidebar-nav__section-title td-sidebar-nav__section without-child" id="m-45kafka-connectuser-guide-li">
+  <input type="checkbox" id="m-45kafka-connectuser-guide-check"/>
+  <label for="m-45kafka-connectuser-guide-check"><a href="https://kouki-tw.github.io/ytaoCrow.github.io/45/kafka-connect/user-guide/" class="align-left ps-0  td-sidebar-link td-sidebar-link__page" id="m-45kafka-connectuser-guide"><span class="">User Guide</span></a></label>
+  
+</li><li class="td-sidebar-nav__section-title td-sidebar-nav__section without-child" id="m-45kafka-connectconnector-development-guide-li">
+  <input type="checkbox" id="m-45kafka-connectconnector-development-guide-check"/>
+  <label for="m-45kafka-connectconnector-development-guide-check"><a href="https://kouki-tw.github.io/ytaoCrow.github.io/45/kafka-connect/connector-development-guide/" class="align-left ps-0  td-sidebar-link td-sidebar-link__page" id="m-45kafka-connectconnector-development-guide"><span class="">Connector Development Guide</span></a></label>
+  
+</li><li class="td-sidebar-nav__section-title td-sidebar-nav__section without-child" id="m-45kafka-connectadministration-li">
+  <input type="checkbox" id="m-45kafka-connectadministration-check"/>
+  <label for="m-45kafka-connectadministration-check"><a href="https://kouki-tw.github.io/ytaoCrow.github.io/45/kafka-connect/administration/" class="align-left ps-0  td-sidebar-link td-sidebar-link__page" id="m-45kafka-connectadministration"><span class="">Administration</span></a></label>
+  
+</li>
+  </ul>
+</li><li class="td-sidebar-nav__section-title td-sidebar-nav__section with-child active-path" id="m-45streams-li">
+  <input type="checkbox" id="m-45streams-check" checked/>
+  <label for="m-45streams-check"><a href="https://kouki-tw.github.io/ytaoCrow.github.io/45/streams/" class="align-left ps-0  td-sidebar-link td-sidebar-link__section" id="m-45streams"><span class="">Kafka Streams</span></a></label>
+  
+  <ul class="ul-2 foldable">
+    <li class="td-sidebar-nav__section-title td-sidebar-nav__section without-child" id="m-45streamsintroduction-li">
+  <input type="checkbox" id="m-45streamsintroduction-check"/>
+  <label for="m-45streamsintroduction-check"><a href="https://kouki-tw.github.io/ytaoCrow.github.io/45/streams/introduction/" class="align-left ps-0  td-sidebar-link td-sidebar-link__page" id="m-45streamsintroduction"><span class="">Introduction</span></a></label>
+  
+</li><li class="td-sidebar-nav__section-title td-sidebar-nav__section without-child" id="m-45streamsquickstart-li">
+  <input type="checkbox" id="m-45streamsquickstart-check"/>
+  <label for="m-45streamsquickstart-check"><a href="https://kouki-tw.github.io/ytaoCrow.github.io/45/streams/quickstart/" class="align-left ps-0  td-sidebar-link td-sidebar-link__page" id="m-45streamsquickstart"><span class="">Quick Start</span></a></label>
+  
+</li><li class="td-sidebar-nav__section-title td-sidebar-nav__section without-child" id="m-45streamstutorial-li">
+  <input type="checkbox" id="m-45streamstutorial-check"/>
+  <label for="m-45streamstutorial-check"><a href="https://kouki-tw.github.io/ytaoCrow.github.io/45/streams/tutorial/" class="align-left ps-0  td-sidebar-link td-sidebar-link__page" id="m-45streamstutorial"><span class="">Write a streams app</span></a></label>
+  
+</li><li class="td-sidebar-nav__section-title td-sidebar-nav__section without-child" id="m-45streamscore-concepts-li">
+  <input type="checkbox" id="m-45streamscore-concepts-check"/>
+  <label for="m-45streamscore-concepts-check"><a href="https://kouki-tw.github.io/ytaoCrow.github.io/45/streams/core-concepts/" class="align-left ps-0  td-sidebar-link td-sidebar-link__page" id="m-45streamscore-concepts"><span class="">Core Concepts</span></a></label>
+  
+</li><li class="td-sidebar-nav__section-title td-sidebar-nav__section without-child" id="m-45streamsarchitecture-li">
+  <input type="checkbox" id="m-45streamsarchitecture-check"/>
+  <label for="m-45streamsarchitecture-check"><a href="https://kouki-tw.github.io/ytaoCrow.github.io/45/streams/architecture/" class="align-left ps-0  td-sidebar-link td-sidebar-link__page" id="m-45streamsarchitecture"><span class="">Architecture</span></a></label>
+  
+</li><li class="td-sidebar-nav__section-title td-sidebar-nav__section without-child" id="m-45streamsupgrade-guide-li">
+  <input type="checkbox" id="m-45streamsupgrade-guide-check"/>
+  <label for="m-45streamsupgrade-guide-check"><a href="https://kouki-tw.github.io/ytaoCrow.github.io/45/streams/upgrade-guide/" class="align-left ps-0  td-sidebar-link td-sidebar-link__page" id="m-45streamsupgrade-guide"><span class="">Upgrade Guide</span></a></label>
+  
+</li><li class="td-sidebar-nav__section-title td-sidebar-nav__section with-child active-path" id="m-45streamsdeveloper-guide-li">
+  <input type="checkbox" id="m-45streamsdeveloper-guide-check" checked/>
+  <label for="m-45streamsdeveloper-guide-check"><a href="https://kouki-tw.github.io/ytaoCrow.github.io/45/streams/developer-guide/" class="align-left ps-0  td-sidebar-link td-sidebar-link__section" id="m-45streamsdeveloper-guide"><span class="">Streams Developer Guide</span></a></label>
+  
+  <ul class="ul-3 foldable">
+    <li class="td-sidebar-nav__section-title td-sidebar-nav__section without-child" id="m-45streamsdeveloper-guidewrite-streams-app-li">
+  <input type="checkbox" id="m-45streamsdeveloper-guidewrite-streams-app-check"/>
+  <label for="m-45streamsdeveloper-guidewrite-streams-app-check"><a href="https://kouki-tw.github.io/ytaoCrow.github.io/45/streams/developer-guide/write-streams-app/" class="align-left ps-0  td-sidebar-link td-sidebar-link__page" id="m-45streamsdeveloper-guidewrite-streams-app"><span class="">Writing a Streams Application</span></a></label>
+  
+</li><li class="td-sidebar-nav__section-title td-sidebar-nav__section without-child" id="m-45streamsdeveloper-guideconfig-streams-li">
+  <input type="checkbox" id="m-45streamsdeveloper-guideconfig-streams-check"/>
+  <label for="m-45streamsdeveloper-guideconfig-streams-check"><a href="https://kouki-tw.github.io/ytaoCrow.github.io/45/streams/developer-guide/config-streams/" class="align-left ps-0  td-sidebar-link td-sidebar-link__page" id="m-45streamsdeveloper-guideconfig-streams"><span class="">Configuring a Streams Application</span></a></label>
+  
+</li><li class="td-sidebar-nav__section-title td-sidebar-nav__section without-child" id="m-45streamsdeveloper-guidedsl-api-li">
+  <input type="checkbox" id="m-45streamsdeveloper-guidedsl-api-check"/>
+  <label for="m-45streamsdeveloper-guidedsl-api-check"><a href="https://kouki-tw.github.io/ytaoCrow.github.io/45/streams/developer-guide/dsl-api/" class="align-left ps-0  td-sidebar-link td-sidebar-link__page" id="m-45streamsdeveloper-guidedsl-api"><span class="">Streams DSL</span></a></label>
+  
+</li><li class="td-sidebar-nav__section-title td-sidebar-nav__section without-child active-path" id="m-45streamsdeveloper-guideprocessor-api-li">
+  <input type="checkbox" id="m-45streamsdeveloper-guideprocessor-api-check" checked/>
+  <label for="m-45streamsdeveloper-guideprocessor-api-check"><a href="https://kouki-tw.github.io/ytaoCrow.github.io/45/streams/developer-guide/processor-api/" class="align-left ps-0  active td-sidebar-link td-sidebar-link__page" id="m-45streamsdeveloper-guideprocessor-api"><span class="td-sidebar-nav-active-item">Processor API</span></a></label>
+  
+</li><li class="td-sidebar-nav__section-title td-sidebar-nav__section without-child" id="m-45streamsdeveloper-guidedsl-topology-naming-li">
+  <input type="checkbox" id="m-45streamsdeveloper-guidedsl-topology-naming-check"/>
+  <label for="m-45streamsdeveloper-guidedsl-topology-naming-check"><a href="https://kouki-tw.github.io/ytaoCrow.github.io/45/streams/developer-guide/dsl-topology-naming/" class="align-left ps-0  td-sidebar-link td-sidebar-link__page" id="m-45streamsdeveloper-guidedsl-topology-naming"><span class="">Naming Operators in a Streams DSL application</span></a></label>
+  
+</li><li class="td-sidebar-nav__section-title td-sidebar-nav__section without-child" id="m-45streamsdeveloper-guidedatatypes-li">
+  <input type="checkbox" id="m-45streamsdeveloper-guidedatatypes-check"/>
+  <label for="m-45streamsdeveloper-guidedatatypes-check"><a href="https://kouki-tw.github.io/ytaoCrow.github.io/45/streams/developer-guide/datatypes/" class="align-left ps-0  td-sidebar-link td-sidebar-link__page" id="m-45streamsdeveloper-guidedatatypes"><span class="">Data Types and Serialization</span></a></label>
+  
+</li><li class="td-sidebar-nav__section-title td-sidebar-nav__section without-child" id="m-45streamsdeveloper-guidetesting-li">
+  <input type="checkbox" id="m-45streamsdeveloper-guidetesting-check"/>
+  <label for="m-45streamsdeveloper-guidetesting-check"><a href="https://kouki-tw.github.io/ytaoCrow.github.io/45/streams/developer-guide/testing/" class="align-left ps-0  td-sidebar-link td-sidebar-link__page" id="m-45streamsdeveloper-guidetesting"><span class="">Testing a Streams Application</span></a></label>
+  
+</li><li class="td-sidebar-nav__section-title td-sidebar-nav__section without-child" id="m-45streamsdeveloper-guideinteractive-queries-li">
+  <input type="checkbox" id="m-45streamsdeveloper-guideinteractive-queries-check"/>
+  <label for="m-45streamsdeveloper-guideinteractive-queries-check"><a href="https://kouki-tw.github.io/ytaoCrow.github.io/45/streams/developer-guide/interactive-queries/" class="align-left ps-0  td-sidebar-link td-sidebar-link__page" id="m-45streamsdeveloper-guideinteractive-queries"><span class="">Interactive Queries</span></a></label>
+  
+</li><li class="td-sidebar-nav__section-title td-sidebar-nav__section without-child" id="m-45streamsdeveloper-guidememory-mgmt-li">
+  <input type="checkbox" id="m-45streamsdeveloper-guidememory-mgmt-check"/>
+  <label for="m-45streamsdeveloper-guidememory-mgmt-check"><a href="https://kouki-tw.github.io/ytaoCrow.github.io/45/streams/developer-guide/memory-mgmt/" class="align-left ps-0  td-sidebar-link td-sidebar-link__page" id="m-45streamsdeveloper-guidememory-mgmt"><span class="">Memory Management</span></a></label>
+  
+</li><li class="td-sidebar-nav__section-title td-sidebar-nav__section without-child" id="m-45streamsdeveloper-guiderunning-app-li">
+  <input type="checkbox" id="m-45streamsdeveloper-guiderunning-app-check"/>
+  <label for="m-45streamsdeveloper-guiderunning-app-check"><a href="https://kouki-tw.github.io/ytaoCrow.github.io/45/streams/developer-guide/running-app/" class="align-left ps-0  td-sidebar-link td-sidebar-link__page" id="m-45streamsdeveloper-guiderunning-app"><span class="">Running Streams Applications</span></a></label>
+  
+</li><li class="td-sidebar-nav__section-title td-sidebar-nav__section without-child" id="m-45streamsdeveloper-guidemanage-topics-li">
+  <input type="checkbox" id="m-45streamsdeveloper-guidemanage-topics-check"/>
+  <label for="m-45streamsdeveloper-guidemanage-topics-check"><a href="https://kouki-tw.github.io/ytaoCrow.github.io/45/streams/developer-guide/manage-topics/" class="align-left ps-0  td-sidebar-link td-sidebar-link__page" id="m-45streamsdeveloper-guidemanage-topics"><span class="">Managing Streams Application Topics</span></a></label>
+  
+</li><li class="td-sidebar-nav__section-title td-sidebar-nav__section without-child" id="m-45streamsdeveloper-guidesecurity-li">
+  <input type="checkbox" id="m-45streamsdeveloper-guidesecurity-check"/>
+  <label for="m-45streamsdeveloper-guidesecurity-check"><a href="https://kouki-tw.github.io/ytaoCrow.github.io/45/streams/developer-guide/security/" class="align-left ps-0  td-sidebar-link td-sidebar-link__page" id="m-45streamsdeveloper-guidesecurity"><span class="">Streams Security</span></a></label>
+  
+</li><li class="td-sidebar-nav__section-title td-sidebar-nav__section without-child" id="m-45streamsdeveloper-guideapp-reset-tool-li">
+  <input type="checkbox" id="m-45streamsdeveloper-guideapp-reset-tool-check"/>
+  <label for="m-45streamsdeveloper-guideapp-reset-tool-check"><a href="https://kouki-tw.github.io/ytaoCrow.github.io/45/streams/developer-guide/app-reset-tool/" class="align-left ps-0  td-sidebar-link td-sidebar-link__page" id="m-45streamsdeveloper-guideapp-reset-tool"><span class="">Application Reset Tool</span></a></label>
+  
+</li><li class="td-sidebar-nav__section-title td-sidebar-nav__section without-child" id="m-45streamsdeveloper-guidestreams-rebalance-protocol-li">
+  <input type="checkbox" id="m-45streamsdeveloper-guidestreams-rebalance-protocol-check"/>
+  <label for="m-45streamsdeveloper-guidestreams-rebalance-protocol-check"><a href="https://kouki-tw.github.io/ytaoCrow.github.io/45/streams/developer-guide/streams-rebalance-protocol/" class="align-left ps-0  td-sidebar-link td-sidebar-link__page" id="m-45streamsdeveloper-guidestreams-rebalance-protocol"><span class="">Streams Rebalance Protocol</span></a></label>
+  
+</li><li class="td-sidebar-nav__section-title td-sidebar-nav__section without-child" id="m-45streamsdeveloper-guidekafka-streams-group-sh-li">
+  <input type="checkbox" id="m-45streamsdeveloper-guidekafka-streams-group-sh-check"/>
+  <label for="m-45streamsdeveloper-guidekafka-streams-group-sh-check"><a href="https://kouki-tw.github.io/ytaoCrow.github.io/45/streams/developer-guide/kafka-streams-group-sh/" class="align-left ps-0  td-sidebar-link td-sidebar-link__page" id="m-45streamsdeveloper-guidekafka-streams-group-sh"><span class="">Kafka Streams Groups Tool</span></a></label>
+  
+</li><li class="td-sidebar-nav__section-title td-sidebar-nav__section without-child" id="m-45streamsdeveloper-guidetopology-description-plugin-li">
+  <input type="checkbox" id="m-45streamsdeveloper-guidetopology-description-plugin-check"/>
+  <label for="m-45streamsdeveloper-guidetopology-description-plugin-check"><a href="https://kouki-tw.github.io/ytaoCrow.github.io/45/streams/developer-guide/topology-description-plugin/" class="align-left ps-0  td-sidebar-link td-sidebar-link__page" id="m-45streamsdeveloper-guidetopology-description-plugin"><span class="">Topology Description Plugin</span></a></label>
+  
+</li><li class="td-sidebar-nav__section-title td-sidebar-nav__section without-child" id="m-45streamsdeveloper-guidescala-migration-li">
+  <input type="checkbox" id="m-45streamsdeveloper-guidescala-migration-check"/>
+  <label for="m-45streamsdeveloper-guidescala-migration-check"><a href="https://kouki-tw.github.io/ytaoCrow.github.io/45/streams/developer-guide/scala-migration/" class="align-left ps-0  td-sidebar-link td-sidebar-link__page" id="m-45streamsdeveloper-guidescala-migration"><span class="">Migrating from Streams Scala to Java API</span></a></label>
+  
+</li>
+  </ul>
+</li>
+  </ul>
+</li>
+  </ul>
+</li>
+    </ul>
+  </nav>
+</div>
+
+            </div>
+          </div>
+        </aside>
+        <aside class="d-none d-xl-block col-xl-2 td-sidebar-toc d-print-none">
+          <div class="td-sticky-container">
+            <div class="td-sticky-header">
+              <div class="td-page-meta ms-2 pb-1 pt-2 mb-0">
+<a href="https://github.com/apache/kafka-site//tree/markdown/content/en/45/streams/developer-guide/processor-api.md" class="td-page-meta--view td-page-meta__view" target="_blank" rel="noopener"><i class="fa-solid fa-file-lines fa-fw"></i> View page source</a>
+  <a href="https://github.com/apache/kafka-site//edit/markdown/content/en/45/streams/developer-guide/processor-api.md" class="td-page-meta--edit td-page-meta__edit" target="_blank" rel="noopener"><i class="fa-solid fa-pen-to-square fa-fw"></i> Edit this page</a>
+  <a href="https://github.com/apache/kafka-site//new/markdown/content/en/45/streams/developer-guide?filename=change-me.md&amp;value=---%0Atitle%3A&#43;%22Long&#43;Page&#43;Title%22%0AlinkTitle%3A&#43;%22Short&#43;Nav&#43;Title%22%0Aweight%3A&#43;100%0Adescription%3A&#43;%3E-%0A&#43;&#43;&#43;&#43;&#43;Page&#43;description&#43;for&#43;heading&#43;and&#43;indexes.%0A---%0A%0A%23%23&#43;Heading%0A%0AEdit&#43;this&#43;template&#43;to&#43;create&#43;your&#43;new&#43;page.%0A%0A%2A&#43;Give&#43;it&#43;a&#43;good&#43;name%2C&#43;ending&#43;in&#43;%60.md%60&#43;-&#43;e.g.&#43;%60getting-started.md%60%0A%2A&#43;Edit&#43;the&#43;%22front&#43;matter%22&#43;section&#43;at&#43;the&#43;top&#43;of&#43;the&#43;page&#43;%28weight&#43;controls&#43;how&#43;its&#43;ordered&#43;amongst&#43;other&#43;pages&#43;in&#43;the&#43;same&#43;directory%3B&#43;lowest&#43;number&#43;first%29.%0A%2A&#43;Add&#43;a&#43;good&#43;commit&#43;message&#43;at&#43;the&#43;bottom&#43;of&#43;the&#43;page&#43;%28%3C80&#43;characters%3B&#43;use&#43;the&#43;extended&#43;description&#43;field&#43;for&#43;more&#43;detail%29.%0A%2A&#43;Create&#43;a&#43;new&#43;branch&#43;so&#43;you&#43;can&#43;preview&#43;your&#43;new&#43;file&#43;and&#43;request&#43;a&#43;review&#43;via&#43;Pull&#43;Request.%0A" class="td-page-meta--child td-page-meta__child" target="_blank" rel="noopener"><i class="fa-solid fa-pen-to-square fa-fw"></i> Create child page</a>
+  <a href="https://github.com/apache/kafka-site//issues/new?title=Processor%20API" class="td-page-meta--issue td-page-meta__issue" target="_blank" rel="noopener"><i class="fa-solid fa-list-check fa-fw"></i> Create documentation issue</a>
+  <a id="print" href="https://kouki-tw.github.io/ytaoCrow.github.io/45/streams/developer-guide/_print/"><i class="fa-solid fa-print fa-fw"></i> Print entire section</a>
+
+</div>
+
+            </div>
+            <div class="td-sticky-content">
+              <div class="td-toc-content">
+                <div class="td-toc">
+        <nav id="TableOfContents">
+  <ul>
+    <li><a href="#overview">Overview</a></li>
+    <li><a href="#defining-a-stream-processor">Defining a Stream Processor</a></li>
+    <li><a href="#unit-testing-processors">Unit Testing Processors</a></li>
+    <li><a href="#state-stores">State Stores</a>
+      <ul>
+        <li><a href="#defining-and-creating-a-state-store">Defining and creating a State Store</a></li>
+        <li><a href="#fault-tolerant-state-stores">Fault-tolerant State Stores</a></li>
+        <li><a href="#enable-or-disable-fault-tolerance-of-state-stores-store-changelogs">Enable or Disable Fault Tolerance of State Stores (Store Changelogs)</a></li>
+        <li><a href="#timestamped-state-stores">Timestamped State Stores</a></li>
+        <li><a href="#headers-in-state-stores">Headers in State Stores</a></li>
+        <li><a href="#versioned-key-value-state-stores">Versioned Key-Value State Stores</a></li>
+        <li><a href="#readonly-state-stores">ReadOnly State Stores</a></li>
+        <li><a href="#implementing-custom-state-stores">Implementing Custom State Stores</a></li>
+      </ul>
+    </li>
+    <li><a href="#accessing-processor-context">Accessing Processor Context</a></li>
+    <li><a href="#connecting-processors-and-state-stores">Connecting Processors and State Stores</a></li>
+  </ul>
+</nav>
+      </div>
+    
+              </div>
+              <div class="taxonomy taxonomy-terms-cloud taxo-tags">
+      <h5 class="taxonomy-title">Tag Cloud</h5>
+      <ul class="taxonomy-terms">
+        <li><a class="taxonomy-term" href="https://kouki-tw.github.io/ytaoCrow.github.io/tags/configuration/" data-taxonomy-term="configuration"><span class="taxonomy-label">Configuration</span><span class="taxonomy-count">2</span></a></li>
+        <li><a class="taxonomy-term" href="https://kouki-tw.github.io/ytaoCrow.github.io/tags/connect/" data-taxonomy-term="connect"><span class="taxonomy-label">Connect</span><span class="taxonomy-count">2</span></a></li>
+        <li><a class="taxonomy-term" href="https://kouki-tw.github.io/ytaoCrow.github.io/tags/design/" data-taxonomy-term="design"><span class="taxonomy-label">Design</span><span class="taxonomy-count">2</span></a></li>
+        <li><a class="taxonomy-term" href="https://kouki-tw.github.io/ytaoCrow.github.io/tags/developer-guide/" data-taxonomy-term="developer-guide"><span class="taxonomy-label">Developer-Guide</span><span class="taxonomy-count">2</span></a></li>
+        <li><a class="taxonomy-term" href="https://kouki-tw.github.io/ytaoCrow.github.io/tags/docs/" data-taxonomy-term="docs"><span class="taxonomy-label">Docs</span><span class="taxonomy-count">174</span></a></li>
+        <li><a class="taxonomy-term" href="https://kouki-tw.github.io/ytaoCrow.github.io/tags/getting-started/" data-taxonomy-term="getting-started"><span class="taxonomy-label">Getting-Started</span><span class="taxonomy-count">2</span></a></li>
+        <li><a class="taxonomy-term" href="https://kouki-tw.github.io/ytaoCrow.github.io/tags/implementation/" data-taxonomy-term="implementation"><span class="taxonomy-label">Implementation</span><span class="taxonomy-count">2</span></a></li>
+        <li><a class="taxonomy-term" href="https://kouki-tw.github.io/ytaoCrow.github.io/tags/kafka/" data-taxonomy-term="kafka"><span class="taxonomy-label">Kafka</span><span class="taxonomy-count">174</span></a></li>
+        <li><a class="taxonomy-term" href="https://kouki-tw.github.io/ytaoCrow.github.io/tags/ops/" data-taxonomy-term="ops"><span class="taxonomy-label">Ops</span><span class="taxonomy-count">2</span></a></li>
+        <li><a class="taxonomy-term" href="https://kouki-tw.github.io/ytaoCrow.github.io/tags/security/" data-taxonomy-term="security"><span class="taxonomy-label">Security</span><span class="taxonomy-count">8</span></a></li>
+        <li><a class="taxonomy-term" href="https://kouki-tw.github.io/ytaoCrow.github.io/tags/streams/" data-taxonomy-term="streams"><span class="taxonomy-label">Streams</span><span class="taxonomy-count">4</span></a></li>
+        </ul>
+    </div>
+  
+	
+            </div>
+          </div>
+        </aside>
+        <main class="col-12 col-md-9 col-xl-8 ps-md-5" role="main">
+          
+
+
+
+
+
+
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+
+
+          <nav aria-label="breadcrumb" class="td-breadcrumbs">
+  <ol class="breadcrumb">
+  <li class="breadcrumb-item">
+    <a href="https://kouki-tw.github.io/ytaoCrow.github.io/45/">AK 4.4.X</a></li>
+  <li class="breadcrumb-item">
+    <a href="https://kouki-tw.github.io/ytaoCrow.github.io/45/streams/">Kafka Streams</a></li>
+  <li class="breadcrumb-item">
+    <a href="https://kouki-tw.github.io/ytaoCrow.github.io/45/streams/developer-guide/">Streams Developer Guide</a></li>
+  <li class="breadcrumb-item active" aria-current="page">
+    Processor API</li>
+  </ol>
+</nav>
+          
+<div class="td-content">
+	<h1>Processor API</h1>
+	<div class="lead">Kafka Streams Processor API for low-level stream processing.</div>
+	<header class="article-meta">
+		<div class="taxonomy taxonomy-terms-article taxo-tags">
+  <h5 class="taxonomy-title">Tags:</h5>
+  <ul class="taxonomy-terms">
+    <li><a class="taxonomy-term" href="https://kouki-tw.github.io/ytaoCrow.github.io/tags/kafka/" data-taxonomy-term="kafka"><span class="taxonomy-label">Kafka</span></a></li>
+    <li><a class="taxonomy-term" href="https://kouki-tw.github.io/ytaoCrow.github.io/tags/docs/" data-taxonomy-term="docs"><span class="taxonomy-label">Docs</span></a></li>
+    </ul>
+</div>
+
+  </header>
+	<!--
+ Licensed to the Apache Software Foundation (ASF) under one or more
+ contributor license agreements.  See the NOTICE file distributed with
+ this work for additional information regarding copyright ownership.
+ The ASF licenses this file to You under the Apache License, Version 2.0
+ (the "License"); you may not use this file except in compliance with
+ the License.  You may obtain a copy of the License at
+
+    http://www.apache.org/licenses/LICENSE-2.0
+
+ Unless required by applicable law or agreed to in writing, software
+ distributed under the License is distributed on an "AS IS" BASIS,
+ WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+ See the License for the specific language governing permissions and
+ limitations under the License.
+-->
+<p>The Processor API allows developers to define and connect custom processors and to interact with state stores. With the Processor API, you can define arbitrary stream processors that process one received record at a time, and connect these processors with their associated state stores to compose the processor topology that represents a customized processing logic.</p>
+<h1 id="overview">Overview<a class="td-heading-self-link" href="#overview" aria-label="Heading self-link"></a></h1>
+<p>The Processor API can be used to implement both <strong>stateless</strong> as well as <strong>stateful</strong> operations, where the latter is achieved through the use of state stores.</p>
+<p><strong>Tip</strong></p>
+<p><strong>Combining the DSL and the Processor API:</strong> You can combine the convenience of the DSL with the power and flexibility of the Processor API as described in the section <a href="https://kouki-tw.github.io/ytaoCrow.github.io/45/streams/developer-guide/dsl-api/#applying-processors-processor-api-integration">Applying processors (Processor API integration)</a>.</p>
+<p>For a complete list of available API functionality, see the <a href="https://kouki-tw.github.io/ytaoCrow.github.io/45/javadoc/org/apache/kafka/streams/package-summary.html">Streams</a> API docs.</p>
+<h1 id="defining-a-stream-processor">Defining a Stream Processor<a class="td-heading-self-link" href="#defining-a-stream-processor" aria-label="Heading self-link"></a></h1>
+<p>A <a href="https://kouki-tw.github.io/ytaoCrow.github.io/45/streams/core-concepts/#stream-processing-topology">stream processor</a> is a node in the processor topology that represents a single processing step. With the Processor API, you can define arbitrary stream processors that processes one received record at a time, and connect these processors with their associated state stores to compose the processor topology.</p>
+<p>You can define a customized stream processor by implementing the <code>Processor</code> interface, which provides the <code>process()</code> API method. The <code>process()</code> method is called on each of the received records.</p>
+<p>The <code>Processor</code> interface also has an <code>init()</code> method, which is called by the Kafka Streams library during task construction phase. Processor instances should perform any required initialization in this method. The <code>init()</code> method passes in a <code>ProcessorContext</code> instance, which provides access to the metadata of the currently processed record, including its source Kafka topic and partition, its corresponding message offset, and further such information. You can also use this context instance to schedule a punctuation function (via <code>ProcessorContext#schedule()</code>), to forward a new record to the downstream processors (via <code>ProcessorContext#forward()</code>), and to request a commit of the current processing progress (via <code>ProcessorContext#commit()</code>). Any resources you set up in <code>init()</code> can be cleaned up in the <code>close()</code> method. Note that Kafka Streams may re-use a single <code>Processor</code> object by calling <code>init()</code> on it again after <code>close()</code>.</p>
+<p>The <code>Processor</code> interface takes four generic parameters: <code>KIn, VIn, KOut, VOut</code>. These define the input and output types that the processor implementation can handle. <code>KIn</code> and <code>VIn</code> define the key and value types of the <code>Record</code> that will be passed to <code>process()</code>. Likewise, <code>KOut</code> and <code>VOut</code> define the forwarded key and value types for the result <code>Record</code> that <code>ProcessorContext#forward()</code> will accept. If your processor does not forward any records at all (or if it only forwards <code>null</code> keys or values), a best practice is to set the output generic type argument to <code>Void</code>. If it needs to forward multiple types that don&rsquo;t share a common superclass, you will have to set the output generic type argument to <code>Object</code>.</p>
+<p>Both the <code>Processor#process()</code> and the <code>ProcessorContext#forward()</code> methods handle records in the form of the <code>Record&lt;K, V&gt;</code> data class. This class gives you access to the main components of a Kafka record: the key, value, timestamp and headers. When forwarding records, you can use the constructor to create a new <code>Record</code> from scratch, or you can use the convenience builder methods to replace one of the <code>Record</code>&rsquo;s properties and copy over the rest. For example, <code>inputRecord.withValue(newValue)</code> would copy the key, timestamp, and headers from <code>inputRecord</code> while setting the output record&rsquo;s value to <code>newValue</code>. Note that this does not mutate <code>inputRecord</code>, but instead creates a shallow copy. Beware that this is only a shallow copy, so if you plan to mutate the key, value, or headers elsewhere in the program, you will want to create a deep copy of those fields yourself.</p>
+<p>In addition to handling incoming records via <code>Processor#process()</code>, you have the option to schedule periodic invocation (called &ldquo;punctuation&rdquo;) in your processor&rsquo;s <code>init()</code> method by calling <code>ProcessorContext#schedule()</code> and passing it a <code>Punctuator</code>. The <code>PunctuationType</code> determines what notion of time is used for the punctuation scheduling: either <a href="https://kouki-tw.github.io/ytaoCrow.github.io/45/streams/core-concepts/#time">stream-time</a> or wall-clock-time (by default, stream-time is configured to represent event-time via <code>TimestampExtractor</code>). When stream-time is used, <code>punctuate()</code> is triggered purely by data because stream-time is determined (and advanced forward) by the timestamps derived from the input data. When there is no new input data arriving, stream-time is not advanced and thus <code>punctuate()</code> is not called.</p>
+<p>For example, if you schedule a <code>Punctuator</code> function every 10 seconds based on <code>PunctuationType.STREAM_TIME</code> and if you process a stream of 60 records with consecutive timestamps from 1 (first record) to 60 seconds (last record), then <code>punctuate()</code> would be called 6 times. This happens regardless of the time required to actually process those records. <code>punctuate()</code> would be called 6 times regardless of whether processing these 60 records takes a second, a minute, or an hour.</p>
+<p>When wall-clock-time (i.e. <code>PunctuationType.WALL_CLOCK_TIME</code>) is used, <code>punctuate()</code> is triggered purely by the wall-clock time. Reusing the example above, if the <code>Punctuator</code> function is scheduled based on <code>PunctuationType.WALL_CLOCK_TIME</code>, and if these 60 records were processed within 20 seconds, <code>punctuate()</code> is called 2 times (one time every 10 seconds). If these 60 records were processed within 5 seconds, then no <code>punctuate()</code> is called at all. Note that you can schedule multiple <code>Punctuator</code> callbacks with different <code>PunctuationType</code> types within the same processor by calling <code>ProcessorContext#schedule()</code> multiple times inside <code>init()</code> method.</p>
+<p><strong>Attention</strong></p>
+<p>Stream-time is only advanced when Streams processes records. If there are no records to process, or if Streams is waiting for new records due to the <a href="https://kouki-tw.github.io/ytaoCrow.github.io/45/streams/developer-guide/config-streams/#maxtaskidlems">Task Idling</a> configuration, then the stream time will not advance and <code>punctuate()</code> will not be triggered if <code>PunctuationType.STREAM_TIME</code> was specified. This behavior is independent of the configured timestamp extractor, i.e., using <code>WallclockTimestampExtractor</code> does not enable wall-clock triggering of <code>punctuate()</code>.</p>
+<p><strong>Example</strong></p>
+<p>The following example <code>Processor</code> defines a simple word-count algorithm and the following actions are performed:</p>
+<ul>
+<li>
+<p>In the <code>init()</code> method, schedule the punctuation every 1000 time units (the time unit is normally milliseconds, which in this example would translate to punctuation every 1 second) and retrieve the local state store by its name &ldquo;Counts&rdquo;.</p>
+</li>
+<li>
+<p>In the <code>process()</code> method, upon each received record, split the value string into words, and update their counts into the state store (we will talk about this later in this section).</p>
+</li>
+<li>
+<p>In the <code>punctuate()</code> method, iterate the local state store and send the aggregated counts to the downstream processor (we will talk about downstream processors later in this section), and commit the current stream state.</p>
+<p>public class WordCountProcessor implements Processor&lt;String, String, String, String&gt; {
+private KeyValueStore&lt;String, Integer&gt; kvStore;</p>
+<pre><code>@Override
+public void init(final ProcessorContext&lt;String, String&gt; context) {
+    context.schedule(Duration.ofSeconds(1), PunctuationType.STREAM_TIME, timestamp -&gt; {
+        try (final KeyValueIterator&lt;String, Integer&gt; iter = kvStore.all()) {
+            while (iter.hasNext()) {
+                final KeyValue&lt;String, Integer&gt; entry = iter.next();
+                context.forward(new Record&lt;&gt;(entry.key, entry.value.toString(), timestamp));
+            }
+        }
+    });
+    kvStore = context.getStateStore(&quot;Counts&quot;);
+}
+
+@Override
+public void process(final Record&lt;String, String&gt; record) {
+    final String[] words = record.value().toLowerCase(Locale.getDefault()).split(&quot;\W+&quot;);
+
+    for (final String word : words) {
+        final Integer oldValue = kvStore.get(word);
+
+        if (oldValue == null) {
+            kvStore.put(word, 1);
+        } else {
+            kvStore.put(word, oldValue + 1);
+        }
+    }
+}
+
+@Override
+public void close() {
+    // close any resources managed by this processor
+    // Note: Do not close any StateStores as these are managed by the library
+}
+</code></pre>
+<p>}</p>
+</li>
+</ul>
+<p><strong>Note</strong></p>
+<p><strong>Stateful processing with state stores:</strong> The <code>WordCountProcessor</code> defined above can access the currently received record in its <code>process()</code> method, and it can leverage state stores to maintain processing states to, for example, remember recently arrived records for stateful processing needs like aggregations and joins. For more information, see the state stores documentation.</p>
+<h1 id="unit-testing-processors">Unit Testing Processors<a class="td-heading-self-link" href="#unit-testing-processors" aria-label="Heading self-link"></a></h1>
+<p>Kafka Streams comes with a <code>test-utils</code> module to help you write unit tests for your processors <a href="https://kouki-tw.github.io/ytaoCrow.github.io/45/streams/developer-guide/testing/#unit-testing-processors">here</a>.</p>
+<h1 id="state-stores">State Stores<a class="td-heading-self-link" href="#state-stores" aria-label="Heading self-link"></a></h1>
+<p>To implement a <strong>stateful</strong> <code>Processor</code>, you must provide one or more state stores to the processor (<em>stateless</em> processors do not need state stores). State stores can be used to remember recently received input records, to track rolling aggregates, to de-duplicate input records, and more. Another feature of state stores is that they can be <a href="https://kouki-tw.github.io/ytaoCrow.github.io/45/streams/developer-guide/interactive-queries/">interactively queried</a> from other applications, such as a NodeJS-based dashboard or a microservice implemented in Scala or Go.</p>
+<p>The available state store types in Kafka Streams have fault tolerance enabled by default.</p>
+<h2 id="defining-and-creating-a-state-store">Defining and creating a State Store<a class="td-heading-self-link" href="#defining-and-creating-a-state-store" aria-label="Heading self-link"></a></h2>
+<p>You can either use one of the available store types or implement your own custom store type. It&rsquo;s common practice to leverage an existing store type via the <code>Stores</code> factory.</p>
+<p>Note that, when using Kafka Streams, you normally don&rsquo;t create or instantiate state stores directly in your code. Rather, you define state stores indirectly by creating a so-called <code>StoreBuilder</code>. This builder is used by Kafka Streams as a factory to instantiate the actual state stores locally in application instances when and where needed.</p>
+<p>The following store types are available out of the box.</p>
+<table>  
+<tr>  
+<th>
+<p>Store Type</p>
+</th>  
+<th>
+<p>Storage Engine</p>
+</th>  
+<th>
+<p>Fault-tolerant?</p>
+</th>  
+<th>
+<p>Description</p>
+</th> </tr>  
+<tr>  
+<td>
+<p>Persistent <code>KeyValueStore&lt;K, V&gt;</code></p>
+</td>  
+<td>
+<p>RocksDB</p>
+</td>  
+<td>
+<p>Yes (enabled by default)</p>
+</td>  
+<td>
+<ul>
+<li>
+<p><strong>The recommended store type for most use cases.</strong></p>
+</li>
+<li>
+<p>Stores its data on local disk.</p>
+</li>
+<li>
+<p>Storage capacity: managed local state can be larger than the memory (heap space) of an application instance, but must fit into the available local disk space.</p>
+</li>
+<li>
+<p>RocksDB settings can be fine-tuned, see <a href="https://kouki-tw.github.io/ytaoCrow.github.io/45/streams/developer-guide/config-streams/#rocksdbconfigsetter">RocksDB configuration</a>.</p>
+</li>
+<li>
+<p>Available <a href="https://kouki-tw.github.io/ytaoCrow.github.io/45/javadoc/org/apache/kafka/streams/state/Stores.html#persistentKeyValueStore%28java.lang.String%29">persistent store variants</a>: plain key-value store (values only — no embedded record timestamp in state), timestamped key-value store, versioned key-value store, windowed store, session store. Header-aware variants are also described below.</p>
+</li>
+<li>
+<p>Use <a href="https://kouki-tw.github.io/ytaoCrow.github.io/45/javadoc/org/apache/kafka/streams/state/Stores.html#persistentKeyValueStore%28java.lang.String%29">persistentKeyValueStore</a> when you need a persistent plain key-value store (no embedded record timestamp).</p>
+</li>
+<li>
+<p>Use <a href="https://kouki-tw.github.io/ytaoCrow.github.io/45/javadoc/org/apache/kafka/streams/state/Stores.html#persistentTimestampedKeyValueStore%28java.lang.String%29">persistentTimestampedKeyValueStore</a> when you need a persistent key-(value/timestamp) store that supports put/get/delete and range queries.</p>
+</li>
+<li>
+<p>Use <a href="https://kouki-tw.github.io/ytaoCrow.github.io/45/javadoc/org/apache/kafka/streams/state/Stores.html#persistentVersionedKeyValueStore%28java.lang.String,java.time.Duration%29">persistentVersionedKeyValueStore</a> when you need a persistent, versioned key-(value/timestamp) store that supports put/get/delete and timestamped get operations.</p>
+</li>
+<li>
+<p>Use <a href="https://kouki-tw.github.io/ytaoCrow.github.io/45/javadoc/org/apache/kafka/streams/state/Stores.html#persistentWindowStore%28java.lang.String,java.time.Duration,java.time.Duration,boolean%29">persistentWindowStore</a> or <a href="https://kouki-tw.github.io/ytaoCrow.github.io/45/javadoc/org/apache/kafka/streams/state/Stores.html#persistentTimestampedWindowStore%28java.lang.String,java.time.Duration,java.time.Duration,boolean%29">persistentTimestampedWindowStore</a> when you need a persistent plain windowed store or a persistent timestamped windowed store, respectively.</p>
+</li>
+<li>
+<p>Use <a href="https://kouki-tw.github.io/ytaoCrow.github.io/45/javadoc/org/apache/kafka/streams/state/Stores.html#persistentSessionStore%28java.lang.String,java.time.Duration%29">persistentSessionStore</a> when you need a persistent session store.</p>
+</li>
+<li>
+<p><strong>Headers:</strong> To persist <a href="https://kouki-tw.github.io/ytaoCrow.github.io/45/javadoc/org/apache/kafka/streams/processor/api/Record.html#headers%28%29">record headers</a> in state, use a <code>WithHeaders</code> store supplier together with its corresponding <code>StoreBuilder</code> factory (see <a href="#headers-in-state-stores">Headers in State Stores</a> below). There are no <code>WithHeaders</code> suppliers for plain persistent key-value or plain persistent windowed stores. <code>WithHeaders</code> suppliers exist only for persistent timestamped key-value, persistent timestamped windowed, and session stores.</p>
+</li>
+<li>
+<p>Use <a href="https://kouki-tw.github.io/ytaoCrow.github.io/45/javadoc/org/apache/kafka/streams/state/Stores.html#persistentTimestampedKeyValueStoreWithHeaders%28java.lang.String%29">persistentTimestampedKeyValueStoreWithHeaders</a> with <a href="https://kouki-tw.github.io/ytaoCrow.github.io/45/javadoc/org/apache/kafka/streams/state/Stores.html#timestampedKeyValueStoreWithHeadersBuilder%28org.apache.kafka.streams.state.KeyValueBytesStoreSupplier,org.apache.kafka.common.serialization.Serde,org.apache.kafka.common.serialization.Serde%29">timestampedKeyValueStoreWithHeadersBuilder</a> when you need a persistent key-(value/timestamp) store that retains headers and supports put/get/delete and range queries.</p>
+</li>
+<li>
+<p>Use <a href="https://kouki-tw.github.io/ytaoCrow.github.io/45/javadoc/org/apache/kafka/streams/state/Stores.html#persistentTimestampedWindowStoreWithHeaders%28java.lang.String,java.time.Duration,java.time.Duration,boolean%29">persistentTimestampedWindowStoreWithHeaders</a> with <a href="https://kouki-tw.github.io/ytaoCrow.github.io/45/javadoc/org/apache/kafka/streams/state/Stores.html#timestampedWindowStoreWithHeadersBuilder%28org.apache.kafka.streams.state.WindowBytesStoreSupplier,org.apache.kafka.common.serialization.Serde,org.apache.kafka.common.serialization.Serde%29">timestampedWindowStoreWithHeadersBuilder</a> when you need a persistent timestamped windowed store that retains headers.</p>
+</li>
+<li>
+<p>Use <a href="https://kouki-tw.github.io/ytaoCrow.github.io/45/javadoc/org/apache/kafka/streams/state/Stores.html#persistentSessionStoreWithHeaders%28java.lang.String,java.time.Duration%29">persistentSessionStoreWithHeaders</a> with <a href="https://kouki-tw.github.io/ytaoCrow.github.io/45/javadoc/org/apache/kafka/streams/state/Stores.html#sessionStoreWithHeadersBuilder%28org.apache.kafka.streams.state.SessionBytesStoreSupplier,org.apache.kafka.common.serialization.Serde,org.apache.kafka.common.serialization.Serde%29">sessionStoreWithHeadersBuilder</a> when you need a persistent session store that retains headers.</p>
+<p>// Creating a persistent key-value store:
+// here, we create a <code>KeyValueStore&lt;String, Long&gt;</code> named &ldquo;persistent-counts&rdquo;.
+import org.apache.kafka.streams.state.StoreBuilder;
+import org.apache.kafka.streams.state.Stores;</p>
+<p>// Using a <code>KeyValueStoreBuilder</code> to build a <code>KeyValueStore</code>.
+StoreBuilder&lt;KeyValueStore&lt;String, Long&raquo; countStoreSupplier =
+Stores.keyValueStoreBuilder(
+Stores.persistentKeyValueStore(&ldquo;persistent-counts&rdquo;),
+Serdes.String(),
+Serdes.Long());
+KeyValueStore&lt;String, Long&gt; countStore = countStoreSupplier.build();</p>
+</li>
+</ul>
+</td> </tr>  
+<tr>  
+<td>
+<p>In-memory <code>KeyValueStore&lt;K, V&gt;</code></p>
+</td>  
+<td>
+<p>-</p>
+</td>  
+<td>
+<p>Yes (enabled by default)</p>
+</td>  
+<td>
+<ul>
+<li>
+<p>Stores its data in memory.</p>
+</li>
+<li>
+<p>Storage capacity: managed local state must fit into memory (heap space) of an application instance.</p>
+</li>
+<li>
+<p>Useful when application instances run in an environment where local disk space is either not available or local disk space is wiped in-between app instance restarts.</p>
+</li>
+<li>
+<p>Available <a href="https://kouki-tw.github.io/ytaoCrow.github.io/45/javadoc/org/apache/kafka/streams/state/Stores.html#inMemoryKeyValueStore%28java.lang.String%29">in-memory store variants</a>: plain key-value store, windowed store, session store.</p>
+</li>
+<li>
+<p>Use <a href="https://kouki-tw.github.io/ytaoCrow.github.io/45/javadoc/org/apache/kafka/streams/state/TimestampedKeyValueStore.html">TimestampedKeyValueStore</a> when you need a key-(value/timestamp) store that supports put/get/delete and range queries.</p>
+</li>
+<li>
+<p>Use <a href="https://kouki-tw.github.io/ytaoCrow.github.io/45/javadoc/org/apache/kafka/streams/state/TimestampedWindowStore.html">TimestampedWindowStore</a> when you need to store windowedKey-(value/timestamp) pairs.</p>
+</li>
+<li>
+<p>There is no built-in in-memory, versioned key-value store at this time.</p>
+<p>// Creating an in-memory key-value store:
+// here, we create a <code>KeyValueStore&lt;String, Long&gt;</code> named &ldquo;inmemory-counts&rdquo;.
+import org.apache.kafka.streams.state.StoreBuilder;
+import org.apache.kafka.streams.state.Stores;</p>
+<p>// Using a <code>KeyValueStoreBuilder</code> to build a <code>KeyValueStore</code>.
+StoreBuilder&lt;KeyValueStore&lt;String, Long&raquo; countStoreSupplier =
+Stores.keyValueStoreBuilder(
+Stores.inMemoryKeyValueStore(&ldquo;inmemory-counts&rdquo;),
+Serdes.String(),
+Serdes.Long());
+KeyValueStore&lt;String, Long&gt; countStore = countStoreSupplier.build();</p>
+</li>
+</ul>
+</td> </tr> </table>
+<h2 id="fault-tolerant-state-stores">Fault-tolerant State Stores<a class="td-heading-self-link" href="#fault-tolerant-state-stores" aria-label="Heading self-link"></a></h2>
+<p>To make state stores fault-tolerant and to allow for state store migration without data loss, a state store can be continuously backed up to a Kafka topic behind the scenes. For example, to migrate a stateful stream task from one machine to another when <a href="https://kouki-tw.github.io/ytaoCrow.github.io/45/streams/developer-guide/running-app/#elastic-scaling-of-your-application">elastically adding or removing capacity from your application</a>. This topic is sometimes referred to as the state store&rsquo;s associated <em>changelog topic</em> , or its <em>changelog</em>. For example, if you experience machine failure, the state store and the application&rsquo;s state can be fully restored from its changelog. You can enable or disable this backup feature for a state store.</p>
+<p>Fault-tolerant state stores are backed by a <a href="https://kouki-tw.github.io/ytaoCrow.github.io/45/design/design/#log-compaction">compacted</a> changelog topic. The purpose of compacting this topic is to prevent the topic from growing indefinitely, to reduce the storage consumed in the associated Kafka cluster, and to minimize recovery time if a state store needs to be restored from its changelog topic.</p>
+<p>Fault-tolerant windowed state stores are backed by a topic that uses both compaction and deletion. Because of the structure of the message keys that are being sent to the changelog topics, this combination of deletion and compaction is required for the changelog topics of window stores. For window stores, the message keys are composite keys that include the &ldquo;normal&rdquo; key and window timestamps. For these types of composite keys it would not be sufficient to only enable compaction to prevent a changelog topic from growing out of bounds. With deletion enabled, old windows that have expired will be cleaned up by Kafka&rsquo;s log cleaner as the log segments expire. The default retention setting is <code>Windows#maintainMs()</code> + 1 day. You can override this setting by specifying <code>StreamsConfig.WINDOW_STORE_CHANGE_LOG_ADDITIONAL_RETENTION_MS_CONFIG</code> in the <code>StreamsConfig</code>.</p>
+<p>When you open an <code>Iterator</code> from a state store you must call <code>close()</code> on the iterator when you are done working with it to reclaim resources; or you can use the iterator from within a try-with-resources statement. If you do not close an iterator, you may encounter an OOM error.</p>
+<h2 id="enable-or-disable-fault-tolerance-of-state-stores-store-changelogs">Enable or Disable Fault Tolerance of State Stores (Store Changelogs)<a class="td-heading-self-link" href="#enable-or-disable-fault-tolerance-of-state-stores-store-changelogs" aria-label="Heading self-link"></a></h2>
+<p>You can enable or disable fault tolerance for a state store by enabling or disabling the change logging of the store through <code>enableLogging()</code> and <code>disableLogging()</code>. You can also fine-tune the associated topic&rsquo;s configuration if needed.</p>
+<p>Example for disabling fault-tolerance:</p>
+<pre><code>import org.apache.kafka.streams.state.StoreBuilder;
+import org.apache.kafka.streams.state.Stores;
+
+StoreBuilder&lt;KeyValueStore&lt;String, Long&gt;&gt; countStoreSupplier = Stores.keyValueStoreBuilder(
+  Stores.persistentKeyValueStore(&quot;Counts&quot;),
+    Serdes.String(),
+    Serdes.Long())
+  .withLoggingDisabled(); // disable backing up the store to a changelog topic
+</code></pre>
+<p>Attention</p>
+<p>If the changelog is disabled then the attached state store is no longer fault tolerant and it can&rsquo;t have any <a href="https://kouki-tw.github.io/ytaoCrow.github.io/45/streams/developer-guide/config-streams/#numstandbyreplicas">standby replicas</a>.</p>
+<p>Here is an example for enabling fault tolerance, with additional changelog-topic configuration: You can add any log config from <a href="https://github.com/apache/kafka/blob/trunk/storage/src/main/java/org/apache/kafka/storage/internals/log/LogConfig.java"
+    target="_blank" rel="noopener" >kafka.log.LogConfig</a>. Unrecognized configs will be ignored.</p>
+<pre><code>import org.apache.kafka.streams.state.StoreBuilder;
+import org.apache.kafka.streams.state.Stores;
+
+Map&lt;String, String&gt; changelogConfig = new HashMap();
+// override min.insync.replicas
+changelogConfig.put(TopicConfig.MIN_IN_SYNC_REPLICAS_CONFIG, &quot;1&quot;)
+
+StoreBuilder&lt;KeyValueStore&lt;String, Long&gt;&gt; countStoreSupplier = Stores.keyValueStoreBuilder(
+  Stores.persistentKeyValueStore(&quot;Counts&quot;),
+    Serdes.String(),
+    Serdes.Long())
+  .withLoggingEnabled(changelogConfig); // enable changelogging, with custom changelog settings
+</code></pre>
+<h2 id="timestamped-state-stores">Timestamped State Stores<a class="td-heading-self-link" href="#timestamped-state-stores" aria-label="Heading self-link"></a></h2>
+<p>KTables always store timestamps by default. A timestamped state store improves stream processing semantics and enables handling out-of-order data in source KTables, detecting out-of-order joins and aggregations, and getting the timestamp of the latest update in an Interactive Query.</p>
+<p>You can query timestamped state stores both with and without a timestamp.</p>
+<p><strong>Upgrade note:</strong> All users upgrade with a single rolling bounce per instance.</p>
+<ul>
+<li>For Processor API users, nothing changes in existing applications, and you have the option of using the timestamped stores.</li>
+<li>For DSL operators, store data is upgraded lazily in the background.</li>
+<li>No upgrade happens if you provide a custom XxxBytesStoreSupplier, but you can opt-in by implementing the <a href="https://kouki-tw.github.io/ytaoCrow.github.io/45/javadoc/org/apache/kafka/streams/state/TimestampedBytesStore.html">TimestampedBytesStore</a> interface. In this case, the old format is retained, and Streams uses a proxy store that removes/adds timestamps on read/write.</li>
+</ul>
+<h2 id="headers-in-state-stores">Headers in State Stores<a class="td-heading-self-link" href="#headers-in-state-stores" aria-label="Heading self-link"></a></h2>
+<p>You can materialize Kafka <a href="https://kouki-tw.github.io/ytaoCrow.github.io/45/javadoc/org/apache/kafka/streams/processor/api/Record.html#headers%28%29">record headers</a> into RocksDB-backed state together with keys and values. Plain persistent key-value stores keep values without an embedded record timestamp; suppliers for timestamped key-value, windowed, or session semantics expose timestamps according to each store type. Use this when downstream processing needs access to record headers from prior input — for example, when an aggregation or join implemented with the Processor API must propagate headers to its output.</p>
+<p>Only persistent, RocksDB-backed suppliers exist for header-aware stores (the <code>Stores</code> factory names start with <code>persistent</code> and end with <code>WithHeaders</code>).</p>
+<p>Use <a href="https://kouki-tw.github.io/ytaoCrow.github.io/45/javadoc/org/apache/kafka/streams/state/Stores.html"><code>Stores</code></a> methods whose names end with <code>WithHeaders</code>, each paired with the corresponding <code>StoreBuilder</code> factory. For example, pair <code>persistentTimestampedKeyValueStoreWithHeaders</code> with <code>timestampedKeyValueStoreWithHeadersBuilder</code>, <code>persistentTimestampedWindowStoreWithHeaders</code> with <code>timestampedWindowStoreWithHeadersBuilder</code>, and <code>persistentSessionStoreWithHeaders</code> with <code>sessionStoreWithHeadersBuilder</code>.</p>
+<p>Key-value and window reads return <a href="https://kouki-tw.github.io/ytaoCrow.github.io/45/javadoc/org/apache/kafka/streams/state/ValueTimestampHeaders.html">ValueTimestampHeaders</a>, which combines the value, its timestamp, and the associated headers. <a href="https://kouki-tw.github.io/ytaoCrow.github.io/45/javadoc/org/apache/kafka/streams/state/SessionStoreWithHeaders.html">SessionStoreWithHeaders</a> stores session aggregations as <a href="https://kouki-tw.github.io/ytaoCrow.github.io/45/javadoc/org/apache/kafka/streams/state/AggregationWithHeaders.html">AggregationWithHeaders</a>: the aggregated value together with the headers tied to that session.</p>
+<p><strong>Upgrade note:</strong> Rolling bounce, changelog compatibility, lazy on-disk migration, performance trade-offs, and downgrade constraints are covered in the <a href="https://kouki-tw.github.io/ytaoCrow.github.io/45/streams/upgrade-guide/#header-aware-state-stores-for-the-processor-api-kip-1271">Kafka Streams upgrade guide</a>.</p>
+<h2 id="versioned-key-value-state-stores">Versioned Key-Value State Stores<a class="td-heading-self-link" href="#versioned-key-value-state-stores" aria-label="Heading self-link"></a></h2>
+<p>Versioned key-value state stores are available since Kafka Streams 3.5. Rather than storing a single record version (value and timestamp) per key, versioned state stores may store multiple record versions per key. This allows versioned state stores to support timestamped retrieval operations to return the latest record (per key) as of a specified timestamp.</p>
+<p>You can create a persistent, versioned state store by passing a <a href="https://kouki-tw.github.io/ytaoCrow.github.io/45/javadoc/org/apache/kafka/streams/state/Stores.html#persistentVersionedKeyValueStore%28java.lang.String,java.time.Duration%29">VersionedBytesStoreSupplier</a> to the <a href="https://kouki-tw.github.io/ytaoCrow.github.io/45/javadoc/org/apache/kafka/streams/state/Stores.html#versionedKeyValueStoreBuilder%28org.apache.kafka.streams.state.VersionedBytesStoreSupplier,org.apache.kafka.common.serialization.Serde,org.apache.kafka.common.serialization.Serde%29">versionedKeyValueStoreBuilder</a>, or by implementing your own <a href="https://kouki-tw.github.io/ytaoCrow.github.io/45/javadoc/org/apache/kafka/streams/state/VersionedKeyValueStore.html">VersionedKeyValueStore</a>.</p>
+<p>Each versioned store has an associated, fixed-duration <em>history retention</em> parameter which specifies long old record versions should be kept for. In particular, a versioned store guarantees to return accurate results for timestamped retrieval operations where the timestamp being queried is within history retention of the current observed stream time.</p>
+<p>History retention also doubles as its <em>grace period</em> , which determines how far back in time out-of-order writes to the store will be accepted. A versioned store will not accept writes (inserts, updates, or deletions) if the timestamp associated with the write is older than the current observed stream time by more than the grace period. Stream time in this context is tracked per-partition, rather than per-key, which means it&rsquo;s important that grace period (i.e., history retention) be set high enough to accommodate a record with one key arriving out-of-order relative to a record for another key.</p>
+<p>Because the memory footprint of versioned key-value stores is higher than that of non-versioned key-value stores, you may want to adjust your <a href="https://kouki-tw.github.io/ytaoCrow.github.io/45/streams/developer-guide/memory-mgmt/#rocksdb">RocksDB memory settings</a> accordingly. Benchmarking your application with versioned stores is also advised as performance is expected to be worse than when using non-versioned stores.</p>
+<p>Versioned stores do not support caching or interactive queries at this time. Also, window stores and global tables may not be versioned.</p>
+<p><strong>Upgrade note:</strong> Versioned state stores are opt-in only; no automatic upgrades from non-versioned to versioned stores will take place.</p>
+<p>Upgrades are supported from persistent, non-versioned key-value stores to persistent, versioned key-value stores as long as the original store has the same changelog topic format as the versioned store being upgraded to. Both persistent <a href="https://kouki-tw.github.io/ytaoCrow.github.io/45/javadoc/org/apache/kafka/streams/state/Stores.html#persistentKeyValueStore%28java.lang.String%29">key-value stores</a> and <a href="https://kouki-tw.github.io/ytaoCrow.github.io/45/javadoc/org/apache/kafka/streams/state/Stores.html#persistentTimestampedKeyValueStore%28java.lang.String%29">timestamped key-value stores</a> share the same changelog topic format as <a href="https://kouki-tw.github.io/ytaoCrow.github.io/45/javadoc/org/apache/kafka/streams/state/Stores.html#persistentVersionedKeyValueStore%28java.lang.String,java.time.Duration%29">persistent versioned key-value stores</a>, and therefore both are eligible for upgrades.</p>
+<p>If you wish to upgrade an application using persistent, non-versioned key-value stores to use persistent, versioned key-value stores instead, you can perform the following procedure:</p>
+<ul>
+<li>Stop all application instances, and <a href="https://kouki-tw.github.io/ytaoCrow.github.io/45/streams/developer-guide/app-reset-tool/#step-2-reset-the-local-environments-of-your-application-instances">clear any local state directories</a> for the store(s) being upgraded.</li>
+<li>Update your application code to use versioned stores where desired.</li>
+<li>Update your changelog topic configs, for the relevant state stores, to set the value of <code>min.compaction.lag.ms</code> to be at least your desired history retention. History retention plus one day is recommended as buffer for the use of broker wall clock time during compaction.</li>
+<li>Restart your application instances and allow time for the versioned stores to rebuild state from changelog.</li>
+</ul>
+<h2 id="readonly-state-stores">ReadOnly State Stores<a class="td-heading-self-link" href="#readonly-state-stores" aria-label="Heading self-link"></a></h2>
+<p>A read-only state store materialized the data from its input topic. It also uses the input topic for fault-tolerance, and thus does not have an additional changelog topic (the input topic is re-used as changelog). Thus, the input topic should be configured with <a href="https://kouki-tw.github.io/ytaoCrow.github.io/45/design/design/#log-compaction">log compaction</a>. Note that no other processor should modify the content of the state store, and the only writer should be the associated &ldquo;state update processor&rdquo;; other processors may read the content of the read-only store.</p>
+<p><strong>note:</strong> beware of the partitioning requirements when using read-only state stores for lookups during processing. You might want to make sure the original changelog topic is co-partitioned with the processors reading the read-only statestore.</p>
+<h2 id="implementing-custom-state-stores">Implementing Custom State Stores<a class="td-heading-self-link" href="#implementing-custom-state-stores" aria-label="Heading self-link"></a></h2>
+<p>You can use the built-in state store types or implement your own. The primary interface to implement for the store is <code>org.apache.kafka.streams.processor.StateStore</code>. Kafka Streams also has a few extended interfaces such as <code>KeyValueStore</code> and <code>VersionedKeyValueStore</code>.</p>
+<p>Note that your customized <code>org.apache.kafka.streams.processor.StateStore</code> implementation also needs to provide the logic on how to restore the state via the <code>org.apache.kafka.streams.processor.StateRestoreCallback</code> or <code>org.apache.kafka.streams.processor.BatchingStateRestoreCallback</code> interface. Details on how to instantiate these interfaces can be found in the <a href="https://kouki-tw.github.io/ytaoCrow.github.io/45/javadoc/org/apache/kafka/streams/processor/StateStore.html">javadocs</a>.</p>
+<p>You also need to provide a &ldquo;builder&rdquo; for the store by implementing the <code>org.apache.kafka.streams.state.StoreBuilder</code> interface, which Kafka Streams uses to create instances of your store.</p>
+<h1 id="accessing-processor-context">Accessing Processor Context<a class="td-heading-self-link" href="#accessing-processor-context" aria-label="Heading self-link"></a></h1>
+<p>As we have mentioned in the Defining a Stream Processor section, a <code>ProcessorContext</code> control the processing workflow, such as scheduling a punctuation function, and committing the current processed state.</p>
+<p>This object can also be used to access the metadata related with the application like <code>applicationId</code>, <code>taskId</code>, and <code>stateDir</code>, and also <code>RecordMetadata</code> such as <code>topic</code>, <code>partition</code>, and <code>offset</code>.</p>
+<h1 id="connecting-processors-and-state-stores">Connecting Processors and State Stores<a class="td-heading-self-link" href="#connecting-processors-and-state-stores" aria-label="Heading self-link"></a></h1>
+<p>Now that a processor (WordCountProcessor) and the state stores have been defined, you can construct the processor topology by connecting these processors and state stores together by using the <code>Topology</code> instance. In addition, you can add source processors with the specified Kafka topics to generate input data streams into the topology, and sink processors with the specified Kafka topics to generate output data streams out of the topology.</p>
+<p>Here is an example implementation:</p>
+<pre><code>Topology builder = new Topology();
+// add the source processor node that takes Kafka topic &quot;source-topic&quot; as input
+builder.addSource(&quot;Source&quot;, &quot;source-topic&quot;)
+    // add the WordCountProcessor node which takes the source processor as its upstream processor
+    .addProcessor(&quot;Process&quot;, () -&gt; new WordCountProcessor(), &quot;Source&quot;)
+    // add the count store associated with the WordCountProcessor processor
+    .addStateStore(countStoreBuilder, &quot;Process&quot;)
+    // add the sink processor node that takes Kafka topic &quot;sink-topic&quot; as output
+    // and the WordCountProcessor node as its upstream processor
+    .addSink(&quot;Sink&quot;, &quot;sink-topic&quot;, &quot;Process&quot;);
+</code></pre>
+<p>Here is a quick explanation of this example:</p>
+<ul>
+<li>A source processor node named <code>&quot;Source&quot;</code> is added to the topology using the <code>addSource</code> method, with one Kafka topic <code>&quot;source-topic&quot;</code> fed to it.</li>
+<li>A processor node named <code>&quot;Process&quot;</code> with the pre-defined <code>WordCountProcessor</code> logic is then added as the downstream processor of the <code>&quot;Source&quot;</code> node using the <code>addProcessor</code> method.</li>
+<li>A predefined persistent key-value state store is created and associated with the <code>&quot;Process&quot;</code> node, using <code>countStoreBuilder</code>.</li>
+<li>A sink processor node is then added to complete the topology using the <code>addSink</code> method, taking the <code>&quot;Process&quot;</code> node as its upstream processor and writing to a separate <code>&quot;sink-topic&quot;</code> Kafka topic (note that users can also use another overloaded variant of <code>addSink</code> to dynamically determine the Kafka topic to write to for each received record from the upstream processor).</li>
+</ul>
+<p>In some cases, it may be more convenient to add and connect a state store at the same time as you add the processor to the topology. This can be done by implementing <code>ConnectedStoreProvider#stores()</code> on the <code>ProcessorSupplier</code> instead of calling <code>Topology#addStateStore()</code>, like this:</p>
+<pre><code>Topology builder = new Topology();
+// add the source processor node that takes Kafka &quot;source-topic&quot; as input
+builder.addSource(&quot;Source&quot;, &quot;source-topic&quot;)
+    // add the WordCountProcessor node which takes the source processor as its upstream processor.
+    // the ProcessorSupplier provides the count store associated with the WordCountProcessor
+    .addProcessor(&quot;Process&quot;, new ProcessorSupplier&lt;String, String, String, String&gt;() {
+        public Processor&lt;String, String, String, String&gt; get() {
+            return new WordCountProcessor();
+        }
+
+        public Set&lt;StoreBuilder&lt;?&gt;&gt; stores() {
+            final StoreBuilder&lt;KeyValueStore&lt;String, Long&gt;&gt; countsStoreBuilder =
+                Stores
+                    .keyValueStoreBuilder(
+                        Stores.persistentKeyValueStore(&quot;Counts&quot;),
+                        Serdes.String(),
+                        Serdes.Long()
+                    );
+            return Collections.singleton(countsStoreBuilder);
+        }
+    }, &quot;Source&quot;)
+    // add the sink processor node that takes Kafka topic &quot;sink-topic&quot; as output
+    // and the WordCountProcessor node as its upstream processor
+    .addSink(&quot;Sink&quot;, &quot;sink-topic&quot;, &quot;Process&quot;);
+</code></pre>
+<p>This allows for a processor to &ldquo;own&rdquo; state stores, effectively encapsulating their usage from the user wiring the topology. Multiple processors that share a state store may provide the same store with this technique, as long as the <code>StoreBuilder</code> is the same <code>instance</code>.</p>
+<p>In these topologies, the <code>&quot;Process&quot;</code> stream processor node is considered a downstream processor of the <code>&quot;Source&quot;</code> node, and an upstream processor of the <code>&quot;Sink&quot;</code> node. As a result, whenever the <code>&quot;Source&quot;</code> node forwards a newly fetched record from Kafka to its downstream <code>&quot;Process&quot;</code> node, the <code>WordCountProcessor#process()</code> method is triggered to process the record and update the associated state store. Whenever <code>context#forward()</code> is called in the <code>WordCountProcessor#punctuate()</code> method, the aggregate records will be sent via the <code>&quot;Sink&quot;</code> processor node to the Kafka topic <code>&quot;sink-topic&quot;</code>. Note that in the <code>WordCountProcessor</code> implementation, you must refer to the same store name <code>&quot;Counts&quot;</code> when accessing the key-value store, otherwise an exception will be thrown at runtime, indicating that the state store cannot be found. If the state store is not associated with the processor in the <code>Topology</code> code, accessing it in the processor&rsquo;s <code>init()</code> method will also throw an exception at runtime, indicating the state store is not accessible from this processor.</p>
+<p>Note that the <code>Topology#addProcessor</code> function takes a <code>ProcessorSupplier</code> as argument, and that the supplier pattern requires that a new <code>Processor</code> instance is returned each time <code>ProcessorSupplier#get()</code> is called. Creating a single <code>Processor</code> object and returning the same object reference in <code>ProcessorSupplier#get()</code> would be a violation of the supplier pattern and leads to runtime exceptions. So remember not to provide a singleton <code>Processor</code> instance to <code>Topology</code>. The <code>ProcessorSupplier</code> should always generate a new instance each time <code>ProcessorSupplier#get()</code> gets called.</p>
+<p>Now that you have fully defined your processor topology in your application, you can proceed to <a href="https://kouki-tw.github.io/ytaoCrow.github.io/45/streams/developer-guide/running-app/#starting-a-kafka-streams-application">running the Kafka Streams application</a>.</p>
+<ul>
+<li><a href="https://kouki-tw.github.io/ytaoCrow.github.io/45/">Documentation</a></li>
+<li><a href="https://kouki-tw.github.io/ytaoCrow.github.io/45/streams/">Kafka Streams</a></li>
+<li><a href="https://kouki-tw.github.io/ytaoCrow.github.io/45/streams/developer-guide/">Developer Guide</a></li>
+</ul>
+
+	
+</div>
+
+
+          <div class="td-page-meta mb-3 mt-4 d-print-none">
+        <nav class="d-flex justify-content-between align-items-center gap-3">
+          <div class="d-flex flex-column align-items-start"><a class="btn pager-btn rounded-3 fw-semibold py-2 px-3 d-inline-flex align-items-center gap-2"
+                 style="min-width: 12rem;"
+                 href="https://kouki-tw.github.io/ytaoCrow.github.io/45/streams/developer-guide/dsl-api/"
+                 rel="prev"
+                 aria-label="Previous: Streams DSL"
+              >
+                <span class="fw-semibold text-dark">‹ Previous:</span>
+                <span class="text-dark text-truncate d-inline-block" style="max-width: 18rem;">
+                  Streams DSL
+                </span>
+              </a></div>
+          <div class="ms-auto d-flex flex-column align-items-end"><a class="btn pager-btn rounded-3 fw-semibold py-2 px-3 d-inline-flex align-items-center gap-2"
+                 style="min-width: 12rem;"
+                 href="https://kouki-tw.github.io/ytaoCrow.github.io/45/streams/developer-guide/dsl-topology-naming/"
+                 rel="next"
+                 aria-label="Next: Naming Operators in a Streams DSL application"
+              >
+                <span class="fw-semibold text-dark">Next:</span>
+                <span class="text-dark text-truncate d-inline-block text-end" style="max-width: 18rem;">
+                  Naming Operators in a Streams DSL application
+                </span>
+                <span class="fw-semibold text-dark">›</span>
+              </a></div>
+        </nav>
+      </div>
+        </main>
+      </div>
+
+    </div>
+    
+<footer class="td-footer d-print-none">
+  <div class="container-fluid">
+    <div class="row align-items-center">
+      
+      <div class="col-12 col-md-3 text-center text-md-start">
+        <div class="td-footer__social-icons">
+          
+          
+          
+          <a href="https://kouki-tw.github.io/ytaoCrow.github.io/community/contact/" target="_blank" rel="noopener" aria-label="Contact" class="td-footer__social-link">
+            <i class="fa fa-envelope"></i>
+          </a>
+          
+          <a href="https://twitter.com/apachekafka" target="_blank" rel="noopener" aria-label="Twitter" class="td-footer__social-link">
+            <i class="fab fa-twitter"></i>
+          </a>
+          
+          <a href="https://stackoverflow.com/questions/tagged/apache-kafka" target="_blank" rel="noopener" aria-label="Stack Overflow" class="td-footer__social-link">
+            <i class="fab fa-stack-overflow"></i>
+          </a>
+          
+          
+          
+          
+          
+          
+          <a href="https://github.com/apache/kafka" target="_blank" rel="noopener" aria-label="GitHub" class="td-footer__social-link">
+            <i class="fab fa-github"></i>
+          </a>
+          
+          <a href="mailto:dev@kafka.apache.org" target="_blank" rel="noopener" aria-label="Developer mailing list" class="td-footer__social-link">
+            <i class="fa fa-envelope"></i>
+          </a>
+          
+          
+          
+        </div>
+      </div>
+      
+      
+      <div class="col-12 col-md-6 text-center">
+        <div class="td-footer__copyright">
+          The contents of this website are &copy;&nbsp;2026&nbsp;Apache Software Foundation
+          under the terms of the <a href="https://www.apache.org/licenses/LICENSE-2.0" target="_blank" rel="noopener">Apache License v2</a>. 
+          Apache Kafka, Kafka, and the Kafka logo are either registered trademarks or trademarks of The Apache Software Foundation 
+          in the United States and other countries.
+        </div>
+        
+        <div class="td-footer__links mt-2">
+          <a href="https://www.apache.org/security/" target="_blank" rel="noopener">Security</a> | 
+          <a href="https://www.apache.org/foundation/contributing.html" target="_blank" rel="noopener">Donate</a> | 
+          <a href="https://www.apache.org/foundation/thanks.html" target="_blank" rel="noopener">Thanks</a> | 
+          <a href="https://www.apache.org/events/current-event.html" target="_blank" rel="noopener">Events</a> | 
+          <a href="https://www.apache.org/licenses/" target="_blank" rel="noopener">License</a> | 
+          <a href="https://privacy.apache.org/policies/privacy-policy-public.html" target="_blank" rel="noopener">Privacy</a>
+        </div>
+      </div>
+      
+      
+      <div class="col-12 col-md-3 text-center text-md-end">
+        <a href="https://www.apache.org/" target="_blank" rel="noopener" class="asf-logo-link">
+          <img src="https://kouki-tw.github.io/ytaoCrow.github.io/images/apache.png" alt="Apache Software Foundation" class="asf-feather-logo" />
+        </a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+
+  </div>
+  <script src="https://kouki-tw.github.io/ytaoCrow.github.io/js/main.js"></script>
+<script defer src="https://kouki-tw.github.io/ytaoCrow.github.io/js/click-to-copy.js" crossorigin="anonymous"></script>
+<script src='https://kouki-tw.github.io/ytaoCrow.github.io/js/tabpane-persist.js'></script>
+
+
+
+<script src="https://kouki-tw.github.io/ytaoCrow.github.io/js/vendor/bootstrap.bundle.min.js"></script>
+
+
+<script src="https://kouki-tw.github.io/ytaoCrow.github.io/js/carousel-youtube.js"></script>
+
+
+
+<script src="https://kouki-tw.github.io/ytaoCrow.github.io/js/sticky-smart.js"></script>
+
+
+
+
+<script src="https://kouki-tw.github.io/ytaoCrow.github.io/js/sidebar-toggle.js"></script>
+
+
+
+
+<script src="https://kouki-tw.github.io/ytaoCrow.github.io/js/toc-scrollspy.js"></script>
+
+<div style="height:28px"></div><div style="position:fixed;left:0;right:0;bottom:0;z-index:2000;padding:4px 12px;background:#fff3cd;color:#664d03;font:13px/1.5 sans-serif;text-align:center;border-top:1px solid #ffe69c">Preview build for KAFKA-21959, not the official site. Official docs: <a href="https://kafka.apache.org/" style="color:inherit">kafka.apache.org</a></div>
+</body>
+
+</html>

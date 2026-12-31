@@ -1,0 +1,201 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Release Announcements on Apache Kafka</title>
+    <link>https://kouki-tw.github.io/ytaoCrow.github.io/blog/releases/</link>
+    <description>Recent content in Release Announcements on Apache Kafka</description>
+    <generator>Hugo -- gohugo.io</generator>
+    <language>en</language>
+    <lastBuildDate>Fri, 23 Oct 2026 00:00:00 +0000</lastBuildDate>
+    <atom:link href="https://kouki-tw.github.io/ytaoCrow.github.io/blog/releases/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Apache Kafka 4.3.2 Release Announcement</title>
+      <link>https://kouki-tw.github.io/ytaoCrow.github.io/blog/2026/10/23/apache-kafka-4.3.2-release-announcement/</link>
+      <pubDate>Fri, 23 Oct 2026 00:00:00 +0000</pubDate>
+      <guid>https://kouki-tw.github.io/ytaoCrow.github.io/blog/2026/10/23/apache-kafka-4.3.2-release-announcement/</guid>
+      <description>We are proud to announce the release of Apache Kafka 4.3.2. This is a bugfix release that fixes around 60 issues since the 4.3.1 release, most notably two potential data loss issues in tiered storage size-based retention and time index truncation. For a full list of changes, be sure to check the release notes.&#xA;See the Upgrading to 4.3.2 section in the documentation for the list of notable changes and detailed upgrade steps.</description>
+    </item>
+    <item>
+      <title>Apache Kafka 4.4.0 Release Announcement</title>
+      <link>https://kouki-tw.github.io/ytaoCrow.github.io/blog/2026/10/22/apache-kafka-4.4.0-release-announcement/</link>
+      <pubDate>Thu, 22 Oct 2026 00:00:00 +0000</pubDate>
+      <guid>https://kouki-tw.github.io/ytaoCrow.github.io/blog/2026/10/22/apache-kafka-4.4.0-release-announcement/</guid>
+      <description>We are proud to announce the release of Apache Kafka® 4.4.0. This release contains many new features and improvements. This blog post will highlight some of the more prominent ones. For a full list of changes, be sure to check the release notes.&#xA;With 25 KIPs and 963 commits since 4.3.0, this release introduces many new features, improvements and bug fixes to all the components.&#xA;See the Upgrading to 4.</description>
+    </item>
+    <item>
+      <title>Apache Kafka 4.2.2 Release Announcement</title>
+      <link>https://kouki-tw.github.io/ytaoCrow.github.io/blog/2026/09/29/apache-kafka-4.2.2-release-announcement/</link>
+      <pubDate>Tue, 29 Sep 2026 00:00:00 +0000</pubDate>
+      <guid>https://kouki-tw.github.io/ytaoCrow.github.io/blog/2026/09/29/apache-kafka-4.2.2-release-announcement/</guid>
+      <description>We are proud to announce the release of Apache Kafka 4.2.2. This is a bugfix release that includes several critical fixes. For a full list of changes, be sure to check the release notes.&#xA;See the Upgrading to 4.2.2 from any version 0.8.x through 4.2.1 section in the documentation for the list of notable changes and detailed upgrade steps.&#xA;Summary&#xD;This was a community effort, so thank you to everyone who contributed to this release, including all our users and our 43 contributors: Adam Souquières, Alan Lau, Alieh Saeedi, Alyssa Huang, Andrew Schofield, Apoorv Mittal, Bill Bejeck, Chia-Ping Tsai, Chris Egerton, David Jacot, Dongnuo Lyu, Eswarar Siva, Evan Zhou, Federico Valeri, Gabriella Fu, Gaurav Narula, Gergely Harmadas, Izzy Harker, Kaixuan Li, Ken Huang, Kevin Wu, Kuan-Po Tseng, Lianet Magrans, Lucas Brutschy, Lucy Liu, Luke Chen, Manikumar Reddy, Matthias J.</description>
+    </item>
+    <item>
+      <title>Apache Kafka 4.3.1 Release Announcement</title>
+      <link>https://kouki-tw.github.io/ytaoCrow.github.io/blog/2026/06/25/apache-kafka-4.3.1-release-announcement/</link>
+      <pubDate>Thu, 25 Jun 2026 00:00:00 +0000</pubDate>
+      <guid>https://kouki-tw.github.io/ytaoCrow.github.io/blog/2026/06/25/apache-kafka-4.3.1-release-announcement/</guid>
+      <description>We are proud to announce the release of Apache Kafka 4.3.1. This is a bugfix release that includes several critical fixes, most notably a fix for a Kafka Streams RocksDB native memory leak. For a full list of changes, be sure to check the release notes.&#xA;See the Upgrading to 4.3.1 section in the documentation for the list of notable changes and detailed upgrade steps.&#xA;Summary&#xD;This was a community effort, so thank you to everyone who contributed to this release, including all our users and our 23 contributors: Andrew Schofield, Apoorv Mittal, Bill Bejeck, Chia-Ping Tsai, ChickenchickenLove, David Jacot, Dongnuo Lyu, Evan Zhou, gabriellafu, Ken Huang, LeiXiaoGao, Lianet Magrans, Lucas Brutschy, MarkLee131, Matthias J.</description>
+    </item>
+    <item>
+      <title>Apache Kafka 4.2.1 Release Announcement</title>
+      <link>https://kouki-tw.github.io/ytaoCrow.github.io/blog/2026/05/30/apache-kafka-4.2.1-release-announcement/</link>
+      <pubDate>Sat, 30 May 2026 00:00:00 +0000</pubDate>
+      <guid>https://kouki-tw.github.io/ytaoCrow.github.io/blog/2026/05/30/apache-kafka-4.2.1-release-announcement/</guid>
+      <description>We are proud to announce the release of Apache Kafka 4.2.1. This is a bugfix release that includes several critical fixes. For a full list of changes, be sure to check the release notes.&#xA;See the Upgrading to 4.2.1 from any version 0.8.x through 4.1.x section in the documentation for the list of notable changes and detailed upgrade steps.&#xA;Summary&#xD;This was a community effort, so thank you to everyone who contributed to this release, including all our users and our 45 contributors: Abhinav Dixit, Alieh Saeedi, Andrew Schofield, Apoorv Mittal, Artem Livshits, averemee-si, Bolin Lin, Chia-Ping Tsai, Chia-Yi Chiu, Chirag Wadhwa, Christo, Christo Lolov, Daeho Kwon, David Jacot, Ding, Edoardo Comar, Federico Valeri, Giuseppe Lillo, Hector Geraldino, José Armando García Sancio, Josep Prat, Ken Huang, Kevin Wu, Kirk True, Lianet Magrans, Lucas Brutschy, Luke Chen, majialong, Maros Orsak, Matthias J.</description>
+    </item>
+    <item>
+      <title>Apache Kafka 4.3.0 Release Announcement</title>
+      <link>https://kouki-tw.github.io/ytaoCrow.github.io/blog/2026/05/22/apache-kafka-4.3.0-release-announcement/</link>
+      <pubDate>Fri, 22 May 2026 00:00:00 +0000</pubDate>
+      <guid>https://kouki-tw.github.io/ytaoCrow.github.io/blog/2026/05/22/apache-kafka-4.3.0-release-announcement/</guid>
+      <description>We are proud to announce the release of Apache Kafka® 4.3. This release contains many new features and improvements. This blog post will highlight some of the more prominent ones. For a full list of changes, be sure to check the release notes.&#xA;With 25 KIPs and over 600 commits since 4.2.0, this release introduces many new features, improvements and bug fixes to all the components.&#xA;See the Upgrading to 4.</description>
+    </item>
+    <item>
+      <title>Apache Kafka 4.1.2 Release Announcement</title>
+      <link>https://kouki-tw.github.io/ytaoCrow.github.io/blog/2026/03/17/apache-kafka-4.1.2-release-announcement/</link>
+      <pubDate>Tue, 17 Mar 2026 00:00:00 +0000</pubDate>
+      <guid>https://kouki-tw.github.io/ytaoCrow.github.io/blog/2026/03/17/apache-kafka-4.1.2-release-announcement/</guid>
+      <description>We are proud to announce the release of Apache Kafka 4.1.2. This is a bugfix release that includes several critical fixes. For a full list of changes, be sure to check the release notes.&#xA;See the Upgrading to 4.1.2 from any version 0.8.x through 4.0.x section in the documentation for the list of notable changes and detailed upgrade steps.&#xA;Summary&#xD;This was a community effort, so thank you to everyone who contributed to this release, including all our users and our 39 contributors: Alex, Andrew Schofield, Anton Vasanth, Arpit Goyal, Bill Bejeck, Chia-Ping Tsai, Copilot, David Arthur, David Jacot, Dongnuo Lyu, Donny Nadolny, Eric Chang, Erik Anderson, Federico Valeri, Gaurav Narula, Genseric Ghiro, Harish Vishwanath, Hong-Yi Chen, Ilyas Toumlilt, Izzy Harker, Jian, jimmy, Jun Rao, Ken Huang, Kirk True, Kuan-Po Tseng, Lan Ding, Lianet Magrans, Lucas Brutschy, majialong, Manikumar Reddy, Matthias J.</description>
+    </item>
+    <item>
+      <title>Apache Kafka 4.0.2 Release Announcement</title>
+      <link>https://kouki-tw.github.io/ytaoCrow.github.io/blog/2026/03/16/apache-kafka-4.0.2-release-announcement/</link>
+      <pubDate>Mon, 16 Mar 2026 00:00:00 +0000</pubDate>
+      <guid>https://kouki-tw.github.io/ytaoCrow.github.io/blog/2026/03/16/apache-kafka-4.0.2-release-announcement/</guid>
+      <description>We are proud to announce the release of Apache Kafka 4.0.2. This is a bugfix release that includes several critical fixes. For a full list of changes, be sure to check the release notes.&#xA;See the Upgrading to 4.0.2 from any version 0.8.x through 4.0.x section in the documentation for the list of notable changes and detailed upgrade steps.&#xA;Summary&#xD;This was a community effort, so thank you to everyone who contributed to this release, including all our users and our 32 contributors: Alieh Saeedi, Andrew Schofield, Apoorv Mittal, Arpit Goyal, Bill Bejeck, Chia-Ping Tsai, Christo Lolov, David Arthur, David Jacot, Dongnuo Lyu, Donny Nadolny, Eric Chang, Erik Anderson, Fatih, Gaurav Narula, Genseric Ghiro, Harish Vishwanath, Ilyas Toumlilt, Izzy Harker, Janindu Pathirana, Jian, jimmy, Jun Rao, Ken Huang, Kevin Wu, Kuan-Po Tseng, Lan Ding, Lucas Brutschy, Luke Chen, majialong, Manikumar Reddy, Masahiro Mori, Matthias J.</description>
+    </item>
+    <item>
+      <title>Apache Kafka 3.9.2 Release Announcement</title>
+      <link>https://kouki-tw.github.io/ytaoCrow.github.io/blog/2026/02/21/apache-kafka-3.9.2-release-announcement/</link>
+      <pubDate>Sat, 21 Feb 2026 00:00:00 +0000</pubDate>
+      <guid>https://kouki-tw.github.io/ytaoCrow.github.io/blog/2026/02/21/apache-kafka-3.9.2-release-announcement/</guid>
+      <description>We are proud to announce the release of Apache Kafka 3.9.2. This bug-fix release contains several critical fixes and security updates. Notably, this release includes KIP-1252, which addresses inconsistent behavior between ZooKeeper and KRaft modes.&#xA;For a full list of changes, be sure to check the release notes.&#xA;Kafka Broker, Controller&#xD;KIP-1252: AlterConfigPolicy compatibility in legacy Zookeeper mode Addresses AlterConfigPolicy incompatibility between ZK and KRaft modes. A new server configuration alter.</description>
+    </item>
+    <item>
+      <title>Apache Kafka 4.2.0 Release Announcement</title>
+      <link>https://kouki-tw.github.io/ytaoCrow.github.io/blog/2026/02/17/apache-kafka-4.2.0-release-announcement/</link>
+      <pubDate>Tue, 17 Feb 2026 00:00:00 +0000</pubDate>
+      <guid>https://kouki-tw.github.io/ytaoCrow.github.io/blog/2026/02/17/apache-kafka-4.2.0-release-announcement/</guid>
+      <description>We are proud to announce the release of Apache Kafka® 4.2. This release contains many new features and improvements. This blog post will highlight some of the more prominent ones. For a full list of changes, be sure to check the release notes.&#xA;Kafka Queues (Share Groups) is now production-ready with new features like the RENEW acknowledgement type for extended processing times, adaptive batching for share coordinators, soft and strict enforcements of quantity of fetched records, and comprehensive lag metrics.</description>
+    </item>
+    <item>
+      <title>Apache Kafka 4.1.1 Release Announcement</title>
+      <link>https://kouki-tw.github.io/ytaoCrow.github.io/blog/2025/11/12/apache-kafka-4.1.1-release-announcement/</link>
+      <pubDate>Wed, 12 Nov 2025 00:00:00 +0000</pubDate>
+      <guid>https://kouki-tw.github.io/ytaoCrow.github.io/blog/2025/11/12/apache-kafka-4.1.1-release-announcement/</guid>
+      <description>We are proud to announce the release of Apache Kafka 4.1.1. This is a bugfix release that includes several critical fixes. For a full list of changes, be sure to check the release notes.&#xA;See the Upgrading to 4.1.1 from any version 0.8.x through 4.0.x section in the documentation for the list of notable changes and detailed upgrade steps.&#xA;Summary&#xD;This was a community effort, so thank you to everyone who contributed to this release, including all our users and our 32 contributors: Abhinav Dixit, Andrew Schofield, Apoorv Mittal, Bill Bejeck, Calvin Liu, Chia-Ping Tsai, Copilot, David Jacot, Dongnuo Lyu, Eduwer Camacaro, Fatih, Genseric Ghiro, Greg Harris, Izzy Harker, Jun Rao, Kevin Wu, Kuan-Po Tseng, Lan Ding, Lianet Magrans, Lucas Brutschy, Luke Chen, majialong, Manikumar Reddy, Masahiro Mori, Matthias J.</description>
+    </item>
+    <item>
+      <title>Apache Kafka 4.0.1 Release Announcement</title>
+      <link>https://kouki-tw.github.io/ytaoCrow.github.io/blog/2025/10/13/apache-kafka-4.0.1-release-announcement/</link>
+      <pubDate>Mon, 13 Oct 2025 00:00:00 +0000</pubDate>
+      <guid>https://kouki-tw.github.io/ytaoCrow.github.io/blog/2025/10/13/apache-kafka-4.0.1-release-announcement/</guid>
+      <description>We are proud to announce the release of Apache Kafka 4.0.1. For a full list of changes, be sure to check the release notes.&#xA;See the Upgrading to 4.0.1 from any version 0.8.x through 3.9.x section in the documentation for the list of notable changes and detailed upgrade steps.&#xA;Summary&#xD;This was a community effort, so thank you to everyone who contributed to this release, including all our users and our 53 contributors: Alyssa Huang, Andrew Schofield, Andy Li, Anna Sophie Blee-Goldman, Apoorv Mittal, Ayoub Omari, Azhar Ahmed, Bill Bejeck, Calvin Liu, Chia-Ping Tsai, ChickenchickenLove, Christo, Clemens Hutter, Colin Patrick McCabe, David Arthur, David Jacot, Dmitry Werner, Dongnuo Lyu, Florian Hussonnois, Gaurav Narula, Hong-Yi Chen, Ismael Juma, Jared Harley, Jorge Esteban Quilcate Otoya, José Armando García Sancio, Jun Rao, Justine Olshan, Kamal Chandraprakash, Kaushik Raina, Kuan-Po Tseng, Lan Ding, Logan Zhu, Lucas Brutschy, Luke Chen, Manikumar Reddy, Matthias J.</description>
+    </item>
+    <item>
+      <title>Apache Kafka 4.1.0 Release Announcement</title>
+      <link>https://kouki-tw.github.io/ytaoCrow.github.io/blog/2025/09/04/apache-kafka-4.1.0-release-announcement/</link>
+      <pubDate>Thu, 04 Sep 2025 00:00:00 +0000</pubDate>
+      <guid>https://kouki-tw.github.io/ytaoCrow.github.io/blog/2025/09/04/apache-kafka-4.1.0-release-announcement/</guid>
+      <description>We are proud to announce the release of Apache Kafka® 4.1.0. This release contains many new features and improvements. This blog post will highlight some of the more prominent ones. For a full list of changes, be sure to check the release notes.&#xA;Queues for Kafka (KIP-932) is now in preview. It&amp;rsquo;s still not ready for production but you can start evaluating and testing it. See the preview release notes for more details.</description>
+    </item>
+    <item>
+      <title>Apache Kafka 3.9.1 Release Announcement</title>
+      <link>https://kouki-tw.github.io/ytaoCrow.github.io/blog/2025/05/20/apache-kafka-3.9.1-release-announcement/</link>
+      <pubDate>Tue, 20 May 2025 00:00:00 +0000</pubDate>
+      <guid>https://kouki-tw.github.io/ytaoCrow.github.io/blog/2025/05/20/apache-kafka-3.9.1-release-announcement/</guid>
+      <description>We are proud to announce the release of Apache Kafka 3.9.1. This bug-fix release has several fixes, and most importantly, it adds Java 23 support. For a full list of changes, be sure to check the release notes.&#xA;See the Upgrading to 3.9.1 from any version 0.8.x through 3.8.x section in the documentation for the list of notable changes and detailed upgrade steps.&#xA;Summary&#xD;This was a community effort, so thank you to everyone who contributed to this release: Alieh Saeedi, Almog Gavra, Alyssa Huang, Andrew Schofield, Anna Sophie Blee-Goldman, Ayoub Omari, Azhar Ahmed, Bill Bejeck, Bruno Cadonna, Chia-Ping Tsai, Colin Patrick McCabe, Colt McNealy, David Arthur, David Jacot, Dimitar Dimitrov, Divij Vaidya, Edoardo Comar, Federico Valeri, Florian Hussonnois, Greg Harris, Guozhang Wang, Hailey Ni, Ismael Juma, Jeff Kim, Jhen-Yung Hsu, Jonah Hooper, Jorge Esteban Quilcate Otoya, Josep Prat, José Armando García Sancio, Jun Rao, Justin Lee, Justine Olshan, Kamal Chandraprakash, Ken Huang, Kirk True, Kuan-Po Tseng, Laxman Ch, Lianet Magrans, Logan Zhu, Lucas Brutschy, Luke Chen, Manikumar Reddy, Martin Sillence, Matthias J.</description>
+    </item>
+    <item>
+      <title>Apache Kafka 4.0.0 Release Announcement</title>
+      <link>https://kouki-tw.github.io/ytaoCrow.github.io/blog/2025/03/18/apache-kafka-4.0.0-release-announcement/</link>
+      <pubDate>Tue, 18 Mar 2025 00:00:00 +0000</pubDate>
+      <guid>https://kouki-tw.github.io/ytaoCrow.github.io/blog/2025/03/18/apache-kafka-4.0.0-release-announcement/</guid>
+      <description>We are proud to announce the release of Apache Kafka® 4.0. This release contains many new features and improvements. This blog post will highlight some of the more prominent ones. For a full list of changes, be sure to check the release notes.&#xA;Apache Kafka 4.0 is a significant milestone, marking the first major release to operate entirely without Apache ZooKeeper®. By running in KRaft mode by default, Kafka simplifies deployment and management, eliminating the complexity of maintaining a separate ZooKeeper ensemble.</description>
+    </item>
+    <item>
+      <title>Apache Kafka 3.7.2 Release Announcement</title>
+      <link>https://kouki-tw.github.io/ytaoCrow.github.io/blog/2024/12/13/apache-kafka-3.7.2-release-announcement/</link>
+      <pubDate>Fri, 13 Dec 2024 00:00:00 +0000</pubDate>
+      <guid>https://kouki-tw.github.io/ytaoCrow.github.io/blog/2024/12/13/apache-kafka-3.7.2-release-announcement/</guid>
+      <description>We are proud to announce the release of Apache Kafka 3.7.2. This is a bugfix release. For a full list of changes, be sure to check the release notes.&#xA;See the Upgrading to 3.7.2 from any version 0.8.x through 3.6.x section in the documentation for the list of notable changes and detailed upgrade steps.</description>
+    </item>
+    <item>
+      <title>Apache Kafka 3.9.0 Release Announcement</title>
+      <link>https://kouki-tw.github.io/ytaoCrow.github.io/blog/2024/11/06/apache-kafka-3.9.0-release-announcement/</link>
+      <pubDate>Wed, 06 Nov 2024 00:00:00 +0000</pubDate>
+      <guid>https://kouki-tw.github.io/ytaoCrow.github.io/blog/2024/11/06/apache-kafka-3.9.0-release-announcement/</guid>
+      <description>We are proud to announce the release of Apache Kafka 3.9.0. This is a major release, the final one in the 3.x line. This will also be the final major release to feature the deprecated Apache ZooKeeper mode. Starting in 4.0 and later, Kafka will always run without ZooKeeper.&#xA;Dynamic KRaft Quorums&#xD;When in KRaft mode, Kafka relies on a Raft quorum of controller processes to store its metadata log.</description>
+    </item>
+    <item>
+      <title>Apache Kafka 3.8.1 Release Announcement</title>
+      <link>https://kouki-tw.github.io/ytaoCrow.github.io/blog/2024/10/29/apache-kafka-3.8.1-release-announcement/</link>
+      <pubDate>Tue, 29 Oct 2024 00:00:00 +0000</pubDate>
+      <guid>https://kouki-tw.github.io/ytaoCrow.github.io/blog/2024/10/29/apache-kafka-3.8.1-release-announcement/</guid>
+      <description>We are proud to announce the release of Apache Kafka 3.8.1. This is a bugfix release. For a full list of changes, be sure to check the release notes.&#xA;See the Upgrading to 3.8.1 from any version 0.8.x through 3.7.x section in the documentation for the list of notable changes and detailed upgrade steps.&#xA;Summary&#xD;This was a community effort, so thank you to everyone who contributed to this release: Andrew Schofield, Apoorv Mittal, Bill Bejeck, Bruno Cadonna, Chia-Ping Tsai, Chris Egerton, Colin P.</description>
+    </item>
+    <item>
+      <title>Apache Kafka 3.8.0 Release Announcement</title>
+      <link>https://kouki-tw.github.io/ytaoCrow.github.io/blog/2024/07/29/apache-kafka-3.8.0-release-announcement/</link>
+      <pubDate>Mon, 29 Jul 2024 00:00:00 +0000</pubDate>
+      <guid>https://kouki-tw.github.io/ytaoCrow.github.io/blog/2024/07/29/apache-kafka-3.8.0-release-announcement/</guid>
+      <description>We are proud to announce the release of Apache Kafka 3.8.0. This release contains many new features and improvements. This blog post will highlight some of the more prominent features. For a full list of changes, be sure to check the release notes.&#xA;See the Upgrading to 3.8.0 from any version 0.8.x through 3.7.x section in the documentation for the list of notable changes and detailed upgrade steps.&#xA;In a previous release, 3.</description>
+    </item>
+    <item>
+      <title>Apache Kafka 3.7.1 Release Announcement</title>
+      <link>https://kouki-tw.github.io/ytaoCrow.github.io/blog/2024/06/28/apache-kafka-3.7.1-release-announcement/</link>
+      <pubDate>Fri, 28 Jun 2024 00:00:00 +0000</pubDate>
+      <guid>https://kouki-tw.github.io/ytaoCrow.github.io/blog/2024/06/28/apache-kafka-3.7.1-release-announcement/</guid>
+      <description>We are proud to announce the release of Apache Kafka 3.7.1. This is a bugfix release. For a full list of changes, be sure to check the release notes.&#xA;See the Upgrading to 3.7.1 from any version 0.8.x through 3.6.x section in the documentation for the list of notable changes and detailed upgrade steps.&#xA;Summary&#xD;This was a community effort, so thank you to everyone who contributed to this release: Adrian Preston, Anatoly Popov, Andras Katona, Andrew Schofield, Anna Sophie Blee-Goldman, Anton Liauchuk, Apoorv Mittal, Ayoub Omari, Bruno Cadonna, Calvin Liu, Cameron Redpath, Cheng-Kai Zhang, Chia-Ping Tsai, Chris Egerton, Colin Patrick McCabe, David Arthur, David Jacot, Divij Vaidya, Dmitry Werner, Edoardo Comar, flashmouse, Florin Akermann, Gantigmaa Selenge, Gaurav Narula, Greg Harris, Igor Soarez, ilyazr, Ismael Juma, Jason Gustafson, Jeff Kim, jiangyuan, Joel Hamill, John Yu, Johnny Hsu, José Armando García Sancio, Josep Prat, Jun Rao, Justine Olshan, Kamal Chandraprakash, Ken Huang, Kuan-Po (Cooper) Tseng, Lokesh Kumar, Luke Chen, Manikumar Reddy, Mario Pareja, Matthias J.</description>
+    </item>
+    <item>
+      <title>Apache Kafka 3.6.2 Release Announcement</title>
+      <link>https://kouki-tw.github.io/ytaoCrow.github.io/blog/2024/04/04/apache-kafka-3.6.2-release-announcement/</link>
+      <pubDate>Thu, 04 Apr 2024 00:00:00 +0000</pubDate>
+      <guid>https://kouki-tw.github.io/ytaoCrow.github.io/blog/2024/04/04/apache-kafka-3.6.2-release-announcement/</guid>
+      <description>We are proud to announce the release of Apache Kafka 3.6.2. This is a bugfix release. It contains 28 fixes. For a full list of changes, be sure to check the release notes.&#xA;See the Upgrading to 3.6.2 from any version 0.8.x through 3.5.x section in the documentation for the list of notable changes and detailed upgrade steps.&#xA;Summary&#xD;This was a community effort, so thank you to everyone who contributed to this release: Akhilesh Chaganti, Andrew Schofield, Anton Liauchuk, Bob Barrett, Bruno Cadonna, Cheng-Kai, Zhang, Chia-Ping Tsai, Chris Egerton, Colin P.</description>
+    </item>
+    <item>
+      <title>Apache Kafka 3.7.0 Release Announcement</title>
+      <link>https://kouki-tw.github.io/ytaoCrow.github.io/blog/2024/02/27/apache-kafka-3.7.0-release-announcement/</link>
+      <pubDate>Tue, 27 Feb 2024 00:00:00 +0000</pubDate>
+      <guid>https://kouki-tw.github.io/ytaoCrow.github.io/blog/2024/02/27/apache-kafka-3.7.0-release-announcement/</guid>
+      <description>We are proud to announce the release of Apache Kafka 3.7.0. This release contains many new features and improvements. This blog post will highlight some of the more prominent features. For a full list of changes, be sure to check the release notes.&#xA;See the Upgrading to 3.7.0 from any version 0.8.x through 3.6.x section in the documentation for the list of notable changes and detailed upgrade steps.&#xA;In the last release, 3.</description>
+    </item>
+    <item>
+      <title>Apache Kafka 3.5.2 Release Announcement</title>
+      <link>https://kouki-tw.github.io/ytaoCrow.github.io/blog/2023/12/11/apache-kafka-3.5.2-release-announcement/</link>
+      <pubDate>Mon, 11 Dec 2023 00:00:00 +0000</pubDate>
+      <guid>https://kouki-tw.github.io/ytaoCrow.github.io/blog/2023/12/11/apache-kafka-3.5.2-release-announcement/</guid>
+      <description>We are proud to announce the release of Apache Kafka 3.5.2. This is a bugfix release. It contains many bug fixes including upgrades the Snappy and Rocksdb dependencies. For a full list of changes, be sure to check the release notes.&#xA;See the Upgrading to 3.5.2 from any version 0.8.x through 3.4.x section in the documentation for the list of notable changes and detailed upgrade steps.&#xA;Summary&#xD;This was a community effort, so thank you to everyone who contributed to this release: A.</description>
+    </item>
+    <item>
+      <title>Apache Kafka 3.6.1 Release Announcement</title>
+      <link>https://kouki-tw.github.io/ytaoCrow.github.io/blog/2023/12/07/apache-kafka-3.6.1-release-announcement/</link>
+      <pubDate>Thu, 07 Dec 2023 00:00:00 +0000</pubDate>
+      <guid>https://kouki-tw.github.io/ytaoCrow.github.io/blog/2023/12/07/apache-kafka-3.6.1-release-announcement/</guid>
+      <description>We are proud to announce the release of Apache Kafka 3.6.1. This is a bugfix release. It contains 30 fixes including upgrades to the ZooKeeper and Netty dependencies. For a full list of changes, be sure to check the release notes.&#xA;See the Upgrading to 3.6.1 from any version 0.8.x through 3.5.x section in the documentation for the list of notable changes and detailed upgrade steps.&#xA;Summary&#xD;This was a community effort, so thank you to everyone who contributed to this release: Anna Sophie Blee-Goldman, Arpit Goyal, atu-sharm, Bill Bejeck, Chris Egerton, Colin P.</description>
+    </item>
+    <item>
+      <title>Apache Kafka 3.6.0 Release Announcement</title>
+      <link>https://kouki-tw.github.io/ytaoCrow.github.io/blog/2023/10/10/apache-kafka-3.6.0-release-announcement/</link>
+      <pubDate>Tue, 10 Oct 2023 00:00:00 +0000</pubDate>
+      <guid>https://kouki-tw.github.io/ytaoCrow.github.io/blog/2023/10/10/apache-kafka-3.6.0-release-announcement/</guid>
+      <description>We are proud to announce the release of Apache Kafka 3.6.0. This release contains many new features and improvements. This blog post will highlight some of the more prominent features. For a full list of changes, be sure to check the release notes.&#xA;See the Upgrading to 3.6.0 from any version 0.8.x through 3.5.x section in the documentation for the list of notable changes and detailed upgrade steps.&#xA;The 3.</description>
+    </item>
+    <item>
+      <title>Apache Kafka 3.5.1 Release Announcement</title>
+      <link>https://kouki-tw.github.io/ytaoCrow.github.io/blog/2023/07/21/apache-kafka-3.5.1-release-announcement/</link>
+      <pubDate>Fri, 21 Jul 2023 00:00:00 +0000</pubDate>
+      <guid>https://kouki-tw.github.io/ytaoCrow.github.io/blog/2023/07/21/apache-kafka-3.5.1-release-announcement/</guid>
+      <description>We are proud to announce the release of Apache Kafka 3.5.1. This is a security patch release. It upgrades the dependency, snappy-java, to a version which is not vulnerable to CVE-2023-34455. You can find more information about the CVE at Kafka CVE list. For a full list of changes, be sure to check the release notes.&#xA;See the Upgrading to 3.5.1 from any version 0.8.x through 3.4.x section in the documentation for the list of notable changes and detailed upgrade steps.</description>
+    </item>
+    <item>
+      <title>Apache Kafka 3.5.0 Release Announcement</title>
+      <link>https://kouki-tw.github.io/ytaoCrow.github.io/blog/2023/06/15/apache-kafka-3.5.0-release-announcement/</link>
+      <pubDate>Thu, 15 Jun 2023 00:00:00 +0000</pubDate>
+      <guid>https://kouki-tw.github.io/ytaoCrow.github.io/blog/2023/06/15/apache-kafka-3.5.0-release-announcement/</guid>
+      <description>We are proud to announce the release of Apache Kafka 3.5.0. This release contains many new features and improvements. This blog post will highlight some of the more prominent features. For a full list of changes, be sure to check the release notes.&#xA;See the Upgrading to 3.5.0 from any version 0.8.x through 3.4.x section in the documentation for the list of notable changes and detailed upgrade steps.&#xA;The ability to migrate Kafka clusters from ZK to KRaft mode with no downtime is still an early access feature.</description>
+    </item>
+  </channel>
+</rss>

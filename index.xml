@@ -1,0 +1,1398 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Apache Kafka</title>
+    <link>https://kouki-tw.github.io/ytaoCrow.github.io/</link>
+    <description>Recent content on Apache Kafka</description>
+    <generator>Hugo -- gohugo.io</generator>
+    <language>en</language>
+    <lastBuildDate>Thu, 19 Nov 2026 00:00:00 +0000</lastBuildDate>
+    <atom:link href="https://kouki-tw.github.io/ytaoCrow.github.io/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Basic Kafka Operations</title>
+      <link>https://kouki-tw.github.io/ytaoCrow.github.io/44/operations/basic-kafka-operations/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://kouki-tw.github.io/ytaoCrow.github.io/44/operations/basic-kafka-operations/</guid>
+      <description>This section will review the most common operations you will perform on your Kafka cluster. All of the tools reviewed in this section are available under the bin/ directory of the Kafka distribution and each tool will print details on all possible commandline options if it is run with no arguments.&#xA;Adding and removing topics&#xD;You have the option of either adding topics manually or having them be created automatically when data is first published to a non-existent topic.</description>
+    </item>
+    <item>
+      <title>Basic Kafka Operations</title>
+      <link>https://kouki-tw.github.io/ytaoCrow.github.io/45/operations/basic-kafka-operations/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://kouki-tw.github.io/ytaoCrow.github.io/45/operations/basic-kafka-operations/</guid>
+      <description>This section will review the most common operations you will perform on your Kafka cluster. All of the tools reviewed in this section are available under the bin/ directory of the Kafka distribution and each tool will print details on all possible command-line options if it is run with no arguments.&#xA;Adding and removing topics&#xD;You have the option of either adding topics manually or having them be created automatically when data is first published to a non-existent topic.</description>
+    </item>
+    <item>
+      <title>Broker Configs</title>
+      <link>https://kouki-tw.github.io/ytaoCrow.github.io/44/configuration/broker-configs/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://kouki-tw.github.io/ytaoCrow.github.io/44/configuration/broker-configs/</guid>
+      <description>The essential configurations are the following:&#xA;node.id log.dirs process.roles controller.quorum.bootstrap.servers controller.listener.names Broker configurations and defaults are discussed in more detail below. controller.listener.names&#xD;A comma-separated list of the names of the listeners used by the controller. This is required when communicating with the controller quorum, the broker will always use the first listener in this list.&#xA;Type:list&#xD;Default:&#xD;Valid Values:&#xD;Importance:high&#xD;Update Mode:read-only&#xD;node.id&#xD;The node ID associated with the roles this process is playing when process.</description>
+    </item>
+    <item>
+      <title>Broker Configs</title>
+      <link>https://kouki-tw.github.io/ytaoCrow.github.io/45/configuration/broker-configs/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://kouki-tw.github.io/ytaoCrow.github.io/45/configuration/broker-configs/</guid>
+      <description>The essential configurations are the following:&#xA;node.id log.dirs process.roles controller.quorum.bootstrap.servers controller.listener.names Broker configurations and defaults are discussed in more detail below. controller.listener.names&#xD;A comma-separated list of the names of the listeners used by the controller. This is required when communicating with the controller quorum, the broker will always use the first listener in this list.&#xA;Type:list&#xD;Default:&#xD;Valid Values:&#xD;Importance:high&#xD;Update Mode:read-only&#xD;node.id&#xD;The node ID associated with the roles this process is playing when process.</description>
+    </item>
+    <item>
+      <title>Design</title>
+      <link>https://kouki-tw.github.io/ytaoCrow.github.io/44/design/design/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://kouki-tw.github.io/ytaoCrow.github.io/44/design/design/</guid>
+      <description>Motivation&#xD;We designed Kafka to be able to act as a unified platform for handling all the real-time data feeds a large company might have. To do this we had to think through a fairly broad set of use cases.&#xA;It would have to have high-throughput to support high volume event streams such as real-time log aggregation.&#xA;It would need to deal gracefully with large data backlogs to be able to support periodic data loads from offline systems.</description>
+    </item>
+    <item>
+      <title>Design</title>
+      <link>https://kouki-tw.github.io/ytaoCrow.github.io/45/design/design/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://kouki-tw.github.io/ytaoCrow.github.io/45/design/design/</guid>
+      <description>Motivation&#xD;We designed Kafka to be able to act as a unified platform for handling all the real-time data feeds a large company might have. To do this we had to think through a fairly broad set of use cases.&#xA;It would have to have high-throughput to support high volume event streams such as real-time log aggregation.&#xA;It would need to deal gracefully with large data backlogs to be able to support periodic data loads from offline systems.</description>
+    </item>
+    <item>
+      <title>Introduction</title>
+      <link>https://kouki-tw.github.io/ytaoCrow.github.io/44/getting-started/introduction/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://kouki-tw.github.io/ytaoCrow.github.io/44/getting-started/introduction/</guid>
+      <description>What is event streaming?&#xD;Event streaming is the digital equivalent of the human body&amp;rsquo;s central nervous system. It is the technological foundation for the &amp;lsquo;always-on&amp;rsquo; world where businesses are increasingly software-defined and automated, and where the user of software is more software.&#xA;Technically speaking, event streaming is the practice of capturing data in real-time from event sources like databases, sensors, mobile devices, cloud services, and software applications in the form of streams of events; storing these event streams durably for later retrieval; manipulating, processing, and reacting to the event streams in real-time as well as retrospectively; and routing the event streams to different destination technologies as needed.</description>
+    </item>
+    <item>
+      <title>Introduction</title>
+      <link>https://kouki-tw.github.io/ytaoCrow.github.io/44/streams/introduction/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://kouki-tw.github.io/ytaoCrow.github.io/44/streams/introduction/</guid>
+      <description>Kafka Streams&#xD;The easiest way to write mission-critical real-time applications and microservices&#xD;Kafka Streams is a client library for building applications and microservices, where the input and output data are stored in Kafka clusters. It combines the simplicity of writing and deploying standard Java and Scala applications on the client side with the benefits of Kafka&amp;rsquo;s server-side cluster technology.&#xA;Tour of the Streams API&#xD;1. Intro to Streams&#xD;2. Creating a Streams Application&#xD;3.</description>
+    </item>
+    <item>
+      <title>Introduction</title>
+      <link>https://kouki-tw.github.io/ytaoCrow.github.io/45/getting-started/introduction/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://kouki-tw.github.io/ytaoCrow.github.io/45/getting-started/introduction/</guid>
+      <description>What is event streaming?&#xD;Event streaming is the digital equivalent of the human body&amp;rsquo;s central nervous system. It is the technological foundation for the &amp;lsquo;always-on&amp;rsquo; world where businesses are increasingly software-defined and automated, and where the user of software is more software.&#xA;Technically speaking, event streaming is the practice of capturing data in real-time from event sources like databases, sensors, mobile devices, cloud services, and software applications in the form of streams of events; storing these event streams durably for later retrieval; manipulating, processing, and reacting to the event streams in real-time as well as retrospectively; and routing the event streams to different destination technologies as needed.</description>
+    </item>
+    <item>
+      <title>Introduction</title>
+      <link>https://kouki-tw.github.io/ytaoCrow.github.io/45/streams/introduction/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://kouki-tw.github.io/ytaoCrow.github.io/45/streams/introduction/</guid>
+      <description>Kafka Streams&#xD;The easiest way to write mission-critical real-time applications and microservices&#xD;Kafka Streams is a client library for building applications and microservices, where the input and output data are stored in Kafka clusters. It combines the simplicity of writing and deploying standard Java and Scala applications on the client side with the benefits of Kafka&amp;rsquo;s server-side cluster technology.&#xA;Tour of the Streams API&#xD;1. Intro to Streams&#xD;2. Creating a Streams Application&#xD;3.</description>
+    </item>
+    <item>
+      <title>Network Layer</title>
+      <link>https://kouki-tw.github.io/ytaoCrow.github.io/44/implementation/network-layer/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://kouki-tw.github.io/ytaoCrow.github.io/44/implementation/network-layer/</guid>
+      <description>The network layer is a fairly straight-forward NIO server, and will not be described in great detail. The sendfile implementation is done by giving the TransferableRecords interface a writeTo method. This allows the file-backed message set to use the more efficient transferTo implementation instead of an in-process buffered write. The threading model is a single acceptor thread and N processor threads which handle a fixed number of connections each. This design has been pretty thoroughly tested elsewhere and found to be simple to implement and fast.</description>
+    </item>
+    <item>
+      <title>Network Layer</title>
+      <link>https://kouki-tw.github.io/ytaoCrow.github.io/45/implementation/network-layer/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://kouki-tw.github.io/ytaoCrow.github.io/45/implementation/network-layer/</guid>
+      <description>The network layer is a fairly straight-forward NIO server, and will not be described in great detail. The sendfile implementation is done by giving the TransferableRecords interface a writeTo method. This allows the file-backed message set to use the more efficient transferTo implementation instead of an in-process buffered write. The threading model is a single acceptor thread and N processor threads which handle a fixed number of connections each. This design has been pretty thoroughly tested elsewhere and found to be simple to implement and fast.</description>
+    </item>
+    <item>
+      <title>Overview</title>
+      <link>https://kouki-tw.github.io/ytaoCrow.github.io/44/kafka-connect/overview/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://kouki-tw.github.io/ytaoCrow.github.io/44/kafka-connect/overview/</guid>
+      <description>Kafka Connect is a tool for scalably and reliably streaming data between Apache Kafka and other systems. It makes it simple to quickly define connectors that move large collections of data into and out of Kafka. Kafka Connect can ingest entire databases or collect metrics from all your application servers into Kafka topics, making the data available for stream processing with low latency. An export job can deliver data from Kafka topics into secondary storage and query systems or into batch systems for offline analysis.</description>
+    </item>
+    <item>
+      <title>Overview</title>
+      <link>https://kouki-tw.github.io/ytaoCrow.github.io/45/kafka-connect/overview/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://kouki-tw.github.io/ytaoCrow.github.io/45/kafka-connect/overview/</guid>
+      <description>Kafka Connect is a tool for scalably and reliably streaming data between Apache Kafka and other systems. It makes it simple to quickly define connectors that move large collections of data into and out of Kafka. Kafka Connect can ingest entire databases or collect metrics from all your application servers into Kafka topics, making the data available for stream processing with low latency. An export job can deliver data from Kafka topics into secondary storage and query systems or into batch systems for offline analysis.</description>
+    </item>
+    <item>
+      <title>Security Overview</title>
+      <link>https://kouki-tw.github.io/ytaoCrow.github.io/44/security/security-overview/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://kouki-tw.github.io/ytaoCrow.github.io/44/security/security-overview/</guid>
+      <description>The following security measures are currently supported:&#xA;Authentication of connections to brokers from clients (producers and consumers), other brokers and tools, using either SSL or SASL. Kafka supports the following SASL mechanisms:&#xA;SASL/GSSAPI (Kerberos) - starting at version 0.9.0.0 SASL/PLAIN - starting at version 0.10.0.0 SASL/SCRAM-SHA-256 and SASL/SCRAM-SHA-512 - starting at version 0.10.2.0 SASL/OAUTHBEARER - starting at version 2.0 Encryption of data transferred between brokers and clients, between brokers, or between brokers and tools using SSL (Note that there is a performance degradation when SSL is enabled, the magnitude of which depends on the CPU type and the JVM implementation.</description>
+    </item>
+    <item>
+      <title>Security Overview</title>
+      <link>https://kouki-tw.github.io/ytaoCrow.github.io/45/security/security-overview/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://kouki-tw.github.io/ytaoCrow.github.io/45/security/security-overview/</guid>
+      <description>The following security measures are currently supported:&#xA;Authentication of connections to brokers from clients (producers and consumers), other brokers and tools, using either SSL or SASL. Kafka supports the following SASL mechanisms:&#xA;SASL/GSSAPI (Kerberos) - starting at version 0.9.0.0 SASL/PLAIN - starting at version 0.10.0.0 SASL/SCRAM-SHA-256 and SASL/SCRAM-SHA-512 - starting at version 0.10.2.0 SASL/OAUTHBEARER - starting at version 2.0 Encryption of data transferred between brokers and clients, between brokers, or between brokers and tools using SSL (Note that there is a performance degradation when SSL is enabled, the magnitude of which depends on the CPU type and the JVM implementation.</description>
+    </item>
+    <item>
+      <title>Writing a Streams Application</title>
+      <link>https://kouki-tw.github.io/ytaoCrow.github.io/44/streams/developer-guide/write-streams-app/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://kouki-tw.github.io/ytaoCrow.github.io/44/streams/developer-guide/write-streams-app/</guid>
+      <description>Any Java or Scala application that makes use of the Kafka Streams library is considered a Kafka Streams application. The computational logic of a Kafka Streams application is defined as a processor topology, which is a graph of stream processors (nodes) and streams (edges).&#xA;You can define the processor topology with the Kafka Streams APIs:&#xA;Kafka Streams DSL A high-level API that provides the most common data transformation operations such as map, filter, join, and aggregations out of the box.</description>
+    </item>
+    <item>
+      <title>Writing a Streams Application</title>
+      <link>https://kouki-tw.github.io/ytaoCrow.github.io/45/streams/developer-guide/write-streams-app/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://kouki-tw.github.io/ytaoCrow.github.io/45/streams/developer-guide/write-streams-app/</guid>
+      <description>Any Java or Scala application that makes use of the Kafka Streams library is considered a Kafka Streams application. The computational logic of a Kafka Streams application is defined as a processor topology, which is a graph of stream processors (nodes) and streams (edges).&#xA;You can define the processor topology with the Kafka Streams APIs:&#xA;Kafka Streams DSL A high-level API that provides the most common data transformation operations such as map, filter, join, and aggregations out of the box.</description>
+    </item>
+    <item>
+      <title>Configuring a Streams Application</title>
+      <link>https://kouki-tw.github.io/ytaoCrow.github.io/44/streams/developer-guide/config-streams/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://kouki-tw.github.io/ytaoCrow.github.io/44/streams/developer-guide/config-streams/</guid>
+      <description>Kafka and Kafka Streams configuration options must be configured before using Streams. You can configure Kafka Streams by specifying parameters in a java.util.Properties instance.&#xA;Create a java.util.Properties instance.&#xA;Set the parameters. For example:&#xA;import java.util.Properties;&#xD;import org.apache.kafka.streams.StreamsConfig;&#xD;Properties settings = new Properties();&#xD;// Set a few key parameters&#xD;settings.put(StreamsConfig.APPLICATION_ID_CONFIG, &amp;quot;my-first-streams-application&amp;quot;);&#xD;settings.put(StreamsConfig.BOOTSTRAP_SERVERS_CONFIG, &amp;quot;kafka-broker1:9092&amp;quot;);&#xD;// Any further settings&#xD;settings.put(... , ...);&#xD;Configuration parameter reference&#xD;This section contains the most common Streams configuration parameters.</description>
+    </item>
+    <item>
+      <title>Configuring a Streams Application</title>
+      <link>https://kouki-tw.github.io/ytaoCrow.github.io/45/streams/developer-guide/config-streams/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://kouki-tw.github.io/ytaoCrow.github.io/45/streams/developer-guide/config-streams/</guid>
+      <description>Kafka and Kafka Streams configuration options must be configured before using Streams. You can configure Kafka Streams by specifying parameters in a java.util.Properties instance.&#xA;Create a java.util.Properties instance.&#xA;Set the parameters. For example:&#xA;import java.util.Properties;&#xD;import org.apache.kafka.streams.StreamsConfig;&#xD;Properties settings = new Properties();&#xD;// Set a few key parameters&#xD;settings.put(StreamsConfig.APPLICATION_ID_CONFIG, &amp;quot;my-first-streams-application&amp;quot;);&#xD;settings.put(StreamsConfig.BOOTSTRAP_SERVERS_CONFIG, &amp;quot;kafka-broker1:9092&amp;quot;);&#xD;// Any further settings&#xD;settings.put(... , ...);&#xD;Configuration parameter reference&#xD;This section contains the most common Streams configuration parameters.</description>
+    </item>
+    <item>
+      <title>Datacenters</title>
+      <link>https://kouki-tw.github.io/ytaoCrow.github.io/44/operations/datacenters/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://kouki-tw.github.io/ytaoCrow.github.io/44/operations/datacenters/</guid>
+      <description>Some deployments will need to manage a data pipeline that spans multiple datacenters. Our recommended approach to this is to deploy a local Kafka cluster in each datacenter, with application instances in each datacenter interacting only with their local cluster and mirroring data between clusters (see the documentation on Geo-Replication for how to do this).&#xA;This deployment pattern allows datacenters to act as independent entities and allows us to manage and tune inter-datacenter replication centrally.</description>
+    </item>
+    <item>
+      <title>Datacenters</title>
+      <link>https://kouki-tw.github.io/ytaoCrow.github.io/45/operations/datacenters/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://kouki-tw.github.io/ytaoCrow.github.io/45/operations/datacenters/</guid>
+      <description>Some deployments will need to manage a data pipeline that spans multiple datacenters. Our recommended approach to this is to deploy a local Kafka cluster in each datacenter, with application instances in each datacenter interacting only with their local cluster and mirroring data between clusters (see the documentation on Geo-Replication for how to do this).&#xA;This deployment pattern allows datacenters to act as independent entities and allows us to manage and tune inter-datacenter replication centrally.</description>
+    </item>
+    <item>
+      <title>Listener Configuration</title>
+      <link>https://kouki-tw.github.io/ytaoCrow.github.io/44/security/listener-configuration/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://kouki-tw.github.io/ytaoCrow.github.io/44/security/listener-configuration/</guid>
+      <description>In order to secure a Kafka cluster, it is necessary to secure the channels that are used to communicate with the servers. Each server must define the set of listeners that are used to receive requests from clients as well as other servers. Each listener may be configured to authenticate clients using various mechanisms and to ensure traffic between the server and the client is encrypted. This section provides a primer for the configuration of listeners.</description>
+    </item>
+    <item>
+      <title>Listener Configuration</title>
+      <link>https://kouki-tw.github.io/ytaoCrow.github.io/45/security/listener-configuration/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://kouki-tw.github.io/ytaoCrow.github.io/45/security/listener-configuration/</guid>
+      <description>In order to secure a Kafka cluster, it is necessary to secure the channels that are used to communicate with the servers. Each server must define the set of listeners that are used to receive requests from clients as well as other servers. Each listener may be configured to authenticate clients using various mechanisms and to ensure traffic between the server and the client is encrypted. This section provides a primer for the configuration of listeners.</description>
+    </item>
+    <item>
+      <title>Messages</title>
+      <link>https://kouki-tw.github.io/ytaoCrow.github.io/44/implementation/messages/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://kouki-tw.github.io/ytaoCrow.github.io/44/implementation/messages/</guid>
+      <description>Messages consist of a variable-length header, a variable-length opaque key byte array and a variable-length opaque value byte array. The format of the header is described in the following section. Leaving the key and value opaque is the right decision: there is a great deal of progress being made on serialization libraries right now, and any particular choice is unlikely to be right for all uses. Needless to say a particular application using Kafka would likely mandate a particular serialization type as part of its usage.</description>
+    </item>
+    <item>
+      <title>Messages</title>
+      <link>https://kouki-tw.github.io/ytaoCrow.github.io/45/implementation/messages/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://kouki-tw.github.io/ytaoCrow.github.io/45/implementation/messages/</guid>
+      <description>Messages consist of a variable-length header, a variable-length opaque key byte array and a variable-length opaque value byte array. The format of the header is described in the following section. Leaving the key and value opaque is the right decision: there is a great deal of progress being made on serialization libraries right now, and any particular choice is unlikely to be right for all uses. Needless to say a particular application using Kafka would likely mandate a particular serialization type as part of its usage.</description>
+    </item>
+    <item>
+      <title>Protocol</title>
+      <link>https://kouki-tw.github.io/ytaoCrow.github.io/44/design/protocol/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://kouki-tw.github.io/ytaoCrow.github.io/44/design/protocol/</guid>
+      <description>Kafka protocol guide&#xD;This document covers the wire protocol implemented in Kafka. It is meant to give a readable guide to the protocol that covers the available requests, their binary format, and the proper way to make use of them to implement a client. This document assumes you understand the basic design and terminology described here&#xA;Preliminaries&#xD;Network&#xD;Kafka uses a binary protocol over TCP. The protocol defines all APIs as request response message pairs.</description>
+    </item>
+    <item>
+      <title>Protocol</title>
+      <link>https://kouki-tw.github.io/ytaoCrow.github.io/45/design/protocol/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://kouki-tw.github.io/ytaoCrow.github.io/45/design/protocol/</guid>
+      <description>Kafka protocol guide&#xD;This document covers the wire protocol implemented in Kafka. It is meant to give a readable guide to the protocol that covers the available requests, their binary format, and the proper way to make use of them to implement a client. This document assumes you understand the basic design and terminology described here&#xA;Preliminaries&#xD;Network&#xD;Kafka uses a binary protocol over TCP. The protocol defines all APIs as request response message pairs.</description>
+    </item>
+    <item>
+      <title>Quick Start</title>
+      <link>https://kouki-tw.github.io/ytaoCrow.github.io/44/streams/quickstart/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://kouki-tw.github.io/ytaoCrow.github.io/44/streams/quickstart/</guid>
+      <description>Run Kafka Streams Demo Application&#xD;This tutorial assumes you are starting fresh and have no existing Kafka data. However, if you have already started Kafka, feel free to skip the first two steps.&#xA;Kafka Streams is a client library for building mission-critical real-time applications and microservices, where the input and/or output data is stored in Kafka clusters. Kafka Streams combines the simplicity of writing and deploying standard Java and Scala applications on the client side with the benefits of Kafka&amp;rsquo;s server-side cluster technology to make these applications highly scalable, elastic, fault-tolerant, distributed, and much more.</description>
+    </item>
+    <item>
+      <title>Quick Start</title>
+      <link>https://kouki-tw.github.io/ytaoCrow.github.io/45/streams/quickstart/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://kouki-tw.github.io/ytaoCrow.github.io/45/streams/quickstart/</guid>
+      <description>Run Kafka Streams Demo Application&#xD;This tutorial assumes you are starting fresh and have no existing Kafka data. However, if you have already started Kafka, feel free to skip the first two steps.&#xA;Kafka Streams is a client library for building mission-critical real-time applications and microservices, where the input and/or output data is stored in Kafka clusters. Kafka Streams combines the simplicity of writing and deploying standard Java and Scala applications on the client side with the benefits of Kafka&amp;rsquo;s server-side cluster technology to make these applications highly scalable, elastic, fault-tolerant, distributed, and much more.</description>
+    </item>
+    <item>
+      <title>Topic Configs</title>
+      <link>https://kouki-tw.github.io/ytaoCrow.github.io/44/configuration/topic-configs/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://kouki-tw.github.io/ytaoCrow.github.io/44/configuration/topic-configs/</guid>
+      <description>Configurations pertinent to topics have both a server default as well an optional per-topic override. If no per-topic configuration is given the server default is used. The override can be set at topic creation time by giving one or more --config options. This example creates a topic named my-topic with a custom max message size and flush rate:&#xA;$ bin/kafka-topics.sh --bootstrap-server localhost:9092 --create --topic my-topic --partitions 1 \ --replication-factor 1 --config max.</description>
+    </item>
+    <item>
+      <title>Topic Configs</title>
+      <link>https://kouki-tw.github.io/ytaoCrow.github.io/45/configuration/topic-configs/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://kouki-tw.github.io/ytaoCrow.github.io/45/configuration/topic-configs/</guid>
+      <description>Configurations pertinent to topics have both a server default as well an optional per-topic override. If no per-topic configuration is given the server default is used. The override can be set at topic creation time by giving one or more --config options. This example creates a topic named my-topic with a custom max message size and flush rate:&#xA;$ bin/kafka-topics.sh --bootstrap-server localhost:9092 --create --topic my-topic --partitions 1 \ --replication-factor 1 --config max.</description>
+    </item>
+    <item>
+      <title>Use Cases</title>
+      <link>https://kouki-tw.github.io/ytaoCrow.github.io/44/getting-started/uses/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://kouki-tw.github.io/ytaoCrow.github.io/44/getting-started/uses/</guid>
+      <description>Here is a description of a few of the popular use cases for Apache Kafka®. For an overview of a number of these areas in action, see this blog post.&#xA;Messaging&#xD;Kafka works well as a replacement for a more traditional message broker. Message brokers are used for a variety of reasons (to decouple processing from data producers, to buffer unprocessed messages, etc). In comparison to most messaging systems Kafka has better throughput, built-in partitioning, replication, and fault-tolerance which makes it a good solution for large scale message processing applications.</description>
+    </item>
+    <item>
+      <title>Use Cases</title>
+      <link>https://kouki-tw.github.io/ytaoCrow.github.io/45/getting-started/uses/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://kouki-tw.github.io/ytaoCrow.github.io/45/getting-started/uses/</guid>
+      <description>Here is a description of a few of the popular use cases for Apache Kafka®. For an overview of a number of these areas in action, see this blog post.&#xA;Messaging&#xD;Kafka works well as a replacement for a more traditional message broker. Message brokers are used for a variety of reasons (to decouple processing from data producers, to buffer unprocessed messages, etc). In comparison to most messaging systems Kafka has better throughput, built-in partitioning, replication, and fault-tolerance which makes it a good solution for large scale message processing applications.</description>
+    </item>
+    <item>
+      <title>User Guide</title>
+      <link>https://kouki-tw.github.io/ytaoCrow.github.io/44/kafka-connect/user-guide/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://kouki-tw.github.io/ytaoCrow.github.io/44/kafka-connect/user-guide/</guid>
+      <description>The quickstart provides a brief example of how to run a standalone version of Kafka Connect. This section describes how to configure, run, and manage Kafka Connect in more detail.&#xA;Running Kafka Connect&#xD;Kafka Connect currently supports two modes of execution: standalone (single process) and distributed.&#xA;In standalone mode all work is performed in a single process. This configuration is simpler to setup and get started with and may be useful in situations where only one worker makes sense (e.</description>
+    </item>
+    <item>
+      <title>User Guide</title>
+      <link>https://kouki-tw.github.io/ytaoCrow.github.io/45/kafka-connect/user-guide/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://kouki-tw.github.io/ytaoCrow.github.io/45/kafka-connect/user-guide/</guid>
+      <description>The quickstart provides a brief example of how to run a standalone version of Kafka Connect. This section describes how to configure, run, and manage Kafka Connect in more detail.&#xA;Running Kafka Connect&#xD;Kafka Connect currently supports two modes of execution: standalone (single process) and distributed.&#xA;In standalone mode all work is performed in a single process. This configuration is simpler to setup and get started with and may be useful in situations where only one worker makes sense (e.</description>
+    </item>
+    <item>
+      <title>Connector Development Guide</title>
+      <link>https://kouki-tw.github.io/ytaoCrow.github.io/44/kafka-connect/connector-development-guide/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://kouki-tw.github.io/ytaoCrow.github.io/44/kafka-connect/connector-development-guide/</guid>
+      <description>This guide describes how developers can write new connectors for Kafka Connect to move data between Kafka and other systems. It briefly reviews a few key concepts and then describes how to create a simple connector.&#xA;Core Concepts and APIs&#xD;Connectors and Tasks&#xD;To copy data between Kafka and another system, users create a Connector for the system they want to pull data from or push data to. Connectors come in two flavors: SourceConnectors import data from another system (e.</description>
+    </item>
+    <item>
+      <title>Connector Development Guide</title>
+      <link>https://kouki-tw.github.io/ytaoCrow.github.io/45/kafka-connect/connector-development-guide/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://kouki-tw.github.io/ytaoCrow.github.io/45/kafka-connect/connector-development-guide/</guid>
+      <description>This guide describes how developers can write new connectors for Kafka Connect to move data between Kafka and other systems. It briefly reviews a few key concepts and then describes how to create a simple connector.&#xA;Core Concepts and APIs&#xD;Connectors and Tasks&#xD;To copy data between Kafka and another system, users create a Connector for the system they want to pull data from or push data to. Connectors come in two flavors: SourceConnectors import data from another system (e.</description>
+    </item>
+    <item>
+      <title>Encryption and Authentication using SSL</title>
+      <link>https://kouki-tw.github.io/ytaoCrow.github.io/44/security/encryption-and-authentication-using-ssl/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://kouki-tw.github.io/ytaoCrow.github.io/44/security/encryption-and-authentication-using-ssl/</guid>
+      <description>Apache Kafka allows clients to use SSL for encryption of traffic as well as authentication. By default, SSL is disabled but can be turned on if needed. The following paragraphs explain in detail how to set up your own PKI infrastructure, use it to create certificates and configure Kafka to use these.&#xA;Generate SSL key and certificate for each Kafka broker&#xD;The first step of deploying one or more brokers with SSL support is to generate a public/private keypair for every server.</description>
+    </item>
+    <item>
+      <title>Encryption and Authentication using SSL</title>
+      <link>https://kouki-tw.github.io/ytaoCrow.github.io/45/security/encryption-and-authentication-using-ssl/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://kouki-tw.github.io/ytaoCrow.github.io/45/security/encryption-and-authentication-using-ssl/</guid>
+      <description>Apache Kafka allows clients to use SSL for encryption of traffic as well as authentication. By default, SSL is disabled but can be turned on if needed. The following paragraphs explain in detail how to set up your own PKI infrastructure, use it to create certificates and configure Kafka to use these.&#xA;Generate SSL key and certificate for each Kafka broker&#xD;The first step of deploying one or more brokers with SSL support is to generate a public/private keypair for every server.</description>
+    </item>
+    <item>
+      <title>Geo-Replication (Cross-Cluster Data Mirroring)</title>
+      <link>https://kouki-tw.github.io/ytaoCrow.github.io/44/operations/geo-replication-cross-cluster-data-mirroring/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://kouki-tw.github.io/ytaoCrow.github.io/44/operations/geo-replication-cross-cluster-data-mirroring/</guid>
+      <description>Geo-Replication Overview&#xD;Kafka administrators can define data flows that cross the boundaries of individual Kafka clusters, data centers, or geo-regions. Such event streaming setups are often needed for organizational, technical, or legal requirements. Common scenarios include:&#xA;Geo-replication Disaster recovery Feeding edge clusters into a central, aggregate cluster Physical isolation of clusters (such as production vs. testing) Cloud migration or hybrid cloud deployments Legal and compliance requirements Administrators can set up such inter-cluster data flows with Kafka&amp;rsquo;s MirrorMaker (version 2), a tool to replicate data between different Kafka environments in a streaming manner.</description>
+    </item>
+    <item>
+      <title>Geo-Replication (Cross-Cluster Data Mirroring)</title>
+      <link>https://kouki-tw.github.io/ytaoCrow.github.io/45/operations/geo-replication-cross-cluster-data-mirroring/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://kouki-tw.github.io/ytaoCrow.github.io/45/operations/geo-replication-cross-cluster-data-mirroring/</guid>
+      <description>Geo-Replication Overview&#xD;Kafka administrators can define data flows that cross the boundaries of individual Kafka clusters, data centers, or geo-regions. Such event streaming setups are often needed for organizational, technical, or legal requirements. Common scenarios include:&#xA;Geo-replication Disaster recovery Feeding edge clusters into a central, aggregate cluster Physical isolation of clusters (such as production vs. testing) Cloud migration or hybrid cloud deployments Legal and compliance requirements Administrators can set up such inter-cluster data flows with Kafka&amp;rsquo;s MirrorMaker (version 2), a tool to replicate data between different Kafka environments in a streaming manner.</description>
+    </item>
+    <item>
+      <title>Group Configs</title>
+      <link>https://kouki-tw.github.io/ytaoCrow.github.io/44/configuration/group-configs/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://kouki-tw.github.io/ytaoCrow.github.io/44/configuration/group-configs/</guid>
+      <description>Below is the group configuration: consumer.assignment.interval.ms&#xD;The interval between assignment updates for a consumer group.&#xA;Type:int&#xD;Default:1000 (1 second)&#xD;Valid Values:[0,...]&#xD;Importance:medium&#xD;consumer.heartbeat.interval.ms&#xD;The heartbeat interval given to the members of a consumer group.&#xA;Type:int&#xD;Default:5000 (5 seconds)&#xD;Valid Values:[1,...]&#xD;Importance:medium&#xD;consumer.session.timeout.ms&#xD;The timeout to detect client failures when using the consumer group protocol.&#xA;Type:int&#xD;Default:45000 (45 seconds)&#xD;Valid Values:[1,...]&#xD;Importance:medium&#xD;errors.deadletterqueue.copy.record.enable&#xD;When writing onto the dead-letter queue topic, whether to copy the original record onto the DLQ topic, or just write a record containing the context information headers.</description>
+    </item>
+    <item>
+      <title>Group Configs</title>
+      <link>https://kouki-tw.github.io/ytaoCrow.github.io/45/configuration/group-configs/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://kouki-tw.github.io/ytaoCrow.github.io/45/configuration/group-configs/</guid>
+      <description>Configure the same ranges and defaults for group settings on all brokers and controllers, including dedicated controllers. The active controller validates group overrides against its own limits. The broker acting as the group coordinator applies its local limits.&#xA;For example, the controller may accept a consumer.session.timeout.ms override of 45000 even if the coordinator&amp;rsquo;s group.consumer.max.session.timeout.ms is 30000. The coordinator caps the timeout at 30000 ms and logs a warning, while kafka-configs.</description>
+    </item>
+    <item>
+      <title>Message Format</title>
+      <link>https://kouki-tw.github.io/ytaoCrow.github.io/44/implementation/message-format/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://kouki-tw.github.io/ytaoCrow.github.io/44/implementation/message-format/</guid>
+      <description>Messages (aka Records) are always written in batches. The technical term for a batch of messages is a record batch, and a record batch contains one or more records. In the degenerate case, we could have a record batch containing a single record. Record batches and records have their own headers. The format of each is described below.&#xA;Record Batch&#xD;The following is the on-disk format of a RecordBatch.</description>
+    </item>
+    <item>
+      <title>Message Format</title>
+      <link>https://kouki-tw.github.io/ytaoCrow.github.io/45/implementation/message-format/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://kouki-tw.github.io/ytaoCrow.github.io/45/implementation/message-format/</guid>
+      <description>Messages (aka Records) are always written in batches. The technical term for a batch of messages is a record batch, and a record batch contains one or more records. In the degenerate case, we could have a record batch containing a single record. Record batches and records have their own headers. The format of each is described below.&#xA;Record Batch&#xD;The following is the on-disk format of a RecordBatch.</description>
+    </item>
+    <item>
+      <title>Quick Start</title>
+      <link>https://kouki-tw.github.io/ytaoCrow.github.io/44/getting-started/quickstart/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://kouki-tw.github.io/ytaoCrow.github.io/44/getting-started/quickstart/</guid>
+      <description>Step 1: Get Kafka&#xD;Download the latest Kafka release and extract it:&#xA;tar -xzf kafka_2.13-4.4.0.tgz cd kafka_2.13-4.4.0 Step 2: Start the Kafka environment&#xD;NOTE: Your local environment must have Java 17+ installed.&#xA;Kafka can be run using local scripts and downloaded files or the docker image.&#xA;Using downloaded files&#xD;Generate a Cluster UUID&#xA;KAFKA_CLUSTER_ID=&amp;#34;$(bin/kafka-storage.sh random-uuid)&amp;#34; Format Log Directories&#xA;bin/kafka-storage.sh format --standalone -t $KAFKA_CLUSTER_ID -c config/server.properties Start the Kafka Server</description>
+    </item>
+    <item>
+      <title>Quick Start</title>
+      <link>https://kouki-tw.github.io/ytaoCrow.github.io/45/getting-started/quickstart/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://kouki-tw.github.io/ytaoCrow.github.io/45/getting-started/quickstart/</guid>
+      <description>Step 1: Get Kafka&#xD;Download the latest Kafka release and extract it:&#xA;tar -xzf kafka_2.13-4.4.0.tgz cd kafka_2.13-4.4.0 Step 2: Start the Kafka environment&#xD;NOTE: Your local environment must have Java 17+ installed.&#xA;Kafka can be run using local scripts and downloaded files or the docker image.&#xA;Using downloaded files&#xD;Generate a Cluster UUID&#xA;KAFKA_CLUSTER_ID=&amp;#34;$(bin/kafka-storage.sh random-uuid)&amp;#34; Format Log Directories&#xA;bin/kafka-storage.sh format --standalone -t $KAFKA_CLUSTER_ID -c config/server.properties Start the Kafka Server</description>
+    </item>
+    <item>
+      <title>Streams DSL</title>
+      <link>https://kouki-tw.github.io/ytaoCrow.github.io/44/streams/developer-guide/dsl-api/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://kouki-tw.github.io/ytaoCrow.github.io/44/streams/developer-guide/dsl-api/</guid>
+      <description>The Kafka Streams DSL (Domain Specific Language) is built on top of the Streams Processor API. It is recommended for most users, especially beginners. Most data processing operations can be expressed in just a few lines of DSL code.&#xA;* Aggregating&#xD;* Joining&#xD;* Join co-partitioning requirements&#xD;* KStream-KStream Join&#xD;* KTable-KTable Equi-Join&#xD;* KTable-KTable Foreign-Key Join&#xD;* KStream-KTable Join&#xD;* KStream-GlobalKTable Join&#xD;* Windowing&#xD;* Hopping time windows&#xD;* Tumbling time windows&#xD;* Sliding time windows&#xD;* Session Windows&#xD;* Window Final Results&#xD;* Applying processors (Processor API integration)&#xD;* Transformers removal and migration to processors&#xD;Naming Operators in a Streams DSL application Controlling KTable update rate Using timestamp-based semantics for table processors Writing streams back to Kafka Testing a Streams application Kafka Streams DSL for Scala Sample Usage Implicit Serdes User-Defined Serdes Overview&#xD;In comparison to the Processor API, only the DSL supports:</description>
+    </item>
+    <item>
+      <title>Streams DSL</title>
+      <link>https://kouki-tw.github.io/ytaoCrow.github.io/45/streams/developer-guide/dsl-api/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://kouki-tw.github.io/ytaoCrow.github.io/45/streams/developer-guide/dsl-api/</guid>
+      <description>The Kafka Streams DSL (Domain Specific Language) is built on top of the Streams Processor API. It is recommended for most users, especially beginners. Most data processing operations can be expressed in just a few lines of DSL code.&#xA;* Aggregating&#xD;* Joining&#xD;* Join co-partitioning requirements&#xD;* KStream-KStream Join&#xD;* KTable-KTable Equi-Join&#xD;* KTable-KTable Foreign-Key Join&#xD;* KStream-KTable Join&#xD;* KStream-GlobalKTable Join&#xD;* Windowing&#xD;* Hopping time windows&#xD;* Tumbling time windows&#xD;* Sliding time windows&#xD;* Session Windows&#xD;* Window Final Results&#xD;* Applying processors (Processor API integration)&#xD;* Transformers removal and migration to processors&#xD;Naming Operators in a Streams DSL application Controlling KTable update rate Using timestamp-based semantics for table processors Writing streams back to Kafka Testing a Streams application Kafka Streams DSL for Scala Sample Usage Implicit Serdes User-Defined Serdes Overview&#xD;In comparison to the Processor API, only the DSL supports:</description>
+    </item>
+    <item>
+      <title>Write a streams app</title>
+      <link>https://kouki-tw.github.io/ytaoCrow.github.io/44/streams/tutorial/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://kouki-tw.github.io/ytaoCrow.github.io/44/streams/tutorial/</guid>
+      <description>Tutorial: Write a Kafka Streams Application&#xD;In this guide we will start from scratch on setting up your own project to write a stream processing application using Kafka Streams. It is highly recommended to read the quickstart first on how to run a Streams application written in Kafka Streams if you have not done so.&#xA;Setting up a Maven Project&#xD;We are going to use a Kafka Streams Maven Archetype for creating a Streams project structure with the following commands:</description>
+    </item>
+    <item>
+      <title>Write a streams app</title>
+      <link>https://kouki-tw.github.io/ytaoCrow.github.io/45/streams/tutorial/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://kouki-tw.github.io/ytaoCrow.github.io/45/streams/tutorial/</guid>
+      <description>Tutorial: Write a Kafka Streams Application&#xD;In this guide we will start from scratch on setting up your own project to write a stream processing application using Kafka Streams. It is highly recommended to read the quickstart first on how to run a Streams application written in Kafka Streams if you have not done so.&#xA;Setting up a Maven Project&#xD;We are going to use a Kafka Streams Maven Archetype for creating a Streams project structure with the following commands:</description>
+    </item>
+    <item>
+      <title>Administration</title>
+      <link>https://kouki-tw.github.io/ytaoCrow.github.io/44/kafka-connect/administration/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://kouki-tw.github.io/ytaoCrow.github.io/44/kafka-connect/administration/</guid>
+      <description>Kafka Connect&amp;rsquo;s REST layer provides a set of APIs to enable administration of the cluster. This includes APIs to view the configuration of connectors and the status of their tasks, as well as to alter their current behavior (e.g. changing configuration and restarting tasks).&#xA;When a connector is first submitted to the cluster, a rebalance is triggered between the Connect workers in order to distribute the load that consists of the tasks of the new connector.</description>
+    </item>
+    <item>
+      <title>Administration</title>
+      <link>https://kouki-tw.github.io/ytaoCrow.github.io/45/kafka-connect/administration/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://kouki-tw.github.io/ytaoCrow.github.io/45/kafka-connect/administration/</guid>
+      <description>Kafka Connect&amp;rsquo;s REST layer provides a set of APIs to enable administration of the cluster. This includes APIs to view the configuration of connectors and the status of their tasks, as well as to alter their current behavior (e.g. changing configuration and restarting tasks).&#xA;When a connector is first submitted to the cluster, a rebalance is triggered between the Connect workers in order to distribute the load that consists of the tasks of the new connector.</description>
+    </item>
+    <item>
+      <title>Authentication using SASL</title>
+      <link>https://kouki-tw.github.io/ytaoCrow.github.io/44/security/authentication-using-sasl/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://kouki-tw.github.io/ytaoCrow.github.io/44/security/authentication-using-sasl/</guid>
+      <description>JAAS configuration&#xD;Kafka uses the Java Authentication and Authorization Service (JAAS) for SASL configuration.&#xA;JAAS configuration for Kafka brokers&#xD;KafkaServer is the section name in the JAAS file used by each KafkaServer/Broker. This section provides SASL configuration options for the broker including any SASL client connections made by the broker for inter-broker communication. If multiple listeners are configured to use SASL, the section name may be prefixed with the listener name in lower-case followed by a period, e.</description>
+    </item>
+    <item>
+      <title>Authentication using SASL</title>
+      <link>https://kouki-tw.github.io/ytaoCrow.github.io/45/security/authentication-using-sasl/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://kouki-tw.github.io/ytaoCrow.github.io/45/security/authentication-using-sasl/</guid>
+      <description>JAAS configuration&#xD;Kafka uses the Java Authentication and Authorization Service (JAAS) for SASL configuration.&#xA;JAAS configuration for Kafka brokers&#xD;KafkaServer is the section name in the JAAS file used by each KafkaServer/Broker. This section provides SASL configuration options for the broker including any SASL client connections made by the broker for inter-broker communication. If multiple listeners are configured to use SASL, the section name may be prefixed with the listener name in lower-case followed by a period, e.</description>
+    </item>
+    <item>
+      <title>Core Concepts</title>
+      <link>https://kouki-tw.github.io/ytaoCrow.github.io/44/streams/core-concepts/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://kouki-tw.github.io/ytaoCrow.github.io/44/streams/core-concepts/</guid>
+      <description>Kafka Streams is a client library for processing and analyzing data stored in Kafka. It builds upon important stream processing concepts such as properly distinguishing between event time and processing time, windowing support, and simple yet efficient management and real-time querying of application state.&#xA;Kafka Streams has a low barrier to entry : You can quickly write and run a small-scale proof-of-concept on a single machine; and you only need to run additional instances of your application on multiple machines to scale up to high-volume production workloads.</description>
+    </item>
+    <item>
+      <title>Core Concepts</title>
+      <link>https://kouki-tw.github.io/ytaoCrow.github.io/45/streams/core-concepts/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://kouki-tw.github.io/ytaoCrow.github.io/45/streams/core-concepts/</guid>
+      <description>Kafka Streams is a client library for processing and analyzing data stored in Kafka. It builds upon important stream processing concepts such as properly distinguishing between event time and processing time, windowing support, and simple yet efficient management and real-time querying of application state.&#xA;Kafka Streams has a low barrier to entry : You can quickly write and run a small-scale proof-of-concept on a single machine; and you only need to run additional instances of your application on multiple machines to scale up to high-volume production workloads.</description>
+    </item>
+    <item>
+      <title>Ecosystem</title>
+      <link>https://kouki-tw.github.io/ytaoCrow.github.io/44/getting-started/ecosystem/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://kouki-tw.github.io/ytaoCrow.github.io/44/getting-started/ecosystem/</guid>
+      <description>There are a plethora of tools that integrate with Kafka outside the main distribution. The ecosystem page lists many of these, including stream processing systems, Hadoop integration, monitoring, and deployment tools.</description>
+    </item>
+    <item>
+      <title>Ecosystem</title>
+      <link>https://kouki-tw.github.io/ytaoCrow.github.io/45/getting-started/ecosystem/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://kouki-tw.github.io/ytaoCrow.github.io/45/getting-started/ecosystem/</guid>
+      <description>There are a plethora of tools that integrate with Kafka outside the main distribution. The ecosystem page lists many of these, including stream processing systems, Hadoop integration, monitoring, and deployment tools.</description>
+    </item>
+    <item>
+      <title>Log</title>
+      <link>https://kouki-tw.github.io/ytaoCrow.github.io/44/implementation/log/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://kouki-tw.github.io/ytaoCrow.github.io/44/implementation/log/</guid>
+      <description>A log for a topic named &amp;ldquo;my-topic&amp;rdquo; with two partitions consists of two directories (namely my-topic-0 and my-topic-1) populated with data files containing the messages for that topic. The format of the log files is a sequence of &amp;ldquo;log entries&amp;rdquo;; each log entry is a 4 byte integer N storing the message length which is followed by the N message bytes. Each message is uniquely identified by a 64-bit integer offset giving the byte position of the start of this message in the stream of all messages ever sent to that topic on that partition.</description>
+    </item>
+    <item>
+      <title>Log</title>
+      <link>https://kouki-tw.github.io/ytaoCrow.github.io/45/implementation/log/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://kouki-tw.github.io/ytaoCrow.github.io/45/implementation/log/</guid>
+      <description>A log for a topic named &amp;ldquo;my-topic&amp;rdquo; with two partitions consists of two directories (namely my-topic-0 and my-topic-1) populated with data files containing the messages for that topic. The format of the log files is a sequence of &amp;ldquo;log entries&amp;rdquo;; each log entry is a 4 byte integer N storing the message length which is followed by the N message bytes. Each message is uniquely identified by a 64-bit integer offset giving the byte position of the start of this message in the stream of all messages ever sent to that topic on that partition.</description>
+    </item>
+    <item>
+      <title>Multi-Tenancy</title>
+      <link>https://kouki-tw.github.io/ytaoCrow.github.io/44/operations/multi-tenancy/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://kouki-tw.github.io/ytaoCrow.github.io/44/operations/multi-tenancy/</guid>
+      <description>Multi-Tenancy Overview&#xD;As a highly scalable event streaming platform, Kafka is used by many users as their central nervous system, connecting in real-time a wide range of different systems and applications from various teams and lines of businesses. Such multi-tenant cluster environments command proper control and management to ensure the peaceful coexistence of these different needs. This section highlights features and best practices to set up such shared environments, which should help you operate clusters that meet SLAs/OLAs and that minimize potential collateral damage caused by &amp;ldquo;noisy neighbors&amp;rdquo;.</description>
+    </item>
+    <item>
+      <title>Multi-Tenancy</title>
+      <link>https://kouki-tw.github.io/ytaoCrow.github.io/45/operations/multi-tenancy/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://kouki-tw.github.io/ytaoCrow.github.io/45/operations/multi-tenancy/</guid>
+      <description>Multi-Tenancy Overview&#xD;As a highly scalable event streaming platform, Kafka is used by many users as their central nervous system, connecting in real-time a wide range of different systems and applications from various teams and lines of businesses. Such multi-tenant cluster environments command proper control and management to ensure the peaceful coexistence of these different needs. This section highlights features and best practices to set up such shared environments, which should help you operate clusters that meet SLAs/OLAs and that minimize potential collateral damage caused by &amp;ldquo;noisy neighbors&amp;rdquo;.</description>
+    </item>
+    <item>
+      <title>Processor API</title>
+      <link>https://kouki-tw.github.io/ytaoCrow.github.io/44/streams/developer-guide/processor-api/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://kouki-tw.github.io/ytaoCrow.github.io/44/streams/developer-guide/processor-api/</guid>
+      <description>The Processor API allows developers to define and connect custom processors and to interact with state stores. With the Processor API, you can define arbitrary stream processors that process one received record at a time, and connect these processors with their associated state stores to compose the processor topology that represents a customized processing logic.&#xA;Overview&#xD;The Processor API can be used to implement both stateless as well as stateful operations, where the latter is achieved through the use of state stores.</description>
+    </item>
+    <item>
+      <title>Processor API</title>
+      <link>https://kouki-tw.github.io/ytaoCrow.github.io/45/streams/developer-guide/processor-api/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://kouki-tw.github.io/ytaoCrow.github.io/45/streams/developer-guide/processor-api/</guid>
+      <description>The Processor API allows developers to define and connect custom processors and to interact with state stores. With the Processor API, you can define arbitrary stream processors that process one received record at a time, and connect these processors with their associated state stores to compose the processor topology that represents a customized processing logic.&#xA;Overview&#xD;The Processor API can be used to implement both stateless as well as stateful operations, where the latter is achieved through the use of state stores.</description>
+    </item>
+    <item>
+      <title>Producer Configs</title>
+      <link>https://kouki-tw.github.io/ytaoCrow.github.io/44/configuration/producer-configs/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://kouki-tw.github.io/ytaoCrow.github.io/44/configuration/producer-configs/</guid>
+      <description>Below is the producer configuration: bootstrap.servers&#xD;A list of host/port pairs used to establish the initial connection to the Kafka cluster. Clients use this list to bootstrap and discover the full set of Kafka brokers. While the order of servers in the list does not matter, we recommend including more than one server to ensure resilience if any servers are down. This list does not need to contain the entire set of brokers, as Kafka clients automatically manage and update connections to the cluster efficiently.</description>
+    </item>
+    <item>
+      <title>Producer Configs</title>
+      <link>https://kouki-tw.github.io/ytaoCrow.github.io/45/configuration/producer-configs/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://kouki-tw.github.io/ytaoCrow.github.io/45/configuration/producer-configs/</guid>
+      <description>Below is the producer configuration: bootstrap.servers&#xD;A list of host/port pairs used to establish the initial connection to the Kafka cluster. Clients use this list to bootstrap and discover the full set of Kafka brokers. While the order of servers in the list does not matter, we recommend including more than one server to ensure resilience if any servers are down. This list does not need to contain the entire set of brokers, as Kafka clients automatically manage and update connections to the cluster efficiently.</description>
+    </item>
+    <item>
+      <title>Architecture</title>
+      <link>https://kouki-tw.github.io/ytaoCrow.github.io/44/streams/architecture/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://kouki-tw.github.io/ytaoCrow.github.io/44/streams/architecture/</guid>
+      <description>Kafka Streams simplifies application development by building on the Kafka producer and consumer libraries and leveraging the native capabilities of Kafka to offer data parallelism, distributed coordination, fault tolerance, and operational simplicity. In this section, we describe how Kafka Streams works underneath the covers.&#xA;The picture below shows the anatomy of an application that uses the Kafka Streams library. Let&amp;rsquo;s walk through some details.&#xA;Stream Partitions and Tasks&#xD;The messaging layer of Kafka partitions data for storing and transporting it.</description>
+    </item>
+    <item>
+      <title>Architecture</title>
+      <link>https://kouki-tw.github.io/ytaoCrow.github.io/45/streams/architecture/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://kouki-tw.github.io/ytaoCrow.github.io/45/streams/architecture/</guid>
+      <description>Kafka Streams simplifies application development by building on the Kafka producer and consumer libraries and leveraging the native capabilities of Kafka to offer data parallelism, distributed coordination, fault tolerance, and operational simplicity. In this section, we describe how Kafka Streams works underneath the covers.&#xA;The picture below shows the anatomy of an application that uses the Kafka Streams library. Let&amp;rsquo;s walk through some details.&#xA;Stream Partitions and Tasks&#xD;The messaging layer of Kafka partitions data for storing and transporting it.</description>
+    </item>
+    <item>
+      <title>Authorization and ACLs</title>
+      <link>https://kouki-tw.github.io/ytaoCrow.github.io/44/security/authorization-and-acls/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://kouki-tw.github.io/ytaoCrow.github.io/44/security/authorization-and-acls/</guid>
+      <description>Kafka ships with a pluggable authorization framework, which is configured with the authorizer.class.name property in the server configuration. Configured implementations must extend org.apache.kafka.server.authorizer.Authorizer. Kafka provides a default implementation which store ACLs in the cluster metadata (KRaft metadata log). For KRaft clusters, use the following configuration on all nodes (brokers, controllers, or combined broker/controller nodes):&#xA;authorizer.class.name=org.apache.kafka.metadata.authorizer.StandardAuthorizer Kafka ACLs are defined in the general format of &amp;ldquo;Principal {P} is [Allowed|Denied] Operation {O} From Host {H} on any Resource {R} matching ResourcePattern {RP}&amp;rdquo;.</description>
+    </item>
+    <item>
+      <title>Authorization and ACLs</title>
+      <link>https://kouki-tw.github.io/ytaoCrow.github.io/45/security/authorization-and-acls/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://kouki-tw.github.io/ytaoCrow.github.io/45/security/authorization-and-acls/</guid>
+      <description>Kafka ships with a pluggable authorization framework, which is configured with the authorizer.class.name property in the server configuration. Configured implementations must extend org.apache.kafka.server.authorizer.Authorizer. Kafka provides a default implementation which store ACLs in the cluster metadata (KRaft metadata log). For KRaft clusters, use the following configuration on all nodes (brokers, controllers, or combined broker/controller nodes):&#xA;authorizer.class.name=org.apache.kafka.metadata.authorizer.StandardAuthorizer Kafka ACLs are defined in the general format of &amp;ldquo;Principal {P} is [Allowed|Denied] Operation {O} From Host {H} on any Resource {R} matching ResourcePattern {RP}&amp;rdquo;.</description>
+    </item>
+    <item>
+      <title>Consumer and Share Consumer Configs</title>
+      <link>https://kouki-tw.github.io/ytaoCrow.github.io/44/configuration/consumer-configs/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://kouki-tw.github.io/ytaoCrow.github.io/44/configuration/consumer-configs/</guid>
+      <description>Below is the consumer and share consumer configuration: bootstrap.servers&#xD;A list of host/port pairs used to establish the initial connection to the Kafka cluster. Clients use this list to bootstrap and discover the full set of Kafka brokers. While the order of servers in the list does not matter, we recommend including more than one server to ensure resilience if any servers are down. This list does not need to contain the entire set of brokers, as Kafka clients automatically manage and update connections to the cluster efficiently.</description>
+    </item>
+    <item>
+      <title>Consumer and Share Consumer Configs</title>
+      <link>https://kouki-tw.github.io/ytaoCrow.github.io/45/configuration/consumer-configs/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://kouki-tw.github.io/ytaoCrow.github.io/45/configuration/consumer-configs/</guid>
+      <description>Below is the consumer and share consumer configuration: bootstrap.servers&#xD;A list of host/port pairs used to establish the initial connection to the Kafka cluster. Clients use this list to bootstrap and discover the full set of Kafka brokers. While the order of servers in the list does not matter, we recommend including more than one server to ensure resilience if any servers are down. This list does not need to contain the entire set of brokers, as Kafka clients automatically manage and update connections to the cluster efficiently.</description>
+    </item>
+    <item>
+      <title>Distribution</title>
+      <link>https://kouki-tw.github.io/ytaoCrow.github.io/44/implementation/distribution/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://kouki-tw.github.io/ytaoCrow.github.io/44/implementation/distribution/</guid>
+      <description>Consumer Offset Tracking&#xD;Kafka consumer tracks the maximum offset it has consumed in each partition and has the capability to commit offsets so that it can resume from those offsets in the event of a restart. Kafka provides the option to store all the offsets for a given consumer group in a designated broker (for that group) called the group coordinator. i.e., any consumer instance in that consumer group should send its offset commits and fetches to that group coordinator (broker).</description>
+    </item>
+    <item>
+      <title>Distribution</title>
+      <link>https://kouki-tw.github.io/ytaoCrow.github.io/45/implementation/distribution/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://kouki-tw.github.io/ytaoCrow.github.io/45/implementation/distribution/</guid>
+      <description>Consumer Offset Tracking&#xD;Kafka consumer tracks the maximum offset it has consumed in each partition and has the capability to commit offsets so that it can resume from those offsets in the event of a restart. Kafka provides the option to store all the offsets for a given consumer group in a designated broker (for that group) called the group coordinator. i.e., any consumer instance in that consumer group should send its offset commits and fetches to that group coordinator (broker).</description>
+    </item>
+    <item>
+      <title>Java Version</title>
+      <link>https://kouki-tw.github.io/ytaoCrow.github.io/44/operations/java-version/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://kouki-tw.github.io/ytaoCrow.github.io/44/operations/java-version/</guid>
+      <description>Java 17, Java 21, and Java 25 are fully supported while Java 11 is supported for a subset of modules (clients, streams and related). Support for versions newer than the most recent LTS version are best-effort and the project typically only tests with the most recent non LTS version.&#xA;We generally recommend running Apache Kafka with the most recent LTS release (Java 25 at the time of writing) for performance, efficiency and support reasons.</description>
+    </item>
+    <item>
+      <title>Java Version</title>
+      <link>https://kouki-tw.github.io/ytaoCrow.github.io/45/operations/java-version/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://kouki-tw.github.io/ytaoCrow.github.io/45/operations/java-version/</guid>
+      <description>Java 17, Java 21, and Java 25 are fully supported while Java 11 is supported for a subset of modules (clients, streams and related). Support for versions newer than the most recent LTS version are best-effort and the project typically only tests with the most recent non LTS version.&#xA;We generally recommend running Apache Kafka with the most recent LTS release (Java 25 at the time of writing) for performance, efficiency and support reasons.</description>
+    </item>
+    <item>
+      <title>Naming Operators in a Streams DSL application</title>
+      <link>https://kouki-tw.github.io/ytaoCrow.github.io/44/streams/developer-guide/dsl-topology-naming/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://kouki-tw.github.io/ytaoCrow.github.io/44/streams/developer-guide/dsl-topology-naming/</guid>
+      <description>Developer Guide for Kafka Streams&#xD;Naming Operators in a Kafka Streams DSL Application&#xD;You now can give names to processors when using the Kafka Streams DSL. In the PAPI there are Processors and State Stores and you are required to explicitly name each one.&#xA;At the DSL layer, there are operators. A single DSL operator may compile down to multiple Processors and State Stores, and if required repartition topics. But with the Kafka Streams DSL, all these names are generated for you.</description>
+    </item>
+    <item>
+      <title>Naming Operators in a Streams DSL application</title>
+      <link>https://kouki-tw.github.io/ytaoCrow.github.io/45/streams/developer-guide/dsl-topology-naming/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://kouki-tw.github.io/ytaoCrow.github.io/45/streams/developer-guide/dsl-topology-naming/</guid>
+      <description>Developer Guide for Kafka Streams&#xD;Naming Operators in a Kafka Streams DSL Application&#xD;You now can give names to processors when using the Kafka Streams DSL. In the PAPI there are Processors and State Stores and you are required to explicitly name each one.&#xA;At the DSL layer, there are operators. A single DSL operator may compile down to multiple Processors and State Stores, and if required repartition topics. But with the Kafka Streams DSL, all these names are generated for you.</description>
+    </item>
+    <item>
+      <title>Upgrading</title>
+      <link>https://kouki-tw.github.io/ytaoCrow.github.io/44/getting-started/upgrade/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://kouki-tw.github.io/ytaoCrow.github.io/44/getting-started/upgrade/</guid>
+      <description>Upgrading to 4.4.0&#xD;Upgrading Servers to 4.4.0 from any version 3.3.x through 4.3.0&#xD;Note: Apache Kafka 4.4 only supports KRaft mode - ZooKeeper mode has been removed. As such, broker upgrades to 4.4.0 (and higher) require KRaft mode and the software and metadata versions must be at least 3.3.x (the first version when KRaft mode was deemed production ready). For clusters in KRaft mode with versions older than 3.3.x, we recommend upgrading to 3.</description>
+    </item>
+    <item>
+      <title>Upgrading</title>
+      <link>https://kouki-tw.github.io/ytaoCrow.github.io/45/getting-started/upgrade/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://kouki-tw.github.io/ytaoCrow.github.io/45/getting-started/upgrade/</guid>
+      <description>Upgrading to 4.5.0&#xD;Upgrading Servers to 4.5.0 from any version 3.3.x through 4.4.0&#xD;Notable changes in 4.5.0&#xD;The broker-side OAUTHBEARER JWT validator now fails at startup when sasl.oauthbearer.jwt.validator.class is set to org.apache.kafka.common.security.oauthbearer.ClientJwtValidator, because that validator does not verify JWT signatures. Use org.apache.kafka.common.security.oauthbearer.BrokerJwtValidator or another signature-verifying validator on brokers instead. ListGroupsOptions has a new requireCommittedOffsets(boolean) option. When set to true, Admin.listGroups returns only groups that have at least one committed offset.</description>
+    </item>
+    <item>
+      <title>Data Types and Serialization</title>
+      <link>https://kouki-tw.github.io/ytaoCrow.github.io/44/streams/developer-guide/datatypes/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://kouki-tw.github.io/ytaoCrow.github.io/44/streams/developer-guide/datatypes/</guid>
+      <description>Every Kafka Streams application must provide Serdes (Serializer/Deserializer) for the data types of record keys and record values (e.g. java.lang.String) to materialize the data when necessary. Operations that require such Serdes information include: stream(), table(), to(), repartition(), groupByKey(), groupBy().&#xA;You can provide Serdes by using either of these methods, but you must use at least one:&#xA;By setting default Serdes in the java.util.Properties config instance. By specifying explicit Serdes when calling the appropriate API methods, thus overriding the defaults.</description>
+    </item>
+    <item>
+      <title>Data Types and Serialization</title>
+      <link>https://kouki-tw.github.io/ytaoCrow.github.io/45/streams/developer-guide/datatypes/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://kouki-tw.github.io/ytaoCrow.github.io/45/streams/developer-guide/datatypes/</guid>
+      <description>Every Kafka Streams application must provide Serdes (Serializer/Deserializer) for the data types of record keys and record values (e.g. java.lang.String) to materialize the data when necessary. Operations that require such Serdes information include: stream(), table(), to(), repartition(), groupByKey(), groupBy().&#xA;You can provide Serdes by using either of these methods, but you must use at least one:&#xA;By setting default Serdes in the java.util.Properties config instance. By specifying explicit Serdes when calling the appropriate API methods, thus overriding the defaults.</description>
+    </item>
+    <item>
+      <title>Hardware and OS</title>
+      <link>https://kouki-tw.github.io/ytaoCrow.github.io/44/operations/hardware-and-os/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://kouki-tw.github.io/ytaoCrow.github.io/44/operations/hardware-and-os/</guid>
+      <description>We are using dual quad-core Intel Xeon machines with 24GB of memory.&#xA;You need sufficient memory to buffer active readers and writers. You can do a back-of-the-envelope estimate of memory needs by assuming you want to be able to buffer for 30 seconds and compute your memory need as write_throughput*30.&#xA;The disk throughput is important. We have 8x7200 rpm SATA drives. In general disk throughput is the performance bottleneck, and more disks is better.</description>
+    </item>
+    <item>
+      <title>Hardware and OS</title>
+      <link>https://kouki-tw.github.io/ytaoCrow.github.io/45/operations/hardware-and-os/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://kouki-tw.github.io/ytaoCrow.github.io/45/operations/hardware-and-os/</guid>
+      <description>We are using dual quad-core Intel Xeon machines with 24GB of memory.&#xA;You need sufficient memory to buffer active readers and writers. You can do a back-of-the-envelope estimate of memory needs by assuming you want to be able to buffer for 30 seconds and compute your memory need as write_throughput*30.&#xA;The disk throughput is important. We have 8x7200 rpm SATA drives. In general disk throughput is the performance bottleneck, and more disks is better.</description>
+    </item>
+    <item>
+      <title>Incorporating Security Features in a Running Cluster</title>
+      <link>https://kouki-tw.github.io/ytaoCrow.github.io/44/security/incorporating-security-features-in-a-running-cluster/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://kouki-tw.github.io/ytaoCrow.github.io/44/security/incorporating-security-features-in-a-running-cluster/</guid>
+      <description>You can secure a running cluster via one or more of the supported protocols discussed previously. This is done in phases:&#xA;Incrementally bounce the cluster nodes to open additional secured port(s). Restart clients using the secured rather than PLAINTEXT port (assuming you are securing the client-broker connection). Incrementally bounce the cluster again to enable broker-to-broker security (if this is required) A final incremental bounce to close the PLAINTEXT port. The specific steps for configuring SSL and SASL are described in sections 7.</description>
+    </item>
+    <item>
+      <title>Incorporating Security Features in a Running Cluster</title>
+      <link>https://kouki-tw.github.io/ytaoCrow.github.io/45/security/incorporating-security-features-in-a-running-cluster/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://kouki-tw.github.io/ytaoCrow.github.io/45/security/incorporating-security-features-in-a-running-cluster/</guid>
+      <description>You can secure a running cluster via one or more of the supported protocols discussed previously. This is done in phases:&#xA;Incrementally bounce the cluster nodes to open additional secured port(s). Restart clients using the secured rather than PLAINTEXT port (assuming you are securing the client-broker connection). Incrementally bounce the cluster again to enable broker-to-broker security (if this is required) A final incremental bounce to close the PLAINTEXT port. The specific steps for configuring SSL and SASL are described in sections 7.</description>
+    </item>
+    <item>
+      <title>Kafka Connect Configs</title>
+      <link>https://kouki-tw.github.io/ytaoCrow.github.io/44/configuration/kafka-connect-configs/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://kouki-tw.github.io/ytaoCrow.github.io/44/configuration/kafka-connect-configs/</guid>
+      <description>Below is the Kafka Connect framework configuration. bootstrap.servers&#xD;A list of host/port pairs used to establish the initial connection to the Kafka cluster. Clients use this list to bootstrap and discover the full set of Kafka brokers. While the order of servers in the list does not matter, we recommend including more than one server to ensure resilience if any servers are down. This list does not need to contain the entire set of brokers, as Kafka clients automatically manage and update connections to the cluster efficiently.</description>
+    </item>
+    <item>
+      <title>Kafka Connect Configs</title>
+      <link>https://kouki-tw.github.io/ytaoCrow.github.io/45/configuration/kafka-connect-configs/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://kouki-tw.github.io/ytaoCrow.github.io/45/configuration/kafka-connect-configs/</guid>
+      <description>Below is the Kafka Connect framework configuration. bootstrap.servers&#xD;A list of host/port pairs used to establish the initial connection to the Kafka cluster. Clients use this list to bootstrap and discover the full set of Kafka brokers. While the order of servers in the list does not matter, we recommend including more than one server to ensure resilience if any servers are down. This list does not need to contain the entire set of brokers, as Kafka clients automatically manage and update connections to the cluster efficiently.</description>
+    </item>
+    <item>
+      <title>KRaft vs ZooKeeper</title>
+      <link>https://kouki-tw.github.io/ytaoCrow.github.io/44/getting-started/zk2kraft/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://kouki-tw.github.io/ytaoCrow.github.io/44/getting-started/zk2kraft/</guid>
+      <description>Differences Between KRaft mode and ZooKeeper mode&#xD;Removed ZooKeeper Features&#xD;This section documents differences in behavior between KRaft mode and ZooKeeper mode. Specifically, several configurations, metrics and features have changed or are no longer required in KRaft mode. To migrate an existing cluster from ZooKeeper mode to KRaft mode, please refer to the ZooKeeper to KRaft Migration section.&#xA;Configurations&#xD;Removed password encoder-related configurations. These configurations were used in ZooKeeper mode to define the key and backup key for encrypting sensitive data (e.</description>
+    </item>
+    <item>
+      <title>KRaft vs ZooKeeper</title>
+      <link>https://kouki-tw.github.io/ytaoCrow.github.io/45/getting-started/zk2kraft/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://kouki-tw.github.io/ytaoCrow.github.io/45/getting-started/zk2kraft/</guid>
+      <description>Differences Between KRaft mode and ZooKeeper mode&#xD;Removed ZooKeeper Features&#xD;This section documents differences in behavior between KRaft mode and ZooKeeper mode. Specifically, several configurations, metrics and features have changed or are no longer required in KRaft mode. To migrate an existing cluster from ZooKeeper mode to KRaft mode, please refer to the ZooKeeper to KRaft Migration section.&#xA;Configurations&#xD;Removed password encoder-related configurations. These configurations were used in ZooKeeper mode to define the key and backup key for encrypting sensitive data (e.</description>
+    </item>
+    <item>
+      <title>Upgrade Guide</title>
+      <link>https://kouki-tw.github.io/ytaoCrow.github.io/44/streams/upgrade-guide/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://kouki-tw.github.io/ytaoCrow.github.io/44/streams/upgrade-guide/</guid>
+      <description>Upgrade Guide and API Changes&#xD;Upgrading from any older version to the current release is possible: if upgrading from 3.4 or below, you will need to do two rolling bounces, where during the first rolling bounce phase you set the config upgrade.from=&amp;quot;older version&amp;quot; (possible values are &amp;quot;2.4&amp;quot; - &amp;quot;3.4&amp;quot;) and during the second you remove it. This is required to safely handle 2 changes. The first is a change in foreign-key join serialization format.</description>
+    </item>
+    <item>
+      <title>Upgrade Guide</title>
+      <link>https://kouki-tw.github.io/ytaoCrow.github.io/45/streams/upgrade-guide/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://kouki-tw.github.io/ytaoCrow.github.io/45/streams/upgrade-guide/</guid>
+      <description>Upgrade Guide and API Changes&#xD;Upgrading from any older version to the current release is possible: if upgrading from 3.4 or below, you will need to do two rolling bounces, where during the first rolling bounce phase you set the config upgrade.from=&amp;quot;older version&amp;quot; (possible values are &amp;quot;2.4&amp;quot; - &amp;quot;3.4&amp;quot;) and during the second you remove it. This is required to safely handle 2 changes. The first is a change in foreign-key join serialization format.</description>
+    </item>
+    <item>
+      <title>Compatibility</title>
+      <link>https://kouki-tw.github.io/ytaoCrow.github.io/44/getting-started/compatibility/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://kouki-tw.github.io/ytaoCrow.github.io/44/getting-started/compatibility/</guid>
+      <description>With the release of Kafka 4.0, significant changes have been introduced that impact compatibility across various components. To assist users in planning upgrades and ensuring seamless interoperability, a comprehensive compatibility matrix has been prepared.&#xA;JDK Compatibility Across Kafka Versions&#xD;Module&#xA;Kafka Version&#xA;Java 11&#xA;Java 17&#xA;Java 23&#xA;Clients&#xA;4.0.0&#xA;✅&#xA;✅&#xA;✅&#xA;Streams&#xA;4.0.0&#xA;✅&#xA;✅&#xA;✅&#xA;Connect&#xA;4.0.0&#xA;❌&#xA;✅&#xA;✅&#xA;Server&#xA;4.0.0&#xA;❌&#xA;✅&#xA;✅&#xA;Note: Java 8 is removed in Kafka 4.</description>
+    </item>
+    <item>
+      <title>Compatibility</title>
+      <link>https://kouki-tw.github.io/ytaoCrow.github.io/45/getting-started/compatibility/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://kouki-tw.github.io/ytaoCrow.github.io/45/getting-started/compatibility/</guid>
+      <description>With the release of Kafka 4.0, significant changes have been introduced that impact compatibility across various components. To assist users in planning upgrades and ensuring seamless interoperability, a comprehensive compatibility matrix has been prepared.&#xA;JDK Compatibility Across Kafka Versions&#xD;Module&#xA;Kafka Version&#xA;Java 11&#xA;Java 17&#xA;Java 23&#xA;Clients&#xA;4.0.0&#xA;✅&#xA;✅&#xA;✅&#xA;Streams&#xA;4.0.0&#xA;✅&#xA;✅&#xA;✅&#xA;Connect&#xA;4.0.0&#xA;❌&#xA;✅&#xA;✅&#xA;Server&#xA;4.0.0&#xA;❌&#xA;✅&#xA;✅&#xA;Note: Java 8 is removed in Kafka 4.</description>
+    </item>
+    <item>
+      <title>Internal API Checker</title>
+      <link>https://kouki-tw.github.io/ytaoCrow.github.io/44/apis/internal-api-checker/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://kouki-tw.github.io/ytaoCrow.github.io/44/apis/internal-api-checker/</guid>
+      <description>Internal API Checker&#xD;KIP-1265 ships a build-time checker that flags references from your compiled bytecode to Kafka classes that are not marked @InterfaceAudience.Public. Apply it to your connector, Streams application, or any project that depends on org.apache.kafka:* to catch internal-API usage that would otherwise silently break when you upgrade Kafka.&#xA;Bytecode scanning works uniformly for Java, Scala, Kotlin, and any other JVM language — unlike a source-level grep on import lines, the checker catches fully-qualified references, wildcard-imported types, and references introduced by code generators or compiler intrinsics.</description>
+    </item>
+    <item>
+      <title>Internal API Checker</title>
+      <link>https://kouki-tw.github.io/ytaoCrow.github.io/45/apis/internal-api-checker/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://kouki-tw.github.io/ytaoCrow.github.io/45/apis/internal-api-checker/</guid>
+      <description>Internal API Checker&#xD;KIP-1265 ships a build-time checker that flags references from your compiled bytecode to Kafka classes that are not marked @InterfaceAudience.Public. Apply it to your connector, Streams application, or any project that depends on org.apache.kafka:* to catch internal-API usage that would otherwise silently break when you upgrade Kafka.&#xA;Bytecode scanning works uniformly for Java, Scala, Kotlin, and any other JVM language — unlike a source-level grep on import lines, the checker catches fully-qualified references, wildcard-imported types, and references introduced by code generators or compiler intrinsics.</description>
+    </item>
+    <item>
+      <title>Kafka Streams Configs</title>
+      <link>https://kouki-tw.github.io/ytaoCrow.github.io/44/configuration/kafka-streams-configs/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://kouki-tw.github.io/ytaoCrow.github.io/44/configuration/kafka-streams-configs/</guid>
+      <description>Below is the Kafka Streams client library configuration. application.id&#xD;An identifier for the stream processing application. Must be unique within the Kafka cluster. It is used as 1) the default client-id prefix, 2) the group-id for membership management, 3) the changelog topic prefix.&#xA;Type:string&#xD;Default:&#xD;Valid Values:&#xD;Importance:high&#xD;bootstrap.servers&#xD;A list of host/port pairs used to establish the initial connection to the Kafka cluster. Clients use this list to bootstrap and discover the full set of Kafka brokers.</description>
+    </item>
+    <item>
+      <title>Kafka Streams Configs</title>
+      <link>https://kouki-tw.github.io/ytaoCrow.github.io/45/configuration/kafka-streams-configs/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://kouki-tw.github.io/ytaoCrow.github.io/45/configuration/kafka-streams-configs/</guid>
+      <description>Below is the Kafka Streams client library configuration. application.id&#xD;An identifier for the stream processing application. Must be unique within the Kafka cluster. It is used as 1) the default client-id prefix, 2) the group-id for membership management, 3) the changelog topic prefix.&#xA;Type:string&#xD;Default:&#xD;Valid Values:&#xD;Importance:high&#xD;bootstrap.servers&#xD;A list of host/port pairs used to establish the initial connection to the Kafka cluster. Clients use this list to bootstrap and discover the full set of Kafka brokers.</description>
+    </item>
+    <item>
+      <title>Monitoring</title>
+      <link>https://kouki-tw.github.io/ytaoCrow.github.io/44/operations/monitoring/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://kouki-tw.github.io/ytaoCrow.github.io/44/operations/monitoring/</guid>
+      <description>Kafka uses Yammer Metrics for metrics reporting in the server. The Java clients use Kafka Metrics, a built-in metrics registry that minimizes transitive dependencies pulled into client applications. Both expose metrics via JMX and can be configured to report stats using pluggable stats reporters to hook up to your monitoring system.&#xA;All Kafka rate metrics have a corresponding cumulative count metric with suffix -total. For example, records-consumed-rate has a corresponding metric named records-consumed-total.</description>
+    </item>
+    <item>
+      <title>Monitoring</title>
+      <link>https://kouki-tw.github.io/ytaoCrow.github.io/45/operations/monitoring/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://kouki-tw.github.io/ytaoCrow.github.io/45/operations/monitoring/</guid>
+      <description>Kafka uses Yammer Metrics for metrics reporting in the server. The Java clients use Kafka Metrics, a built-in metrics registry that minimizes transitive dependencies pulled into client applications. Both expose metrics via JMX and can be configured to report stats using pluggable stats reporters to hook up to your monitoring system.&#xA;All Kafka rate metrics have a corresponding cumulative count metric with suffix -total. For example, records-consumed-rate has a corresponding metric named records-consumed-total.</description>
+    </item>
+    <item>
+      <title>Testing a Streams Application</title>
+      <link>https://kouki-tw.github.io/ytaoCrow.github.io/44/streams/developer-guide/testing/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://kouki-tw.github.io/ytaoCrow.github.io/44/streams/developer-guide/testing/</guid>
+      <description>Testing Kafka Streams&#xD;Importing the test utilities&#xD;To test a Kafka Streams application, Kafka provides a test-utils artifact that can be added as regular dependency to your test code base. Example pom.xml snippet when using Maven:&#xA;&amp;lt;dependency&amp;gt;&#xD;&amp;lt;groupId&amp;gt;org.apache.kafka&amp;lt;/groupId&amp;gt;&#xD;&amp;lt;artifactId&amp;gt;kafka-streams-test-utils&amp;lt;/artifactId&amp;gt;&#xD;&amp;lt;version&amp;gt;4.4.0&amp;lt;/version&amp;gt;&#xD;&amp;lt;scope&amp;gt;test&amp;lt;/scope&amp;gt;&#xD;&amp;lt;/dependency&amp;gt;&#xD;Testing a Streams application&#xD;The test-utils package provides a TopologyTestDriver that can be used pipe data through a Topology that is either assembled manually using Processor API or via the DSL using StreamsBuilder.</description>
+    </item>
+    <item>
+      <title>Testing a Streams Application</title>
+      <link>https://kouki-tw.github.io/ytaoCrow.github.io/45/streams/developer-guide/testing/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://kouki-tw.github.io/ytaoCrow.github.io/45/streams/developer-guide/testing/</guid>
+      <description>Testing Kafka Streams&#xD;Importing the test utilities&#xD;To test a Kafka Streams application, Kafka provides a test-utils artifact that can be added as regular dependency to your test code base. Example pom.xml snippet when using Maven:&#xA;&amp;lt;dependency&amp;gt;&#xD;&amp;lt;groupId&amp;gt;org.apache.kafka&amp;lt;/groupId&amp;gt;&#xD;&amp;lt;artifactId&amp;gt;kafka-streams-test-utils&amp;lt;/artifactId&amp;gt;&#xD;&amp;lt;version&amp;gt;4.4.0&amp;lt;/version&amp;gt;&#xD;&amp;lt;scope&amp;gt;test&amp;lt;/scope&amp;gt;&#xD;&amp;lt;/dependency&amp;gt;&#xD;Testing a Streams application&#xD;The test-utils package provides a TopologyTestDriver that can be used to pipe data through a Topology that is either assembled manually using Processor API or via the DSL using StreamsBuilder.</description>
+    </item>
+    <item>
+      <title>Admin Configs</title>
+      <link>https://kouki-tw.github.io/ytaoCrow.github.io/44/configuration/admin-configs/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://kouki-tw.github.io/ytaoCrow.github.io/44/configuration/admin-configs/</guid>
+      <description>Below is the Kafka Admin client library configuration. bootstrap.controllers&#xD;A list of host/port pairs to use for establishing the initial connection to the KRaft controller quorum. This list should be in the form host1:port1,host2:port2,....&#xA;Type:list&#xD;Default:&#34;&#34;&#xD;Valid Values:&#xD;Importance:high&#xD;bootstrap.resolve.timeout.ms&#xD;Selects the client&#39;s bootstrap DNS resolution mode. When set to 0 (the default), DNS is resolved synchronously during client construction; any failure surfaces as ConfigException and no client instance is created.</description>
+    </item>
+    <item>
+      <title>Admin Configs</title>
+      <link>https://kouki-tw.github.io/ytaoCrow.github.io/45/configuration/admin-configs/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://kouki-tw.github.io/ytaoCrow.github.io/45/configuration/admin-configs/</guid>
+      <description>Below is the Kafka Admin client library configuration. bootstrap.controllers&#xD;A list of host/port pairs to use for establishing the initial connection to the KRaft controller quorum. This list should be in the form host1:port1,host2:port2,....&#xA;Type:list&#xD;Default:&#34;&#34;&#xD;Valid Values:&#xD;Importance:high&#xD;bootstrap.resolve.timeout.ms&#xD;Selects the client&#39;s bootstrap DNS resolution mode. When set to 0 (the default), DNS is resolved synchronously during client construction; any failure surfaces as ConfigException and no client instance is created.</description>
+    </item>
+    <item>
+      <title>Docker</title>
+      <link>https://kouki-tw.github.io/ytaoCrow.github.io/44/getting-started/docker/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://kouki-tw.github.io/ytaoCrow.github.io/44/getting-started/docker/</guid>
+      <description>JVM Based Apache Kafka Docker Image&#xD;Docker is a popular container runtime. Docker images for the JVM based Apache Kafka can be found on Docker Hub and are available from version 3.7.0.&#xA;Docker image can be pulled from Docker Hub using the following command:&#xA;$ docker pull apache/kafka:4.4.0 If you want to fetch the latest version of the Docker image use following command:&#xA;$ docker pull apache/kafka:latest To start the Kafka container using this Docker image with default configs and on default port 9092:</description>
+    </item>
+    <item>
+      <title>Docker</title>
+      <link>https://kouki-tw.github.io/ytaoCrow.github.io/45/getting-started/docker/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://kouki-tw.github.io/ytaoCrow.github.io/45/getting-started/docker/</guid>
+      <description>JVM Based Apache Kafka Docker Image&#xD;Docker is a popular container runtime. Docker images for the JVM based Apache Kafka can be found on Docker Hub and are available from version 3.7.0.&#xA;Docker image can be pulled from Docker Hub using the following command:&#xA;$ docker pull apache/kafka:4.4.0 If you want to fetch the latest version of the Docker image use following command:&#xA;$ docker pull apache/kafka:latest To start the Kafka container using this Docker image with default configs and on default port 9092:</description>
+    </item>
+    <item>
+      <title>Interactive Queries</title>
+      <link>https://kouki-tw.github.io/ytaoCrow.github.io/44/streams/developer-guide/interactive-queries/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://kouki-tw.github.io/ytaoCrow.github.io/44/streams/developer-guide/interactive-queries/</guid>
+      <description>Interactive queries allow you to leverage the state of your application from outside your application. The Kafka Streams enables your applications to be queryable.&#xA;The full state of your application is typically split across many distributed instances of your application, and across many state stores that are managed locally by these application instances.&#xA;There are local and remote components to interactively querying the state of your application.&#xA;Local state An application instance can query the locally managed portion of the state and directly query its own local state stores.</description>
+    </item>
+    <item>
+      <title>Interactive Queries</title>
+      <link>https://kouki-tw.github.io/ytaoCrow.github.io/45/streams/developer-guide/interactive-queries/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://kouki-tw.github.io/ytaoCrow.github.io/45/streams/developer-guide/interactive-queries/</guid>
+      <description>Interactive queries allow you to leverage the state of your application from outside your application. The Kafka Streams enables your applications to be queryable.&#xA;The full state of your application is typically split across many distributed instances of your application, and across many state stores that are managed locally by these application instances.&#xA;There are local and remote components to interactively querying the state of your application.&#xA;Local state An application instance can query the locally managed portion of the state and directly query its own local state stores.</description>
+    </item>
+    <item>
+      <title>KRaft</title>
+      <link>https://kouki-tw.github.io/ytaoCrow.github.io/44/operations/kraft/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://kouki-tw.github.io/ytaoCrow.github.io/44/operations/kraft/</guid>
+      <description>Configuration&#xD;Process Roles&#xD;In KRaft mode each Kafka server can be configured as a controller, a broker, or both using the process.roles property. This property can have the following values:&#xA;If process.roles is set to broker, the server acts as a broker. If process.roles is set to controller, the server acts as a controller. If process.roles is set to broker,controller, the server acts as both a broker and a controller.</description>
+    </item>
+    <item>
+      <title>KRaft</title>
+      <link>https://kouki-tw.github.io/ytaoCrow.github.io/45/operations/kraft/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://kouki-tw.github.io/ytaoCrow.github.io/45/operations/kraft/</guid>
+      <description>Configuration&#xD;Process Roles&#xD;In KRaft mode each Kafka server can be configured as a controller, a broker, or both using the process.roles property. This property can have the following values:&#xA;If process.roles is set to broker, the server acts as a broker. If process.roles is set to controller, the server acts as a controller. If process.roles is set to broker,controller, the server acts as both a broker and a controller.</description>
+    </item>
+    <item>
+      <title>Security Model</title>
+      <link>https://kouki-tw.github.io/ytaoCrow.github.io/44/security/security-model/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://kouki-tw.github.io/ytaoCrow.github.io/44/security/security-model/</guid>
+      <description>Things You Need To Know&#xD;Security is off by default. A freshly-installed Apache Kafka cluster accepts unauthenticated PLAINTEXT connections on every listener and applies no authorization. This is appropriate only for closed test environments. Production deployments must explicitly configure authentication, authorization, and transport encryption before being exposed to any untrusted network. Apache Kafka assumes a trusted operator. Anyone with shell access to a broker, controller, or the underlying disks can read every topic, forge any principal, and rewrite ACLs.</description>
+    </item>
+    <item>
+      <title>Security Model</title>
+      <link>https://kouki-tw.github.io/ytaoCrow.github.io/45/security/security-model/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://kouki-tw.github.io/ytaoCrow.github.io/45/security/security-model/</guid>
+      <description>Things You Need To Know&#xD;Security is off by default. A freshly-installed Apache Kafka cluster accepts unauthenticated PLAINTEXT connections on every listener and applies no authorization. This is appropriate only for closed test environments. Production deployments must explicitly configure authentication, authorization, and transport encryption before being exposed to any untrusted network. Apache Kafka assumes a trusted operator. Anyone with shell access to a broker, controller, or the underlying disks can read every topic, forge any principal, and rewrite ACLs.</description>
+    </item>
+    <item>
+      <title>Kafka Connect Security Model</title>
+      <link>https://kouki-tw.github.io/ytaoCrow.github.io/44/security/security-model-connect/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://kouki-tw.github.io/ytaoCrow.github.io/44/security/security-model-connect/</guid>
+      <description>This page extends the Apache Kafka security model to Kafka Connect. A worker authenticates to the Kafka cluster over a configured SASL_SSL/SSL listener exactly like any other client, so everything the core model says about authentication, authorization, and transport encryption to the brokers applies unchanged. What follows covers only what Connect adds on top — chiefly its own control plane, the REST API, and the fact that it runs user-supplied code.</description>
+    </item>
+    <item>
+      <title>Kafka Connect Security Model</title>
+      <link>https://kouki-tw.github.io/ytaoCrow.github.io/45/security/security-model-connect/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://kouki-tw.github.io/ytaoCrow.github.io/45/security/security-model-connect/</guid>
+      <description>This page extends the Apache Kafka security model to Kafka Connect. A worker authenticates to the Kafka cluster over a configured SASL_SSL/SSL listener exactly like any other client, so everything the core model says about authentication, authorization, and transport encryption to the brokers applies unchanged. What follows covers only what Connect adds on top — chiefly its own control plane, the REST API, and the fact that it runs user-supplied code.</description>
+    </item>
+    <item>
+      <title>Memory Management</title>
+      <link>https://kouki-tw.github.io/ytaoCrow.github.io/44/streams/developer-guide/memory-mgmt/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://kouki-tw.github.io/ytaoCrow.github.io/44/streams/developer-guide/memory-mgmt/</guid>
+      <description>You can specify the total memory (RAM) size used for internal caching and compacting of records. This caching happens before the records are written to state stores or forwarded downstream to other nodes.&#xA;The record caches are implemented slightly different in the DSL and Processor API.&#xA;Record caches in the DSL&#xD;You can specify the total memory (RAM) size of the record cache for an instance of the processing topology.</description>
+    </item>
+    <item>
+      <title>Memory Management</title>
+      <link>https://kouki-tw.github.io/ytaoCrow.github.io/45/streams/developer-guide/memory-mgmt/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://kouki-tw.github.io/ytaoCrow.github.io/45/streams/developer-guide/memory-mgmt/</guid>
+      <description>You can specify the total memory (RAM) size used for internal caching and compacting of records. This caching happens before the records are written to state stores or forwarded downstream to other nodes.&#xA;The record caches are implemented slightly different in the DSL and Processor API.&#xA;Record caches in the DSL&#xD;You can specify the total memory (RAM) size of the record cache for an instance of the processing topology.</description>
+    </item>
+    <item>
+      <title>MirrorMaker Configs</title>
+      <link>https://kouki-tw.github.io/ytaoCrow.github.io/44/configuration/mirrormaker-configs/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://kouki-tw.github.io/ytaoCrow.github.io/44/configuration/mirrormaker-configs/</guid>
+      <description>Below is the configuration of the connectors that make up MirrorMaker 2.&#xA;MirrorMaker Common Configs&#xD;Below is the common configuration that applies to all three connectors. source.cluster.alias&#xD;Alias of source cluster&#xA;Type:string&#xD;Default:&#xD;Valid Values:&#xD;Importance:high&#xD;sasl.oauthbearer.expected.audience&#xD;The comma-delimited setting for the broker to use to verify that the JWT was issued for one of the expected audiences. The JWT will be inspected for the standard OAuth &#34;aud&#34; claim and the broker will match the value(s) from the JWT&#39;s &#34;</description>
+    </item>
+    <item>
+      <title>MirrorMaker Configs</title>
+      <link>https://kouki-tw.github.io/ytaoCrow.github.io/45/configuration/mirrormaker-configs/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://kouki-tw.github.io/ytaoCrow.github.io/45/configuration/mirrormaker-configs/</guid>
+      <description>Below is the configuration of the connectors that make up MirrorMaker 2.&#xA;MirrorMaker Common Configs&#xD;Below is the common configuration that applies to all three connectors. source.cluster.alias&#xD;Alias of source cluster&#xA;Type:string&#xD;Default:&#xD;Valid Values:&#xD;Importance:high&#xD;sasl.oauthbearer.expected.audience&#xD;The comma-delimited setting for the broker to use to verify that the JWT was issued for one of the expected audiences. The JWT will be inspected for the standard OAuth &#34;aud&#34; claim and the broker will match the value(s) from the JWT&#39;s &#34;</description>
+    </item>
+    <item>
+      <title>Tiered Storage</title>
+      <link>https://kouki-tw.github.io/ytaoCrow.github.io/44/operations/tiered-storage/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://kouki-tw.github.io/ytaoCrow.github.io/44/operations/tiered-storage/</guid>
+      <description>Tiered Storage Overview&#xD;Kafka data is mostly consumed in a streaming fashion using tail reads. Tail reads leverage OS&amp;rsquo;s page cache to serve the data instead of disk reads. Older data is typically read from the disk for backfill or failure recovery purposes and is infrequent.&#xA;In the tiered storage approach, Kafka cluster is configured with two tiers of storage - local and remote. The local tier is the same as the current Kafka that uses the local disks on the Kafka brokers to store the log segments.</description>
+    </item>
+    <item>
+      <title>Tiered Storage</title>
+      <link>https://kouki-tw.github.io/ytaoCrow.github.io/45/operations/tiered-storage/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://kouki-tw.github.io/ytaoCrow.github.io/45/operations/tiered-storage/</guid>
+      <description>Tiered Storage Overview&#xD;Kafka data is mostly consumed in a streaming fashion using tail reads. Tail reads leverage OS&amp;rsquo;s page cache to serve the data instead of disk reads. Older data is typically read from the disk for backfill or failure recovery purposes and is infrequent.&#xA;In the tiered storage approach, Kafka cluster is configured with two tiers of storage - local and remote. The local tier is the same as the current Kafka that uses the local disks on the Kafka brokers to store the log segments.</description>
+    </item>
+    <item>
+      <title>Consumer Rebalance Protocol</title>
+      <link>https://kouki-tw.github.io/ytaoCrow.github.io/44/operations/consumer-rebalance-protocol/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://kouki-tw.github.io/ytaoCrow.github.io/44/operations/consumer-rebalance-protocol/</guid>
+      <description>Overview&#xD;Starting from Apache Kafka 4.0, the Next Generation of the Consumer Rebalance Protocol (KIP-848) is Generally Available (GA), ready for production workloads. It improves the scalability of consumer groups while simplifying consumers. It also decreases rebalance times, thanks to its fully incremental design, which no longer relies on a global synchronization barrier.&#xA;There are now two types of consumer groups, named depending upon whether the consumers are using the new &amp;ldquo;consumer&amp;rdquo; group protocol or the earlier &amp;ldquo;classic&amp;rdquo; group protocol.</description>
+    </item>
+    <item>
+      <title>Consumer Rebalance Protocol</title>
+      <link>https://kouki-tw.github.io/ytaoCrow.github.io/45/operations/consumer-rebalance-protocol/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://kouki-tw.github.io/ytaoCrow.github.io/45/operations/consumer-rebalance-protocol/</guid>
+      <description>Overview&#xD;Starting from Apache Kafka 4.0, the Next Generation of the Consumer Rebalance Protocol (KIP-848) is Generally Available (GA), ready for production workloads. It improves the scalability of consumer groups while simplifying consumers. It also decreases rebalance times, thanks to its fully incremental design, which no longer relies on a global synchronization barrier.&#xA;There are now two types of consumer groups, named depending upon whether the consumers are using the new &amp;ldquo;consumer&amp;rdquo; group protocol or the earlier &amp;ldquo;classic&amp;rdquo; group protocol.</description>
+    </item>
+    <item>
+      <title>Kafka Streams Security Model</title>
+      <link>https://kouki-tw.github.io/ytaoCrow.github.io/44/security/security-model-streams/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://kouki-tw.github.io/ytaoCrow.github.io/44/security/security-model-streams/</guid>
+      <description>This page extends the Apache Kafka security model to Kafka Streams. From the cluster&amp;rsquo;s perspective a Streams application is an ordinary Kafka client and inherits the broker&amp;rsquo;s authentication, authorization, and transport-encryption model through the same ssl.* and sasl.* client configs.&#xA;Things You Need To Know&#xD;Streams is a client library, not a service. It runs inside your application&amp;rsquo;s process, so its security boundary is the application&amp;rsquo;s; there is no separate Streams network surface to secure.</description>
+    </item>
+    <item>
+      <title>Kafka Streams Security Model</title>
+      <link>https://kouki-tw.github.io/ytaoCrow.github.io/45/security/security-model-streams/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://kouki-tw.github.io/ytaoCrow.github.io/45/security/security-model-streams/</guid>
+      <description>This page extends the Apache Kafka security model to Kafka Streams. From the cluster&amp;rsquo;s perspective a Streams application is an ordinary Kafka client and inherits the broker&amp;rsquo;s authentication, authorization, and transport-encryption model through the same ssl.* and sasl.* client configs.&#xA;Things You Need To Know&#xD;Streams is a client library, not a service. It runs inside your application&amp;rsquo;s process, so its security boundary is the application&amp;rsquo;s; there is no separate Streams network surface to secure.</description>
+    </item>
+    <item>
+      <title>Running Streams Applications</title>
+      <link>https://kouki-tw.github.io/ytaoCrow.github.io/44/streams/developer-guide/running-app/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://kouki-tw.github.io/ytaoCrow.github.io/44/streams/developer-guide/running-app/</guid>
+      <description>You can run Java applications that use the Kafka Streams library without any additional configuration or requirements. Kafka Streams also provides the ability to receive notification of the various states of the application. The ability to monitor the runtime status is discussed in the monitoring guide.&#xA;Starting a Kafka Streams application&#xD;You can package your Java application as a fat JAR file and then start the application like this:</description>
+    </item>
+    <item>
+      <title>Running Streams Applications</title>
+      <link>https://kouki-tw.github.io/ytaoCrow.github.io/45/streams/developer-guide/running-app/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://kouki-tw.github.io/ytaoCrow.github.io/45/streams/developer-guide/running-app/</guid>
+      <description>You can run Java applications that use the Kafka Streams library without any additional configuration or requirements. Kafka Streams also provides the ability to receive notification of the various states of the application. The ability to monitor the runtime status is discussed in the monitoring guide.&#xA;Starting a Kafka Streams application&#xD;You can package your Java application as a fat JAR file and then start the application like this:</description>
+    </item>
+    <item>
+      <title>System Properties</title>
+      <link>https://kouki-tw.github.io/ytaoCrow.github.io/44/configuration/system-properties/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://kouki-tw.github.io/ytaoCrow.github.io/44/configuration/system-properties/</guid>
+      <description>Kafka supports some configuration that can be enabled through Java system properties. System properties are usually set by passing the -D flag to the Java virtual machine in which Kafka components are running. Below are the supported system properties.&#xA;org.apache.kafka.sasl.oauthbearer.allowed.files&#xD;This system property is used to determine which files, if any, are allowed to be read by the SASL OAUTHBEARER plugin. This property accepts comma-separated list of files. By default the value is an empty list.</description>
+    </item>
+    <item>
+      <title>System Properties</title>
+      <link>https://kouki-tw.github.io/ytaoCrow.github.io/45/configuration/system-properties/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://kouki-tw.github.io/ytaoCrow.github.io/45/configuration/system-properties/</guid>
+      <description>Kafka supports some configuration that can be enabled through Java system properties. System properties are usually set by passing the -D flag to the Java virtual machine in which Kafka components are running. Below are the supported system properties.&#xA;org.apache.kafka.sasl.oauthbearer.allowed.files&#xD;This system property is used to determine which files, if any, are allowed to be read by the SASL OAUTHBEARER plugin. This property accepts comma-separated list of files. By default the value is an empty list.</description>
+    </item>
+    <item>
+      <title>Managing Streams Application Topics</title>
+      <link>https://kouki-tw.github.io/ytaoCrow.github.io/44/streams/developer-guide/manage-topics/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://kouki-tw.github.io/ytaoCrow.github.io/44/streams/developer-guide/manage-topics/</guid>
+      <description>A Kafka Streams application continuously reads from Kafka topics, processes the read data, and then writes the processing results back into Kafka topics. The application may also auto-create other Kafka topics in the Kafka brokers, for example state store changelogs topics. This section describes the differences these topic types and how to manage the topics and your applications.&#xA;Kafka Streams distinguishes between user topics and internal topics.&#xA;User topics&#xD;User topics exist externally to an application and are read from or written to by the application, including:</description>
+    </item>
+    <item>
+      <title>Managing Streams Application Topics</title>
+      <link>https://kouki-tw.github.io/ytaoCrow.github.io/45/streams/developer-guide/manage-topics/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://kouki-tw.github.io/ytaoCrow.github.io/45/streams/developer-guide/manage-topics/</guid>
+      <description>A Kafka Streams application continuously reads from Kafka topics, processes the read data, and then writes the processing results back into Kafka topics. The application may also auto-create other Kafka topics in the Kafka brokers, for example state store changelogs topics. This section describes the differences these topic types and how to manage the topics and your applications.&#xA;Kafka Streams distinguishes between user topics and internal topics.&#xA;User topics&#xD;User topics exist externally to an application and are read from or written to by the application, including:</description>
+    </item>
+    <item>
+      <title>Tiered Storage Configs</title>
+      <link>https://kouki-tw.github.io/ytaoCrow.github.io/44/configuration/tiered-storage-configs/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://kouki-tw.github.io/ytaoCrow.github.io/44/configuration/tiered-storage-configs/</guid>
+      <description>Below is the Tiered Storage configuration. log.local.retention.bytes&#xD;The maximum size of local log segments that can grow for a partition before it gets eligible for deletion. Default value is -2, it represents log.retention.bytes value to be used. The effective value should always be less than or equal to log.retention.bytes value.&#xA;Type:long&#xD;Default:-2&#xD;Valid Values:[-2,...]&#xD;Importance:medium&#xD;log.local.retention.ms&#xD;The number of milliseconds to keep the local log segments before it gets eligible for deletion.</description>
+    </item>
+    <item>
+      <title>Tiered Storage Configs</title>
+      <link>https://kouki-tw.github.io/ytaoCrow.github.io/45/configuration/tiered-storage-configs/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://kouki-tw.github.io/ytaoCrow.github.io/45/configuration/tiered-storage-configs/</guid>
+      <description>Below is the Tiered Storage configuration. log.local.retention.bytes&#xD;The maximum size of local log segments that can grow for a partition before it gets eligible for deletion. Default value is -2, it represents log.retention.bytes value to be used. The effective value should always be less than or equal to log.retention.bytes value.&#xA;Type:long&#xD;Default:-2&#xD;Valid Values:[-2,...]&#xD;Importance:medium&#xD;log.local.retention.ms&#xD;The number of milliseconds to keep the local log segments before it gets eligible for deletion.</description>
+    </item>
+    <item>
+      <title>Transaction Protocol</title>
+      <link>https://kouki-tw.github.io/ytaoCrow.github.io/44/operations/transaction-protocol/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://kouki-tw.github.io/ytaoCrow.github.io/44/operations/transaction-protocol/</guid>
+      <description>Overview&#xD;Starting from Apache Kafka 4.0, Transactions Server Side Defense (KIP-890) brings a strengthened transactional protocol. When enabled and using 4.0 producer clients, the producer epoch is bumped on every transaction to ensure every transaction includes the intended messages and duplicates are not written as part of the next transaction.&#xA;The protocol is automatically enabled on the server since Apache Kafka 4.0. Enabling and disabling the protocol is controlled by the transaction.</description>
+    </item>
+    <item>
+      <title>Transaction Protocol</title>
+      <link>https://kouki-tw.github.io/ytaoCrow.github.io/45/operations/transaction-protocol/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://kouki-tw.github.io/ytaoCrow.github.io/45/operations/transaction-protocol/</guid>
+      <description>Overview&#xD;Starting from Apache Kafka 4.0, Transactions Server Side Defense (KIP-890) brings a strengthened transactional protocol. When enabled and using 4.0 producer clients, the producer epoch is bumped on every transaction to ensure every transaction includes the intended messages and duplicates are not written as part of the next transaction.&#xA;The protocol is automatically enabled on the server since Apache Kafka 4.0. Enabling and disabling the protocol is controlled by the transaction.</description>
+    </item>
+    <item>
+      <title>Configuration Providers</title>
+      <link>https://kouki-tw.github.io/ytaoCrow.github.io/44/configuration/configuration-providers/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://kouki-tw.github.io/ytaoCrow.github.io/44/configuration/configuration-providers/</guid>
+      <description>Use configuration providers to load configuration data from external sources. This might include sensitive information, such as passwords, API keys, or other credentials.&#xA;You have the following options:&#xA;Use a custom provider by creating a class implementing the ConfigProvider interface and packaging it into a JAR file. Use a built-in provider: DirectoryConfigProvider EnvVarConfigProvider FileConfigProvider To use a configuration provider, specify it in your configuration using the config.providers property.&#xA;Using Configuration Providers&#xD;Configuration providers allow you to pass parameters and retrieve configuration data from various sources.</description>
+    </item>
+    <item>
+      <title>Configuration Providers</title>
+      <link>https://kouki-tw.github.io/ytaoCrow.github.io/45/configuration/configuration-providers/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://kouki-tw.github.io/ytaoCrow.github.io/45/configuration/configuration-providers/</guid>
+      <description>Use configuration providers to load configuration data from external sources. This might include sensitive information, such as passwords, API keys, or other credentials.&#xA;You have the following options:&#xA;Use a custom provider by creating a class implementing the ConfigProvider interface and packaging it into a JAR file. Use a built-in provider: DirectoryConfigProvider EnvVarConfigProvider FileConfigProvider To use a configuration provider, specify it in your configuration using the config.providers property.&#xA;Using Configuration Providers&#xD;Configuration providers allow you to pass parameters and retrieve configuration data from various sources.</description>
+    </item>
+    <item>
+      <title>Eligible Leader Replicas</title>
+      <link>https://kouki-tw.github.io/ytaoCrow.github.io/44/operations/eligible-leader-replicas/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://kouki-tw.github.io/ytaoCrow.github.io/44/operations/eligible-leader-replicas/</guid>
+      <description>Overview&#xD;Starting from Apache Kafka 4.0, Eligible Leader Replicas (KIP-966 Part 1) is available for the users to an improvement to Kafka replication (ELR is enabled by default on new clusters starting 4.1). As the &amp;ldquo;strict min ISR&amp;rdquo; rule has been generally applied, which means the high watermark for the data partition can&amp;rsquo;t advance if the size of the ISR is smaller than the min ISR(min.insync.replicas), it makes some replicas that are not in the ISR safe to become the leader.</description>
+    </item>
+    <item>
+      <title>Eligible Leader Replicas</title>
+      <link>https://kouki-tw.github.io/ytaoCrow.github.io/45/operations/eligible-leader-replicas/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://kouki-tw.github.io/ytaoCrow.github.io/45/operations/eligible-leader-replicas/</guid>
+      <description>Overview&#xD;Starting from Apache Kafka 4.0, Eligible Leader Replicas (KIP-966 Part 1) is available for the users to an improvement to Kafka replication (ELR is enabled by default on new clusters starting 4.1). As the &amp;ldquo;strict min ISR&amp;rdquo; rule has been generally applied, which means the high watermark for the data partition can&amp;rsquo;t advance if the size of the ISR is smaller than the effective min ISR (min(min.insync.replicas, replica count)), it makes some replicas that are not in the ISR safe to become the leader.</description>
+    </item>
+    <item>
+      <title>Streams Security</title>
+      <link>https://kouki-tw.github.io/ytaoCrow.github.io/44/streams/developer-guide/security/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://kouki-tw.github.io/ytaoCrow.github.io/44/streams/developer-guide/security/</guid>
+      <description>Kafka Streams natively integrates with the Kafka&amp;rsquo;s security features and supports all of the client-side security features in Kafka. Streams leverages the Java Producer and Consumer API.&#xA;To secure your Stream processing applications, configure the security settings in the corresponding Kafka producer and consumer clients, and then specify the corresponding configuration settings in your Kafka Streams application.&#xA;Kafka supports cluster encryption and authentication, including a mix of authenticated and unauthenticated, and encrypted and non-encrypted clients.</description>
+    </item>
+    <item>
+      <title>Streams Security</title>
+      <link>https://kouki-tw.github.io/ytaoCrow.github.io/45/streams/developer-guide/security/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://kouki-tw.github.io/ytaoCrow.github.io/45/streams/developer-guide/security/</guid>
+      <description>Kafka Streams natively integrates with the Kafka&amp;rsquo;s security features and supports all of the client-side security features in Kafka. Streams leverages the Java Producer and Consumer API.&#xA;To secure your Stream processing applications, configure the security settings in the corresponding Kafka producer and consumer clients, and then specify the corresponding configuration settings in your Kafka Streams application.&#xA;Kafka supports cluster encryption and authentication, including a mix of authenticated and unauthenticated, and encrypted and non-encrypted clients.</description>
+    </item>
+    <item>
+      <title>Application Reset Tool</title>
+      <link>https://kouki-tw.github.io/ytaoCrow.github.io/44/streams/developer-guide/app-reset-tool/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://kouki-tw.github.io/ytaoCrow.github.io/44/streams/developer-guide/app-reset-tool/</guid>
+      <description>You can reset an application and force it to reprocess its data from scratch by using the application reset tool. This can be useful for development and testing, or when fixing bugs.&#xA;The application reset tool handles the Kafka Streams user topics (input, and output) and internal topics differently when resetting the application.&#xA;Here&amp;rsquo;s what the application reset tool does for each topic type:&#xA;Input topics: Reset offsets to specified position (by default to the beginning of the topic).</description>
+    </item>
+    <item>
+      <title>Application Reset Tool</title>
+      <link>https://kouki-tw.github.io/ytaoCrow.github.io/45/streams/developer-guide/app-reset-tool/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://kouki-tw.github.io/ytaoCrow.github.io/45/streams/developer-guide/app-reset-tool/</guid>
+      <description>You can reset an application and force it to reprocess its data from scratch by using the application reset tool. This can be useful for development and testing, or when fixing bugs.&#xA;The application reset tool handles the Kafka Streams user topics (input, and output) and internal topics differently when resetting the application.&#xA;Here&amp;rsquo;s what the application reset tool does for each topic type:&#xA;Input topics: Reset offsets to specified position (by default to the beginning of the topic).</description>
+    </item>
+    <item>
+      <title>Streams Rebalance Protocol</title>
+      <link>https://kouki-tw.github.io/ytaoCrow.github.io/44/streams/developer-guide/streams-rebalance-protocol/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://kouki-tw.github.io/ytaoCrow.github.io/44/streams/developer-guide/streams-rebalance-protocol/</guid>
+      <description>The Streams Rebalance Protocol is a broker-driven rebalancing system designed specifically for Kafka Streams applications. Following the pattern of KIP-848, which moved rebalance coordination of plain consumers from clients to brokers, KIP-1071 extends this model to Kafka Streams workloads.&#xA;Overview&#xD;Instead of clients computing new assignments on the client during rebalance events involving all members of the group, assignments are computed continuously on the broker. Instead of using a consumer group, the streams application registers as a streams group with the broker, which manages and exposes all metadata required for coordination of the streams application instances.</description>
+    </item>
+    <item>
+      <title>Streams Rebalance Protocol</title>
+      <link>https://kouki-tw.github.io/ytaoCrow.github.io/45/streams/developer-guide/streams-rebalance-protocol/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://kouki-tw.github.io/ytaoCrow.github.io/45/streams/developer-guide/streams-rebalance-protocol/</guid>
+      <description>The Streams Rebalance Protocol is a broker-driven rebalancing system designed specifically for Kafka Streams applications. Following the pattern of KIP-848, which moved rebalance coordination of plain consumers from clients to brokers, KIP-1071 extends this model to Kafka Streams workloads.&#xA;Overview&#xD;Instead of clients computing new assignments on the client during rebalance events involving all members of the group, assignments are computed continuously on the broker. Instead of using a consumer group, the streams application registers as a streams group with the broker, which manages and exposes all metadata required for coordination of the streams application instances.</description>
+    </item>
+    <item>
+      <title>Kafka Streams Groups Tool</title>
+      <link>https://kouki-tw.github.io/ytaoCrow.github.io/44/streams/developer-guide/kafka-streams-group-sh/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://kouki-tw.github.io/ytaoCrow.github.io/44/streams/developer-guide/kafka-streams-group-sh/</guid>
+      <description>Use kafka-streams-groups.sh to manage Streams groups for the Streams Rebalance Protocol (KIP‑1071): list and describe groups, inspect members and offsets/lag, reset or delete offsets for input topics, and delete groups (optionally including internal topics).&#xA;Overview&#xD;A Streams group is a broker‑coordinated group type for Kafka Streams that uses Streams‑specific RPCs and metadata, distinct from classic consumer groups. The CLI surfaces Streams‑specific states, assignments, and input‑topic offsets to simplify visibility and administration.</description>
+    </item>
+    <item>
+      <title>Kafka Streams Groups Tool</title>
+      <link>https://kouki-tw.github.io/ytaoCrow.github.io/45/streams/developer-guide/kafka-streams-group-sh/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://kouki-tw.github.io/ytaoCrow.github.io/45/streams/developer-guide/kafka-streams-group-sh/</guid>
+      <description>Use kafka-streams-groups.sh to manage Streams groups for the Streams Rebalance Protocol (KIP‑1071): list and describe groups, inspect members and offsets/lag, reset or delete offsets for input topics, and delete groups (optionally including internal topics).&#xA;Overview&#xD;A Streams group is a broker‑coordinated group type for Kafka Streams that uses Streams‑specific RPCs and metadata, distinct from classic consumer groups. The CLI surfaces Streams‑specific states, assignments, and input‑topic offsets to simplify visibility and administration.</description>
+    </item>
+    <item>
+      <title>Topology Description Plugin</title>
+      <link>https://kouki-tw.github.io/ytaoCrow.github.io/44/streams/developer-guide/topology-description-plugin/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://kouki-tw.github.io/ytaoCrow.github.io/44/streams/developer-guide/topology-description-plugin/</guid>
+      <description>Starting with Apache Kafka 4.4, brokers can record a human-readable description of the processing topology of each streams group, as defined by KIP-1331. Kafka Streams clients push the same information that Topology#describe() returns to the group coordinator, which hands it to a pluggable, broker-side storage backend. Operators can then inspect the topology of any streams group via the Admin API or the bin/kafka-streams-groups.sh CLI — without access to the application&amp;rsquo;s source code or a running instance.</description>
+    </item>
+    <item>
+      <title>Topology Description Plugin</title>
+      <link>https://kouki-tw.github.io/ytaoCrow.github.io/45/streams/developer-guide/topology-description-plugin/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://kouki-tw.github.io/ytaoCrow.github.io/45/streams/developer-guide/topology-description-plugin/</guid>
+      <description>Starting with Apache Kafka 4.4, brokers can record a human-readable description of the processing topology of each streams group, as defined by KIP-1331. Kafka Streams clients push the same information that Topology#describe() returns to the group coordinator, which hands it to a pluggable, broker-side storage backend. Operators can then inspect the topology of any streams group via the Admin API or the bin/kafka-streams-groups.sh CLI — without access to the application&amp;rsquo;s source code or a running instance.</description>
+    </item>
+    <item>
+      <title>Migrating from Streams Scala to Java API</title>
+      <link>https://kouki-tw.github.io/ytaoCrow.github.io/44/streams/developer-guide/scala-migration/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://kouki-tw.github.io/ytaoCrow.github.io/44/streams/developer-guide/scala-migration/</guid>
+      <description>⚠️ DEPRECATION NOTICE: The kafka-streams-scala library is deprecated as of Kafka 4.3 and will be removed in Kafka 5.0. This guide will help you migrate your Scala applications to use the Java Streams API directly. For more information, see KIP-1244.&#xA;Migration Overview&#xD;The Java Streams API works well from Scala with minimal adjustments. The main differences are:&#xA;Use Java types directly instead of Scala wrapper classes Configure Serdes explicitly via StreamsConfig or pass them to methods Example: Word Count Application&#xD;Scala Wrapper Approach (Deprecated)&#xD;import java.</description>
+    </item>
+    <item>
+      <title>Migrating from Streams Scala to Java API</title>
+      <link>https://kouki-tw.github.io/ytaoCrow.github.io/45/streams/developer-guide/scala-migration/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://kouki-tw.github.io/ytaoCrow.github.io/45/streams/developer-guide/scala-migration/</guid>
+      <description>⚠️ DEPRECATION NOTICE: The kafka-streams-scala library is deprecated as of Kafka 4.3 and will be removed in Kafka 5.0. This guide will help you migrate your Scala applications to use the Java Streams API directly. For more information, see KIP-1244.&#xA;Migration Overview&#xD;The Java Streams API works well from Scala with minimal adjustments. The main differences are:&#xA;Use Java types directly instead of Scala wrapper classes Configure Serdes explicitly via StreamsConfig or pass them to methods Example: Word Count Application&#xD;Scala Wrapper Approach (Deprecated)&#xD;import java.</description>
+    </item>
+    <item>
+      <title>Mitigating CVE-2026-114938 (&#34;Java4Shell&#34;) in Apache Kafka deployments</title>
+      <link>https://kouki-tw.github.io/ytaoCrow.github.io/blog/2026/11/19/mitigating-cve-2026-114938-java4shell-in-apache-kafka-deployments/</link>
+      <pubDate>Thu, 19 Nov 2026 00:00:00 +0000</pubDate>
+      <guid>https://kouki-tw.github.io/ytaoCrow.github.io/blog/2026/11/19/mitigating-cve-2026-114938-java4shell-in-apache-kafka-deployments/</guid>
+      <description>CVE-2026-114938, also known as &amp;ldquo;Java4Shell&amp;rdquo;, is a vulnerability in the JDK that can affect Apache Kafka® deployments. The flaw is in an AVX-512 VBMI intrinsic that OpenJDK uses on x86-64 CPUs to speed up Base64 decoding.&#xA;Because the vulnerability is in the JDK, Kafka itself needs no upgrade or code change. The fix is to upgrade your JDK. Until you can, a JVM flag disables the affected code.&#xA;Who is affected&#xD;A Kafka process (a broker, controller, Kafka Connect worker, Kafka Streams application or client) is affected only if both of these are true:</description>
+    </item>
+    <item>
+      <title>Apache Kafka 4.3.2 Release Announcement</title>
+      <link>https://kouki-tw.github.io/ytaoCrow.github.io/blog/2026/10/23/apache-kafka-4.3.2-release-announcement/</link>
+      <pubDate>Fri, 23 Oct 2026 00:00:00 +0000</pubDate>
+      <guid>https://kouki-tw.github.io/ytaoCrow.github.io/blog/2026/10/23/apache-kafka-4.3.2-release-announcement/</guid>
+      <description>We are proud to announce the release of Apache Kafka 4.3.2. This is a bugfix release that fixes around 60 issues since the 4.3.1 release, most notably two potential data loss issues in tiered storage size-based retention and time index truncation. For a full list of changes, be sure to check the release notes.&#xA;See the Upgrading to 4.3.2 section in the documentation for the list of notable changes and detailed upgrade steps.</description>
+    </item>
+    <item>
+      <title>Apache Kafka 4.4.0 Release Announcement</title>
+      <link>https://kouki-tw.github.io/ytaoCrow.github.io/blog/2026/10/22/apache-kafka-4.4.0-release-announcement/</link>
+      <pubDate>Thu, 22 Oct 2026 00:00:00 +0000</pubDate>
+      <guid>https://kouki-tw.github.io/ytaoCrow.github.io/blog/2026/10/22/apache-kafka-4.4.0-release-announcement/</guid>
+      <description>We are proud to announce the release of Apache Kafka® 4.4.0. This release contains many new features and improvements. This blog post will highlight some of the more prominent ones. For a full list of changes, be sure to check the release notes.&#xA;With 25 KIPs and 963 commits since 4.3.0, this release introduces many new features, improvements and bug fixes to all the components.&#xA;See the Upgrading to 4.</description>
+    </item>
+    <item>
+      <title>Apache Kafka 4.2.2 Release Announcement</title>
+      <link>https://kouki-tw.github.io/ytaoCrow.github.io/blog/2026/09/29/apache-kafka-4.2.2-release-announcement/</link>
+      <pubDate>Tue, 29 Sep 2026 00:00:00 +0000</pubDate>
+      <guid>https://kouki-tw.github.io/ytaoCrow.github.io/blog/2026/09/29/apache-kafka-4.2.2-release-announcement/</guid>
+      <description>We are proud to announce the release of Apache Kafka 4.2.2. This is a bugfix release that includes several critical fixes. For a full list of changes, be sure to check the release notes.&#xA;See the Upgrading to 4.2.2 from any version 0.8.x through 4.2.1 section in the documentation for the list of notable changes and detailed upgrade steps.&#xA;Summary&#xD;This was a community effort, so thank you to everyone who contributed to this release, including all our users and our 43 contributors: Adam Souquières, Alan Lau, Alieh Saeedi, Alyssa Huang, Andrew Schofield, Apoorv Mittal, Bill Bejeck, Chia-Ping Tsai, Chris Egerton, David Jacot, Dongnuo Lyu, Eswarar Siva, Evan Zhou, Federico Valeri, Gabriella Fu, Gaurav Narula, Gergely Harmadas, Izzy Harker, Kaixuan Li, Ken Huang, Kevin Wu, Kuan-Po Tseng, Lianet Magrans, Lucas Brutschy, Lucy Liu, Luke Chen, Manikumar Reddy, Matthias J.</description>
+    </item>
+    <item>
+      <title>Apache Kafka 4.3.1 Release Announcement</title>
+      <link>https://kouki-tw.github.io/ytaoCrow.github.io/blog/2026/06/25/apache-kafka-4.3.1-release-announcement/</link>
+      <pubDate>Thu, 25 Jun 2026 00:00:00 +0000</pubDate>
+      <guid>https://kouki-tw.github.io/ytaoCrow.github.io/blog/2026/06/25/apache-kafka-4.3.1-release-announcement/</guid>
+      <description>We are proud to announce the release of Apache Kafka 4.3.1. This is a bugfix release that includes several critical fixes, most notably a fix for a Kafka Streams RocksDB native memory leak. For a full list of changes, be sure to check the release notes.&#xA;See the Upgrading to 4.3.1 section in the documentation for the list of notable changes and detailed upgrade steps.&#xA;Summary&#xD;This was a community effort, so thank you to everyone who contributed to this release, including all our users and our 23 contributors: Andrew Schofield, Apoorv Mittal, Bill Bejeck, Chia-Ping Tsai, ChickenchickenLove, David Jacot, Dongnuo Lyu, Evan Zhou, gabriellafu, Ken Huang, LeiXiaoGao, Lianet Magrans, Lucas Brutschy, MarkLee131, Matthias J.</description>
+    </item>
+    <item>
+      <title>Apache Kafka 4.2.1 Release Announcement</title>
+      <link>https://kouki-tw.github.io/ytaoCrow.github.io/blog/2026/05/30/apache-kafka-4.2.1-release-announcement/</link>
+      <pubDate>Sat, 30 May 2026 00:00:00 +0000</pubDate>
+      <guid>https://kouki-tw.github.io/ytaoCrow.github.io/blog/2026/05/30/apache-kafka-4.2.1-release-announcement/</guid>
+      <description>We are proud to announce the release of Apache Kafka 4.2.1. This is a bugfix release that includes several critical fixes. For a full list of changes, be sure to check the release notes.&#xA;See the Upgrading to 4.2.1 from any version 0.8.x through 4.1.x section in the documentation for the list of notable changes and detailed upgrade steps.&#xA;Summary&#xD;This was a community effort, so thank you to everyone who contributed to this release, including all our users and our 45 contributors: Abhinav Dixit, Alieh Saeedi, Andrew Schofield, Apoorv Mittal, Artem Livshits, averemee-si, Bolin Lin, Chia-Ping Tsai, Chia-Yi Chiu, Chirag Wadhwa, Christo, Christo Lolov, Daeho Kwon, David Jacot, Ding, Edoardo Comar, Federico Valeri, Giuseppe Lillo, Hector Geraldino, José Armando García Sancio, Josep Prat, Ken Huang, Kevin Wu, Kirk True, Lianet Magrans, Lucas Brutschy, Luke Chen, majialong, Maros Orsak, Matthias J.</description>
+    </item>
+    <item>
+      <title>Apache Kafka 4.3.0 Release Announcement</title>
+      <link>https://kouki-tw.github.io/ytaoCrow.github.io/blog/2026/05/22/apache-kafka-4.3.0-release-announcement/</link>
+      <pubDate>Fri, 22 May 2026 00:00:00 +0000</pubDate>
+      <guid>https://kouki-tw.github.io/ytaoCrow.github.io/blog/2026/05/22/apache-kafka-4.3.0-release-announcement/</guid>
+      <description>We are proud to announce the release of Apache Kafka® 4.3. This release contains many new features and improvements. This blog post will highlight some of the more prominent ones. For a full list of changes, be sure to check the release notes.&#xA;With 25 KIPs and over 600 commits since 4.2.0, this release introduces many new features, improvements and bug fixes to all the components.&#xA;See the Upgrading to 4.</description>
+    </item>
+    <item>
+      <title>Apache Kafka 4.1.2 Release Announcement</title>
+      <link>https://kouki-tw.github.io/ytaoCrow.github.io/blog/2026/03/17/apache-kafka-4.1.2-release-announcement/</link>
+      <pubDate>Tue, 17 Mar 2026 00:00:00 +0000</pubDate>
+      <guid>https://kouki-tw.github.io/ytaoCrow.github.io/blog/2026/03/17/apache-kafka-4.1.2-release-announcement/</guid>
+      <description>We are proud to announce the release of Apache Kafka 4.1.2. This is a bugfix release that includes several critical fixes. For a full list of changes, be sure to check the release notes.&#xA;See the Upgrading to 4.1.2 from any version 0.8.x through 4.0.x section in the documentation for the list of notable changes and detailed upgrade steps.&#xA;Summary&#xD;This was a community effort, so thank you to everyone who contributed to this release, including all our users and our 39 contributors: Alex, Andrew Schofield, Anton Vasanth, Arpit Goyal, Bill Bejeck, Chia-Ping Tsai, Copilot, David Arthur, David Jacot, Dongnuo Lyu, Donny Nadolny, Eric Chang, Erik Anderson, Federico Valeri, Gaurav Narula, Genseric Ghiro, Harish Vishwanath, Hong-Yi Chen, Ilyas Toumlilt, Izzy Harker, Jian, jimmy, Jun Rao, Ken Huang, Kirk True, Kuan-Po Tseng, Lan Ding, Lianet Magrans, Lucas Brutschy, majialong, Manikumar Reddy, Matthias J.</description>
+    </item>
+    <item>
+      <title>Apache Kafka 4.0.2 Release Announcement</title>
+      <link>https://kouki-tw.github.io/ytaoCrow.github.io/blog/2026/03/16/apache-kafka-4.0.2-release-announcement/</link>
+      <pubDate>Mon, 16 Mar 2026 00:00:00 +0000</pubDate>
+      <guid>https://kouki-tw.github.io/ytaoCrow.github.io/blog/2026/03/16/apache-kafka-4.0.2-release-announcement/</guid>
+      <description>We are proud to announce the release of Apache Kafka 4.0.2. This is a bugfix release that includes several critical fixes. For a full list of changes, be sure to check the release notes.&#xA;See the Upgrading to 4.0.2 from any version 0.8.x through 4.0.x section in the documentation for the list of notable changes and detailed upgrade steps.&#xA;Summary&#xD;This was a community effort, so thank you to everyone who contributed to this release, including all our users and our 32 contributors: Alieh Saeedi, Andrew Schofield, Apoorv Mittal, Arpit Goyal, Bill Bejeck, Chia-Ping Tsai, Christo Lolov, David Arthur, David Jacot, Dongnuo Lyu, Donny Nadolny, Eric Chang, Erik Anderson, Fatih, Gaurav Narula, Genseric Ghiro, Harish Vishwanath, Ilyas Toumlilt, Izzy Harker, Janindu Pathirana, Jian, jimmy, Jun Rao, Ken Huang, Kevin Wu, Kuan-Po Tseng, Lan Ding, Lucas Brutschy, Luke Chen, majialong, Manikumar Reddy, Masahiro Mori, Matthias J.</description>
+    </item>
+    <item>
+      <title>Apache Kafka 3.9.2 Release Announcement</title>
+      <link>https://kouki-tw.github.io/ytaoCrow.github.io/blog/2026/02/21/apache-kafka-3.9.2-release-announcement/</link>
+      <pubDate>Sat, 21 Feb 2026 00:00:00 +0000</pubDate>
+      <guid>https://kouki-tw.github.io/ytaoCrow.github.io/blog/2026/02/21/apache-kafka-3.9.2-release-announcement/</guid>
+      <description>We are proud to announce the release of Apache Kafka 3.9.2. This bug-fix release contains several critical fixes and security updates. Notably, this release includes KIP-1252, which addresses inconsistent behavior between ZooKeeper and KRaft modes.&#xA;For a full list of changes, be sure to check the release notes.&#xA;Kafka Broker, Controller&#xD;KIP-1252: AlterConfigPolicy compatibility in legacy Zookeeper mode Addresses AlterConfigPolicy incompatibility between ZK and KRaft modes. A new server configuration alter.</description>
+    </item>
+    <item>
+      <title>Apache Kafka 4.2.0 Release Announcement</title>
+      <link>https://kouki-tw.github.io/ytaoCrow.github.io/blog/2026/02/17/apache-kafka-4.2.0-release-announcement/</link>
+      <pubDate>Tue, 17 Feb 2026 00:00:00 +0000</pubDate>
+      <guid>https://kouki-tw.github.io/ytaoCrow.github.io/blog/2026/02/17/apache-kafka-4.2.0-release-announcement/</guid>
+      <description>We are proud to announce the release of Apache Kafka® 4.2. This release contains many new features and improvements. This blog post will highlight some of the more prominent ones. For a full list of changes, be sure to check the release notes.&#xA;Kafka Queues (Share Groups) is now production-ready with new features like the RENEW acknowledgement type for extended processing times, adaptive batching for share coordinators, soft and strict enforcements of quantity of fetched records, and comprehensive lag metrics.</description>
+    </item>
+    <item>
+      <title>Apache Kafka 4.1.1 Release Announcement</title>
+      <link>https://kouki-tw.github.io/ytaoCrow.github.io/blog/2025/11/12/apache-kafka-4.1.1-release-announcement/</link>
+      <pubDate>Wed, 12 Nov 2025 00:00:00 +0000</pubDate>
+      <guid>https://kouki-tw.github.io/ytaoCrow.github.io/blog/2025/11/12/apache-kafka-4.1.1-release-announcement/</guid>
+      <description>We are proud to announce the release of Apache Kafka 4.1.1. This is a bugfix release that includes several critical fixes. For a full list of changes, be sure to check the release notes.&#xA;See the Upgrading to 4.1.1 from any version 0.8.x through 4.0.x section in the documentation for the list of notable changes and detailed upgrade steps.&#xA;Summary&#xD;This was a community effort, so thank you to everyone who contributed to this release, including all our users and our 32 contributors: Abhinav Dixit, Andrew Schofield, Apoorv Mittal, Bill Bejeck, Calvin Liu, Chia-Ping Tsai, Copilot, David Jacot, Dongnuo Lyu, Eduwer Camacaro, Fatih, Genseric Ghiro, Greg Harris, Izzy Harker, Jun Rao, Kevin Wu, Kuan-Po Tseng, Lan Ding, Lianet Magrans, Lucas Brutschy, Luke Chen, majialong, Manikumar Reddy, Masahiro Mori, Matthias J.</description>
+    </item>
+    <item>
+      <title>Apache Kafka 4.0.1 Release Announcement</title>
+      <link>https://kouki-tw.github.io/ytaoCrow.github.io/blog/2025/10/13/apache-kafka-4.0.1-release-announcement/</link>
+      <pubDate>Mon, 13 Oct 2025 00:00:00 +0000</pubDate>
+      <guid>https://kouki-tw.github.io/ytaoCrow.github.io/blog/2025/10/13/apache-kafka-4.0.1-release-announcement/</guid>
+      <description>We are proud to announce the release of Apache Kafka 4.0.1. For a full list of changes, be sure to check the release notes.&#xA;See the Upgrading to 4.0.1 from any version 0.8.x through 3.9.x section in the documentation for the list of notable changes and detailed upgrade steps.&#xA;Summary&#xD;This was a community effort, so thank you to everyone who contributed to this release, including all our users and our 53 contributors: Alyssa Huang, Andrew Schofield, Andy Li, Anna Sophie Blee-Goldman, Apoorv Mittal, Ayoub Omari, Azhar Ahmed, Bill Bejeck, Calvin Liu, Chia-Ping Tsai, ChickenchickenLove, Christo, Clemens Hutter, Colin Patrick McCabe, David Arthur, David Jacot, Dmitry Werner, Dongnuo Lyu, Florian Hussonnois, Gaurav Narula, Hong-Yi Chen, Ismael Juma, Jared Harley, Jorge Esteban Quilcate Otoya, José Armando García Sancio, Jun Rao, Justine Olshan, Kamal Chandraprakash, Kaushik Raina, Kuan-Po Tseng, Lan Ding, Logan Zhu, Lucas Brutschy, Luke Chen, Manikumar Reddy, Matthias J.</description>
+    </item>
+    <item>
+      <title>Apache Kafka 4.1.0 Release Announcement</title>
+      <link>https://kouki-tw.github.io/ytaoCrow.github.io/blog/2025/09/04/apache-kafka-4.1.0-release-announcement/</link>
+      <pubDate>Thu, 04 Sep 2025 00:00:00 +0000</pubDate>
+      <guid>https://kouki-tw.github.io/ytaoCrow.github.io/blog/2025/09/04/apache-kafka-4.1.0-release-announcement/</guid>
+      <description>We are proud to announce the release of Apache Kafka® 4.1.0. This release contains many new features and improvements. This blog post will highlight some of the more prominent ones. For a full list of changes, be sure to check the release notes.&#xA;Queues for Kafka (KIP-932) is now in preview. It&amp;rsquo;s still not ready for production but you can start evaluating and testing it. See the preview release notes for more details.</description>
+    </item>
+    <item>
+      <title>Apache Kafka 3.9.1 Release Announcement</title>
+      <link>https://kouki-tw.github.io/ytaoCrow.github.io/blog/2025/05/20/apache-kafka-3.9.1-release-announcement/</link>
+      <pubDate>Tue, 20 May 2025 00:00:00 +0000</pubDate>
+      <guid>https://kouki-tw.github.io/ytaoCrow.github.io/blog/2025/05/20/apache-kafka-3.9.1-release-announcement/</guid>
+      <description>We are proud to announce the release of Apache Kafka 3.9.1. This bug-fix release has several fixes, and most importantly, it adds Java 23 support. For a full list of changes, be sure to check the release notes.&#xA;See the Upgrading to 3.9.1 from any version 0.8.x through 3.8.x section in the documentation for the list of notable changes and detailed upgrade steps.&#xA;Summary&#xD;This was a community effort, so thank you to everyone who contributed to this release: Alieh Saeedi, Almog Gavra, Alyssa Huang, Andrew Schofield, Anna Sophie Blee-Goldman, Ayoub Omari, Azhar Ahmed, Bill Bejeck, Bruno Cadonna, Chia-Ping Tsai, Colin Patrick McCabe, Colt McNealy, David Arthur, David Jacot, Dimitar Dimitrov, Divij Vaidya, Edoardo Comar, Federico Valeri, Florian Hussonnois, Greg Harris, Guozhang Wang, Hailey Ni, Ismael Juma, Jeff Kim, Jhen-Yung Hsu, Jonah Hooper, Jorge Esteban Quilcate Otoya, Josep Prat, José Armando García Sancio, Jun Rao, Justin Lee, Justine Olshan, Kamal Chandraprakash, Ken Huang, Kirk True, Kuan-Po Tseng, Laxman Ch, Lianet Magrans, Logan Zhu, Lucas Brutschy, Luke Chen, Manikumar Reddy, Martin Sillence, Matthias J.</description>
+    </item>
+    <item>
+      <title>Apache Kafka 4.0.0 Release Announcement</title>
+      <link>https://kouki-tw.github.io/ytaoCrow.github.io/blog/2025/03/18/apache-kafka-4.0.0-release-announcement/</link>
+      <pubDate>Tue, 18 Mar 2025 00:00:00 +0000</pubDate>
+      <guid>https://kouki-tw.github.io/ytaoCrow.github.io/blog/2025/03/18/apache-kafka-4.0.0-release-announcement/</guid>
+      <description>We are proud to announce the release of Apache Kafka® 4.0. This release contains many new features and improvements. This blog post will highlight some of the more prominent ones. For a full list of changes, be sure to check the release notes.&#xA;Apache Kafka 4.0 is a significant milestone, marking the first major release to operate entirely without Apache ZooKeeper®. By running in KRaft mode by default, Kafka simplifies deployment and management, eliminating the complexity of maintaining a separate ZooKeeper ensemble.</description>
+    </item>
+    <item>
+      <title>Apache Kafka 3.7.2 Release Announcement</title>
+      <link>https://kouki-tw.github.io/ytaoCrow.github.io/blog/2024/12/13/apache-kafka-3.7.2-release-announcement/</link>
+      <pubDate>Fri, 13 Dec 2024 00:00:00 +0000</pubDate>
+      <guid>https://kouki-tw.github.io/ytaoCrow.github.io/blog/2024/12/13/apache-kafka-3.7.2-release-announcement/</guid>
+      <description>We are proud to announce the release of Apache Kafka 3.7.2. This is a bugfix release. For a full list of changes, be sure to check the release notes.&#xA;See the Upgrading to 3.7.2 from any version 0.8.x through 3.6.x section in the documentation for the list of notable changes and detailed upgrade steps.</description>
+    </item>
+    <item>
+      <title>Apache Kafka 3.9.0 Release Announcement</title>
+      <link>https://kouki-tw.github.io/ytaoCrow.github.io/blog/2024/11/06/apache-kafka-3.9.0-release-announcement/</link>
+      <pubDate>Wed, 06 Nov 2024 00:00:00 +0000</pubDate>
+      <guid>https://kouki-tw.github.io/ytaoCrow.github.io/blog/2024/11/06/apache-kafka-3.9.0-release-announcement/</guid>
+      <description>We are proud to announce the release of Apache Kafka 3.9.0. This is a major release, the final one in the 3.x line. This will also be the final major release to feature the deprecated Apache ZooKeeper mode. Starting in 4.0 and later, Kafka will always run without ZooKeeper.&#xA;Dynamic KRaft Quorums&#xD;When in KRaft mode, Kafka relies on a Raft quorum of controller processes to store its metadata log.</description>
+    </item>
+    <item>
+      <title>Apache Kafka 3.8.1 Release Announcement</title>
+      <link>https://kouki-tw.github.io/ytaoCrow.github.io/blog/2024/10/29/apache-kafka-3.8.1-release-announcement/</link>
+      <pubDate>Tue, 29 Oct 2024 00:00:00 +0000</pubDate>
+      <guid>https://kouki-tw.github.io/ytaoCrow.github.io/blog/2024/10/29/apache-kafka-3.8.1-release-announcement/</guid>
+      <description>We are proud to announce the release of Apache Kafka 3.8.1. This is a bugfix release. For a full list of changes, be sure to check the release notes.&#xA;See the Upgrading to 3.8.1 from any version 0.8.x through 3.7.x section in the documentation for the list of notable changes and detailed upgrade steps.&#xA;Summary&#xD;This was a community effort, so thank you to everyone who contributed to this release: Andrew Schofield, Apoorv Mittal, Bill Bejeck, Bruno Cadonna, Chia-Ping Tsai, Chris Egerton, Colin P.</description>
+    </item>
+    <item>
+      <title>Apache Kafka 3.8.0 Release Announcement</title>
+      <link>https://kouki-tw.github.io/ytaoCrow.github.io/blog/2024/07/29/apache-kafka-3.8.0-release-announcement/</link>
+      <pubDate>Mon, 29 Jul 2024 00:00:00 +0000</pubDate>
+      <guid>https://kouki-tw.github.io/ytaoCrow.github.io/blog/2024/07/29/apache-kafka-3.8.0-release-announcement/</guid>
+      <description>We are proud to announce the release of Apache Kafka 3.8.0. This release contains many new features and improvements. This blog post will highlight some of the more prominent features. For a full list of changes, be sure to check the release notes.&#xA;See the Upgrading to 3.8.0 from any version 0.8.x through 3.7.x section in the documentation for the list of notable changes and detailed upgrade steps.&#xA;In a previous release, 3.</description>
+    </item>
+    <item>
+      <title>Apache Kafka 3.7.1 Release Announcement</title>
+      <link>https://kouki-tw.github.io/ytaoCrow.github.io/blog/2024/06/28/apache-kafka-3.7.1-release-announcement/</link>
+      <pubDate>Fri, 28 Jun 2024 00:00:00 +0000</pubDate>
+      <guid>https://kouki-tw.github.io/ytaoCrow.github.io/blog/2024/06/28/apache-kafka-3.7.1-release-announcement/</guid>
+      <description>We are proud to announce the release of Apache Kafka 3.7.1. This is a bugfix release. For a full list of changes, be sure to check the release notes.&#xA;See the Upgrading to 3.7.1 from any version 0.8.x through 3.6.x section in the documentation for the list of notable changes and detailed upgrade steps.&#xA;Summary&#xD;This was a community effort, so thank you to everyone who contributed to this release: Adrian Preston, Anatoly Popov, Andras Katona, Andrew Schofield, Anna Sophie Blee-Goldman, Anton Liauchuk, Apoorv Mittal, Ayoub Omari, Bruno Cadonna, Calvin Liu, Cameron Redpath, Cheng-Kai Zhang, Chia-Ping Tsai, Chris Egerton, Colin Patrick McCabe, David Arthur, David Jacot, Divij Vaidya, Dmitry Werner, Edoardo Comar, flashmouse, Florin Akermann, Gantigmaa Selenge, Gaurav Narula, Greg Harris, Igor Soarez, ilyazr, Ismael Juma, Jason Gustafson, Jeff Kim, jiangyuan, Joel Hamill, John Yu, Johnny Hsu, José Armando García Sancio, Josep Prat, Jun Rao, Justine Olshan, Kamal Chandraprakash, Ken Huang, Kuan-Po (Cooper) Tseng, Lokesh Kumar, Luke Chen, Manikumar Reddy, Mario Pareja, Matthias J.</description>
+    </item>
+    <item>
+      <title>Apache Kafka 3.6.2 Release Announcement</title>
+      <link>https://kouki-tw.github.io/ytaoCrow.github.io/blog/2024/04/04/apache-kafka-3.6.2-release-announcement/</link>
+      <pubDate>Thu, 04 Apr 2024 00:00:00 +0000</pubDate>
+      <guid>https://kouki-tw.github.io/ytaoCrow.github.io/blog/2024/04/04/apache-kafka-3.6.2-release-announcement/</guid>
+      <description>We are proud to announce the release of Apache Kafka 3.6.2. This is a bugfix release. It contains 28 fixes. For a full list of changes, be sure to check the release notes.&#xA;See the Upgrading to 3.6.2 from any version 0.8.x through 3.5.x section in the documentation for the list of notable changes and detailed upgrade steps.&#xA;Summary&#xD;This was a community effort, so thank you to everyone who contributed to this release: Akhilesh Chaganti, Andrew Schofield, Anton Liauchuk, Bob Barrett, Bruno Cadonna, Cheng-Kai, Zhang, Chia-Ping Tsai, Chris Egerton, Colin P.</description>
+    </item>
+    <item>
+      <title>Apache Kafka 3.7.0 Release Announcement</title>
+      <link>https://kouki-tw.github.io/ytaoCrow.github.io/blog/2024/02/27/apache-kafka-3.7.0-release-announcement/</link>
+      <pubDate>Tue, 27 Feb 2024 00:00:00 +0000</pubDate>
+      <guid>https://kouki-tw.github.io/ytaoCrow.github.io/blog/2024/02/27/apache-kafka-3.7.0-release-announcement/</guid>
+      <description>We are proud to announce the release of Apache Kafka 3.7.0. This release contains many new features and improvements. This blog post will highlight some of the more prominent features. For a full list of changes, be sure to check the release notes.&#xA;See the Upgrading to 3.7.0 from any version 0.8.x through 3.6.x section in the documentation for the list of notable changes and detailed upgrade steps.&#xA;In the last release, 3.</description>
+    </item>
+    <item>
+      <title>Apache Kafka 3.5.2 Release Announcement</title>
+      <link>https://kouki-tw.github.io/ytaoCrow.github.io/blog/2023/12/11/apache-kafka-3.5.2-release-announcement/</link>
+      <pubDate>Mon, 11 Dec 2023 00:00:00 +0000</pubDate>
+      <guid>https://kouki-tw.github.io/ytaoCrow.github.io/blog/2023/12/11/apache-kafka-3.5.2-release-announcement/</guid>
+      <description>We are proud to announce the release of Apache Kafka 3.5.2. This is a bugfix release. It contains many bug fixes including upgrades the Snappy and Rocksdb dependencies. For a full list of changes, be sure to check the release notes.&#xA;See the Upgrading to 3.5.2 from any version 0.8.x through 3.4.x section in the documentation for the list of notable changes and detailed upgrade steps.&#xA;Summary&#xD;This was a community effort, so thank you to everyone who contributed to this release: A.</description>
+    </item>
+    <item>
+      <title>Apache Kafka 3.6.1 Release Announcement</title>
+      <link>https://kouki-tw.github.io/ytaoCrow.github.io/blog/2023/12/07/apache-kafka-3.6.1-release-announcement/</link>
+      <pubDate>Thu, 07 Dec 2023 00:00:00 +0000</pubDate>
+      <guid>https://kouki-tw.github.io/ytaoCrow.github.io/blog/2023/12/07/apache-kafka-3.6.1-release-announcement/</guid>
+      <description>We are proud to announce the release of Apache Kafka 3.6.1. This is a bugfix release. It contains 30 fixes including upgrades to the ZooKeeper and Netty dependencies. For a full list of changes, be sure to check the release notes.&#xA;See the Upgrading to 3.6.1 from any version 0.8.x through 3.5.x section in the documentation for the list of notable changes and detailed upgrade steps.&#xA;Summary&#xD;This was a community effort, so thank you to everyone who contributed to this release: Anna Sophie Blee-Goldman, Arpit Goyal, atu-sharm, Bill Bejeck, Chris Egerton, Colin P.</description>
+    </item>
+    <item>
+      <title>Apache Kafka 3.6.0 Release Announcement</title>
+      <link>https://kouki-tw.github.io/ytaoCrow.github.io/blog/2023/10/10/apache-kafka-3.6.0-release-announcement/</link>
+      <pubDate>Tue, 10 Oct 2023 00:00:00 +0000</pubDate>
+      <guid>https://kouki-tw.github.io/ytaoCrow.github.io/blog/2023/10/10/apache-kafka-3.6.0-release-announcement/</guid>
+      <description>We are proud to announce the release of Apache Kafka 3.6.0. This release contains many new features and improvements. This blog post will highlight some of the more prominent features. For a full list of changes, be sure to check the release notes.&#xA;See the Upgrading to 3.6.0 from any version 0.8.x through 3.5.x section in the documentation for the list of notable changes and detailed upgrade steps.&#xA;The 3.</description>
+    </item>
+    <item>
+      <title>Apache Kafka 3.5.1 Release Announcement</title>
+      <link>https://kouki-tw.github.io/ytaoCrow.github.io/blog/2023/07/21/apache-kafka-3.5.1-release-announcement/</link>
+      <pubDate>Fri, 21 Jul 2023 00:00:00 +0000</pubDate>
+      <guid>https://kouki-tw.github.io/ytaoCrow.github.io/blog/2023/07/21/apache-kafka-3.5.1-release-announcement/</guid>
+      <description>We are proud to announce the release of Apache Kafka 3.5.1. This is a security patch release. It upgrades the dependency, snappy-java, to a version which is not vulnerable to CVE-2023-34455. You can find more information about the CVE at Kafka CVE list. For a full list of changes, be sure to check the release notes.&#xA;See the Upgrading to 3.5.1 from any version 0.8.x through 3.4.x section in the documentation for the list of notable changes and detailed upgrade steps.</description>
+    </item>
+    <item>
+      <title>Apache Kafka 3.5.0 Release Announcement</title>
+      <link>https://kouki-tw.github.io/ytaoCrow.github.io/blog/2023/06/15/apache-kafka-3.5.0-release-announcement/</link>
+      <pubDate>Thu, 15 Jun 2023 00:00:00 +0000</pubDate>
+      <guid>https://kouki-tw.github.io/ytaoCrow.github.io/blog/2023/06/15/apache-kafka-3.5.0-release-announcement/</guid>
+      <description>We are proud to announce the release of Apache Kafka 3.5.0. This release contains many new features and improvements. This blog post will highlight some of the more prominent features. For a full list of changes, be sure to check the release notes.&#xA;See the Upgrading to 3.5.0 from any version 0.8.x through 3.4.x section in the documentation for the list of notable changes and detailed upgrade steps.&#xA;The ability to migrate Kafka clusters from ZK to KRaft mode with no downtime is still an early access feature.</description>
+    </item>
+    <item>
+      <title>Books and Papers</title>
+      <link>https://kouki-tw.github.io/ytaoCrow.github.io/community/books_and_papers/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://kouki-tw.github.io/ytaoCrow.github.io/community/books_and_papers/</guid>
+      <description>Books&#xD;The following books cover Apache Kafka and/or the subject of event streaming in general.&#xA;Academic References and Papers&#xD;The following academic papers and publications cover Apache Kafka and/or the subject of event streaming in general.&#xA;KSQL: Streaming SQL Engine for Apache Kafka by Hojjat Jafarpour, Rohan Desai, Damian Guy; EDBT &amp;lsquo;19: Proceedings of the 22nd International Conference on Extending Database Technology, 2019 Streams and Tables: Two Sides of the Same Coin by Matthias J.</description>
+    </item>
+    <item>
+      <title>Contact</title>
+      <link>https://kouki-tw.github.io/ytaoCrow.github.io/community/contact/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://kouki-tw.github.io/ytaoCrow.github.io/community/contact/</guid>
+      <description>Mailing Lists&#xD;We have a few mailing lists hosted by Apache:&#xA;User mailing list : A list for general user questions about Kafka®. To subscribe, send an email to users-subscribe@kafka.apache.org. Once subscribed, you can ask general user questions by mailing to users@kafka.apache.org. Archives are available here. To unsubscribe, send an email to users-unsubscribe@kafka.apache.org. Note that the mailing list works on plain text emails. Sending HTML based emails can leads to issues and should be avoided.</description>
+    </item>
+    <item>
+      <title>CVE List</title>
+      <link>https://kouki-tw.github.io/ytaoCrow.github.io/community/cve-list/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://kouki-tw.github.io/ytaoCrow.github.io/community/cve-list/</guid>
+      <description>Apache Kafka Security Vulnerabilities&#xD;This page lists all security vulnerabilities fixed in released versions of Apache Kafka.&#xA;This page does not list security advisories for dependencies of Kafka. If your security scanner warns that there is an advisory for a dependency of Kafka, please see this documentation. You can find the current development versions of various dependencies here. You can find a list of advisories that have been confirmed not to apply to Kafka here.</description>
+    </item>
+    <item>
+      <title>Design</title>
+      <link>https://kouki-tw.github.io/ytaoCrow.github.io/design/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://kouki-tw.github.io/ytaoCrow.github.io/design/</guid>
+      <description>Redirecting to /45/design/design...</description>
+    </item>
+    <item>
+      <title>Developer Guide</title>
+      <link>https://kouki-tw.github.io/ytaoCrow.github.io/community/developer/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://kouki-tw.github.io/ytaoCrow.github.io/community/developer/</guid>
+      <description>Getting the code&#xD;Our code is kept in Apache GitHub repo. You can check it out like this:&#xA;git clone https://github.com/apache/kafka.git kafka&#xD;Information on contributing patches can be found here.&#xA;Official releases are available here.&#xA;The source code for the web site and documentation can be checked out from Apache GitHub repo:&#xA;git clone -b asf-site https://github.com/apache/kafka-site.git&#xD;We are happy to received patches for the website and documentation. We think documentation is a core part of the project and welcome any improvements, suggestions, or clarifications.</description>
+    </item>
+    <item>
+      <title>Downloads</title>
+      <link>https://kouki-tw.github.io/ytaoCrow.github.io/community/downloads/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://kouki-tw.github.io/ytaoCrow.github.io/community/downloads/</guid>
+      <description>The project goal is to have 3 releases a year, which means a release every 4 months. Bugfix releases are made as needed for supported releases only. It is possible to verify every download by following these procedures and using these KEYS.&#xA;Supported releases&#xD;4.4.0&#xD;Released October 22, 2026 Release Notes Docker image: apache/kafka:4.4.0. Docker Native image: apache/kafka-native:4.4.0. Source download: kafka-4.4.0-src.tgz (asc, sha512) Binary download: kafka_2.13-4.4.0.tgz (asc, sha512) Kafka 4.</description>
+    </item>
+    <item>
+      <title>Events</title>
+      <link>https://kouki-tw.github.io/ytaoCrow.github.io/community/events/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://kouki-tw.github.io/ytaoCrow.github.io/community/events/</guid>
+      <description>Meetups&#xD;Meetups focused on Kafka and the Kafka ecosystem are currently running virtually, online as well as live in the following locations:&#xA;North America&#xD;Phoenix, AZ Fayetteville­, AR Little Rock, AR San Francisco Bay Area, CA East Bay, California Los Angeles, CA Mountain View, CA Orange, CA San Diego, CA San Francisco, CA Sunnyvale, CA Denver, CO Hartford, CT Stamford, CT Washington, DC Jacksonville, FL Miami, FL Orlando, FL Tampa, FL Atlanta, GA Boise, ID Chicago, IL Indianapolis, IN Fort Wayne, IN Des Moines, IA Kansas City, KS Louisville, KY New Orleans, LA Shreveport, LA Columbia, MD Boston, MA Detroit, MI Minneapolis, MN Saint Paul, MN Jackson, MS St.</description>
+    </item>
+    <item>
+      <title>Introduction</title>
+      <link>https://kouki-tw.github.io/ytaoCrow.github.io/intro/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://kouki-tw.github.io/ytaoCrow.github.io/intro/</guid>
+      <description>What is event streaming?&#xD;Event streaming is the digital equivalent of the human body&amp;rsquo;s central nervous system. It is the technological foundation for the &amp;lsquo;always-on&amp;rsquo; world where businesses are increasingly software-defined and automated, and where the user of software is more software.&#xA;Technically speaking, event streaming is the practice of capturing data in real-time from event sources like databases, sensors, mobile devices, cloud services, and software applications in the form of streams of events; storing these event streams durably for later retrieval; manipulating, processing, and reacting to the event streams in real-time as well as retrospectively; and routing the event streams to different destination technologies as needed.</description>
+    </item>
+    <item>
+      <title>KEYS Redirect</title>
+      <link>https://kouki-tw.github.io/ytaoCrow.github.io/keys/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://kouki-tw.github.io/ytaoCrow.github.io/keys/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Podcasts</title>
+      <link>https://kouki-tw.github.io/ytaoCrow.github.io/community/podcasts/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://kouki-tw.github.io/ytaoCrow.github.io/community/podcasts/</guid>
+      <description>The following podcasts cover Apache Kafka and event streaming topics.&#xA;Streaming Audio Podcast&#xD;by Confluent — episodes cover a variety of topics surrounding Apache Kafka, real-time data streaming, and the cloud.&#xA;Data Engineering Podcast&#xD;by Tobias Macey — each new episode provides useful and informative insights into the projects, platforms, and practices that data engineers, team leaders, and data scientists need to know about to learn and grow in their career</description>
+    </item>
+    <item>
+      <title>Project Security</title>
+      <link>https://kouki-tw.github.io/ytaoCrow.github.io/community/project_security/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://kouki-tw.github.io/ytaoCrow.github.io/community/project_security/</guid>
+      <description>Kafka security&#xD;The Apache Software Foundation takes security issues very seriously. Apache Kafka® specifically offers security features and is responsive to issues around its features. If you have any concern around Kafka Security or believe you have uncovered a vulnerability, we suggest that you get in touch via the e-mail address security@kafka.apache.org. In the message, try to provide a description of the issue and ideally a way of reproducing it.</description>
+    </item>
+    <item>
+      <title>Protocol</title>
+      <link>https://kouki-tw.github.io/ytaoCrow.github.io/protocol/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://kouki-tw.github.io/ytaoCrow.github.io/protocol/</guid>
+      <description>Redirecting to /45/design/protocol...</description>
+    </item>
+    <item>
+      <title>Quickstart</title>
+      <link>https://kouki-tw.github.io/ytaoCrow.github.io/quickstart/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://kouki-tw.github.io/ytaoCrow.github.io/quickstart/</guid>
+      <description>Step 1: Get Kafka&#xD;Download the latest Kafka release and extract it:&#xA;tar -xzf kafka_2.13-4.4.0.tgz cd kafka_2.13-4.4.0 Step 2: Start the Kafka environment&#xD;NOTE: Your local environment must have Java 17+ installed.&#xA;Kafka can be run using local scripts and downloaded files or the docker image.&#xA;Using downloaded files&#xD;Generate a Cluster UUID&#xA;KAFKA_CLUSTER_ID=&amp;#34;$(bin/kafka-storage.sh random-uuid)&amp;#34; Format Log Directories&#xA;bin/kafka-storage.sh format --standalone -t $KAFKA_CLUSTER_ID -c config/server.properties Start the Kafka Server</description>
+    </item>
+    <item>
+      <title>Search Results</title>
+      <link>https://kouki-tw.github.io/ytaoCrow.github.io/search/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://kouki-tw.github.io/ytaoCrow.github.io/search/</guid>
+      <description>&#xD;</description>
+    </item>
+    <item>
+      <title>The Committers</title>
+      <link>https://kouki-tw.github.io/ytaoCrow.github.io/community/committers/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://kouki-tw.github.io/ytaoCrow.github.io/community/committers/</guid>
+      <description>Jun Rao&#xD;Committer, PMC member&#xA;Neha Narkhede&#xD;Committer, and PMC member&#xA;Joe Stein&#xD;Committer, and PMC member&#xA;Jay Kreps&#xD;Committer, and PMC member&#xA;Joel Koshy&#xD;Committer, and PMC member&#xA;Prashanth Menon&#xD;Committer, and PMC member&#xA;Jakob Homan&#xD;Apache Member, Committer, and PMC member&#xA;David Arthur&#xD;Committer, and PMC member&#xA;Sriram Subramanian&#xD;Committer&#xA;Guozhang Wang&#xD;Committer, and PMC member&#xA;Gwen Shapira&#xD;Committer, and PMC member&#xA;Sriharsha Chintalapani&#xD;Committer, and PMC member</description>
+    </item>
+    <item>
+      <title>Trademark</title>
+      <link>https://kouki-tw.github.io/ytaoCrow.github.io/community/trademark/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://kouki-tw.github.io/ytaoCrow.github.io/community/trademark/</guid>
+      <description>Kafka Trademark Disclaimer&#xD;The name of a 3rd party non-Java client or connector may include the Kafka trademark, as long as it doesn&amp;rsquo;t cause confusion with product names from Apache Kafka and it doesn&amp;rsquo;t imply that it&amp;rsquo;s endorsed by Apache. Third parties may not use the trademark MirrorMaker without written consent from Apache. All use of Kafka and other Apache trademarks must comply with Apache&amp;rsquo;s trademark guidelines.&#xA;Third parties who use the Kafka mark in this way must include following disclaimer:</description>
+    </item>
+    <item>
+      <title>Uses</title>
+      <link>https://kouki-tw.github.io/ytaoCrow.github.io/uses/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://kouki-tw.github.io/ytaoCrow.github.io/uses/</guid>
+      <description>Here is a description of a few of the popular use cases for Apache Kafka®. For an overview of a number of these areas in action, see this blog post.&#xA;Messaging&#xD;Kafka works well as a replacement for a more traditional message broker. Message brokers are used for a variety of reasons (to decouple processing from data producers, to buffer unprocessed messages, etc). In comparison to most messaging systems Kafka has better throughput, built-in partitioning, replication, and fault-tolerance which makes it a good solution for large scale message processing applications.</description>
+    </item>
+    <item>
+      <title>Videos</title>
+      <link>https://kouki-tw.github.io/ytaoCrow.github.io/community/videos/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://kouki-tw.github.io/ytaoCrow.github.io/community/videos/</guid>
+      <description>Best Kafka Summit Videos&#xD;The following talks, with video recordings and slides available, achieved the best ratings by the community at the Kafka Summit conferences from 2018 onwards. Thanks to all the speakers for their hard work!&#xA;Kafka Internals and Fundamentals&#xD;Making Kafka Cloud Native, Jay Kreps (Confluent), KS EU 2021 How ksqlDB works, Michael Drogalis (Confluent), KS EU 2021 Understanding Kafka Produce and Fetch API Calls for High Throughput Applications, Jason Gustafson (Confluent), KS EU 2021 A Kafkaesque Raft Protocol, Mik Kocikowski (Cloudflare), KS EU 2021 Kafka ♥ Cloud (Keynote), Jay Kreps (Confluent), KS 2020 Trade-offs in Distributed Systems Design: Is Kafka The Best?</description>
+    </item>
+  </channel>
+</rss>
